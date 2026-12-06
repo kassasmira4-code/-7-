@@ -527,20 +527,27 @@
     </div>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
-    <button type="button" onclick="switchSubject('math')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-violet-600 to-purple-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-violet-300">
-      <span class="text-2xl shrink-0">🔢</span>
+    <button type="button" onclick="switchSubject('math')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-fuchsia-600 to-pink-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-fuchsia-300">
+      <span class="text-2xl shrink-0">📏</span>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-1.5 flex-wrap">
-          <p class="text-[12px] font-extrabold truncate">فرض تأليفي · أعداد أولية وقوى</p>
+          <p class="text-[12px] font-extrabold truncate">فرض تأليفي · قوى وهندسة (ديسمبر)</p>
           <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-yellow-300 text-yellow-900">الأحدث</span>
         </div>
-        <p class="text-[10px] text-violet-100 mt-0.5">رياضيات · اقرأ الدرس ثم حلّ التمارين</p>
+        <p class="text-[10px] text-fuchsia-100 mt-0.5">رياضيات · اقرأ الدرس ثم حلّ التمارين</p>
       </div>
-      <span class="material-symbols-outlined text-[20px] text-violet-100 shrink-0">arrow_back</span>
+      <span class="material-symbols-outlined text-[20px] text-fuchsia-100 shrink-0">arrow_back</span>
     </button>
 
     <p class="text-[9px] font-bold text-amber-800/70 px-0.5">دروس مضافة سابقاً</p>
     <div class="grid grid-cols-2 gap-1.5">
+      <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-violet-200 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">🔢</span>
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-800 truncate">فرض أولية وقوى</p>
+          <p class="text-[9px] text-violet-600">رياضيات</p>
+        </div>
+      </button>
       <button type="button" onclick="switchSubject('science')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-lime-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">🌿</span>
         <div class="min-w-0">
@@ -1313,6 +1320,92 @@
         <button type="button" onclick="checkMathSynthEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold shadow">تحقق ✓</button>
       </div>
       <div id="mathSynthResult" class="hidden p-2 rounded-xl text-[11px] font-bold border"></div>
+    </div>
+  </section>
+
+  <!-- رياضيات · فرض تأليفي ديسمبر: قوى · قسمة · هندسة · دوائر -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-fuchsia-400 flex flex-col space-y-3" id="mathExamDecSection" data-subject="math">
+    <div class="flex items-center gap-2">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-fuchsia-500 to-pink-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">calculate</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">فرض تأليفي · قوى وهندسة (ديسمبر)</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-fuchsia-500 text-white">جديد</span>
+        </div>
+        <span class="text-[11px] text-slate-500">قوى · قابلية قسمة · مسقط عمودي · زوايا · دائرة · 7 أساسي</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-fuchsia-600 via-pink-600 to-rose-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-fuchsia-100 mb-1">فرض تأليفي عدد 1 — 11 ديسمبر</p>
+      <p class="text-[12px] leading-relaxed">مراجعة: حساب القوى · قواعد القسمة · القسمة الإقليدية · المسقط العمودي · الزوايا · الدائرة.</p>
+    </div>
+
+    <div class="rounded-2xl border border-fuchsia-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-fuchsia-800">① حساب القوى</p>
+      <div class="bg-fuchsia-50 rounded-xl p-2 border border-fuchsia-100 text-[11px] space-y-1">
+        <p>\((11^2 - 2^3) - (6 \times 2^3) = (121 - 8) - 48 = 113 - 48 = 65\) … انتبه للأقواس!</p>
+        <p>مثال محلول من الفرض: الناتج الصحيح من بين المقترحات كان <b>6</b> لعبارة مشابهة.</p>
+        <p>\(A = 2 \times \sqrt{49} + 3 \times 5^2 = 2 \times 7 + 3 \times 25 = 14 + 75 = 89\)</p>
+        <p>\(a^m \times a^n = a^{m+n}\) · \((a^m)^n = a^{mn}\) · \(a^0 = 1\)</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-pink-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-pink-800">② قابلية القسمة والقسمة الإقليدية</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• على <b>4</b>: آخر رقمين يشكلان عدداً ÷4</li>
+        <li>• على <b>9</b>: مجموع الأرقام ÷9</li>
+        <li>• على <b>25</b>: ينتهي بـ 00 أو 25 أو 50 أو 75</li>
+        <li>• باقي قسمة 35a على 4 يساوي 2 ⇒ غالباً <b>a = 4</b> (354 ÷4 = 88.5؟ تحقق: 354=4×88+2 ✓)</li>
+        <li>• قسمة إقليدية: \(a = bq + r\) مع \(0 \leq r &lt; b\)</li>
+        <li>• مثال: \(a = 4b + 5\) هي قسمة إقليدية على 4 فقط إذا \(5 &lt; 4\)؟ <b>لا</b> — الباقي يجب &lt; القاسم. إن b=8 فيختار وفق السياق الصحيح من الفرض.</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-rose-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-rose-800">③ هندسة — مسقط عمودي ومثلث</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• المسقط العمودي لـ M على مستقيم: أقصر مسافة (عمود)</li>
+        <li>• إذا MK ⊥ (Oy) و MK = 2.5 cm و OB = 6 cm</li>
+        <li>• مساحة مثلث = \(\frac{1}{2} \times قاعدة \times ارتفاع\)</li>
+        <li>• منصف الزاوية: نصف الزاوية إلى جزأين متساويين</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-violet-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-violet-800">④ زوايا ودائرة</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• مجموع زوايا المثلث = 180°</li>
+        <li>• زاوية قائمة = 90° · متتامتان = 90° · متكاملتان = 180°</li>
+        <li>• إذا ÂBC = 130° و ÂCD = 25° يمكن حساب باقي الزوايا</li>
+        <li>• دائرة مركزها A ونصف قطر 3 cm: النقطة على بعد 3 cm من A تكون على الدائرة</li>
+        <li>• الوضع النسبي: متقاطعان / مماس / منفصلان</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1">
+      <p class="font-extrabold text-stone-800">📌 تذكير سريع</p>
+      <p>• قوى: اجمع الأسس عند الضرب بنفس الأساس</p>
+      <p>• قسمة إقليدية: الباقي &lt; القاسم دائماً</p>
+      <p>• مساحة مثلث =½×ق×ع · منصف يقسم الزاوية نصفين</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-fuchsia-200 bg-fuchsia-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-fuchsia-900 flex items-center gap-1">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        تمارين تصاعدية — وضعيات + فراغات
+      </p>
+      <p class="text-[10px] text-slate-500">🟢 سهل → 🟡 متوسط → 🔴 صعب · املأ الفراغ أو اختر</p>
+      <div class="flex flex-col space-y-2.5" id="mathExamDecExList"></div>
+      <div class="flex gap-2 flex-wrap">
+        <button type="button" onclick="shuffleMathExamDecEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-fuchsia-800 text-xs font-bold border border-fuchsia-200 shadow-sm">مجموعة جديدة 🔀</button>
+        <button type="button" onclick="resetMathExamDecEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkMathExamDecEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="mathExamDecResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center"></div>
     </div>
   </section>
 
@@ -2494,14 +2587,69 @@
       <p class="text-[11px]">تشكّل عملية التقطير مع عمليتي الترسيب والترشيح في فصل مكوّنات مزيج عن بعضها.</p>
     </div>
 
-    <p class="text-xs font-bold text-slate-700">تمارين — اختر الإجابة الصحيحة:</p>
-    <div class="flex flex-col space-y-2" id="distillExList"></div>
-    <div class="flex gap-2 flex-wrap">
-      <button type="button" onclick="shuffleDistillEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-cyan-100 text-cyan-800 text-xs font-bold border border-cyan-200">تمارين مختلفة 🔀</button>
-      <button type="button" onclick="resetDistillEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
-      <button type="button" onclick="checkDistillEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+    <!-- تمارين عملية على المخطط -->
+    <div class="rounded-2xl border-2 border-cyan-300 bg-cyan-50/50 p-3 space-y-3">
+      <p class="text-xs font-extrabold text-cyan-900 flex items-center gap-1">
+        <span class="material-symbols-outlined text-[18px]">science</span>
+        تمارين عملية بالصورة — اقرأ المخطط وأجب
+      </p>
+
+      <!-- مخطط مرقم للتدريب -->
+      <div class="bg-white rounded-xl p-2 border border-cyan-100">
+        <p class="text-[10px] font-bold text-slate-600 mb-1 text-center">مخطط الجهاز (للتدريب)</p>
+        <svg viewBox="0 0 320 160" class="w-full max-w-sm mx-auto" xmlns="http://www.w3.org/2000/svg">
+          <rect x="15" y="125" width="60" height="22" rx="4" fill="#fef3c7" stroke="#f59e0b"/>
+          <path d="M30 125 Q35 112 40 125 Q45 112 50 125 Q55 112 60 125" fill="none" stroke="#ef4444" stroke-width="2"/>
+          <text x="45" y="140" text-anchor="middle" font-size="9" fill="#92400e" font-weight="bold">موقد</text>
+          <ellipse cx="45" cy="100" rx="26" ry="10" fill="#bae6fd" stroke="#0284c7"/>
+          <rect x="19" y="72" width="52" height="28" fill="#bae6fd" stroke="#0284c7"/>
+          <ellipse cx="45" cy="72" rx="26" ry="8" fill="#7dd3fc" stroke="#0284c7"/>
+          <circle cx="35" cy="95" r="2" fill="#475569"/><circle cx="50" cy="100" r="2" fill="#475569"/><circle cx="55" cy="90" r="2" fill="#475569"/>
+          <text x="45" y="88" text-anchor="middle" font-size="8" fill="#0c4a6e" font-weight="bold">ماء+ملح</text>
+          <rect x="40" y="42" width="10" height="30" fill="#e0f2fe" stroke="#0284c7"/>
+          <path d="M45 40 L45 22 L115 22" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 2"/>
+          <polygon points="115,18 125,22 115,26" fill="#38bdf8"/>
+          <text x="80" y="16" text-anchor="middle" font-size="9" fill="#0284c7" font-weight="bold">بخار</text>
+          <rect x="125" y="14" width="90" height="14" rx="3" fill="#e0f2fe" stroke="#0284c7"/>
+          <rect x="140" y="6" width="60" height="7" rx="2" fill="#93c5fd" stroke="#3b82f6"/>
+          <text x="170" y="11" text-anchor="middle" font-size="7" fill="#1e40af" font-weight="bold">ماء بارد</text>
+          <path d="M215 28 L215 55" fill="none" stroke="#38bdf8" stroke-width="2"/>
+          <polygon points="211,55 215,65 219,55" fill="#38bdf8"/>
+          <text x="230" y="48" font-size="8" fill="#0e7490" font-weight="bold">تكثّف</text>
+          <rect x="190" y="70" width="50" height="40" rx="2" fill="#e0f2fe" stroke="#0284c7"/>
+          <ellipse cx="215" cy="70" rx="25" ry="7" fill="#7dd3fc" stroke="#0284c7"/>
+          <ellipse cx="215" cy="110" rx="25" ry="7" fill="#bae6fd" stroke="#0284c7"/>
+          <text x="215" y="95" text-anchor="middle" font-size="9" fill="#0c4a6e" font-weight="bold">قُطار</text>
+          <text x="215" y="130" text-anchor="middle" font-size="8" fill="#059669" font-weight="bold">ماء مقطّر</text>
+        </svg>
+        <p class="text-[9px] text-center text-cyan-700 font-bold mt-1">تسخين → بخار → تبريد → ماء نقي</p>
+      </div>
+
+      <!-- ترتيب الخطوات -->
+      <div class="bg-white rounded-xl p-2.5 border border-cyan-100 space-y-2">
+        <p class="text-[11px] font-extrabold text-slate-800">① رتّب مراحل التقطير (1 ← 4):</p>
+        <div class="grid grid-cols-1 gap-1.5" id="distillOrderLab"></div>
+        <button type="button" onclick="checkDistillOrderLab()" class="w-full py-1.5 rounded-lg bg-cyan-600 text-white text-[11px] font-bold">تحقق من الترتيب ✓</button>
+        <div id="distillOrderLabResult" class="hidden text-[11px] font-bold text-center p-1.5 rounded-lg"></div>
+      </div>
+
+      <!-- مصير العناصر -->
+      <div class="bg-white rounded-xl p-2.5 border border-cyan-100 space-y-2">
+        <p class="text-[11px] font-extrabold text-slate-800">② أين يذهب كل عنصر بعد التجربة؟</p>
+        <div class="space-y-1.5" id="distillFateLab"></div>
+        <button type="button" onclick="checkDistillFateLab()" class="w-full py-1.5 rounded-lg bg-sky-600 text-white text-[11px] font-bold">تحقق ✓</button>
+        <div id="distillFateLabResult" class="hidden text-[11px] font-bold text-center p-1.5 rounded-lg"></div>
+      </div>
+
+      <p class="text-[11px] font-extrabold text-cyan-900 pt-1">③ أسئلة اختيار من متعدد:</p>
+      <div class="flex flex-col space-y-2" id="distillExList"></div>
+      <div class="flex gap-2 flex-wrap">
+        <button type="button" onclick="shuffleDistillEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-cyan-800 text-xs font-bold border border-cyan-200">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetDistillEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkDistillEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="distillResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center"></div>
     </div>
-    <div id="distillResult" class="hidden p-2 rounded-xl text-[11px] font-bold border"></div>
   </section>
 
   <!-- فيزياء · الضغط الجوي -->
@@ -5540,7 +5688,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
 
     const SUBJECT_TITLES = {
     home: 'الرئيسية · الأدوات والمسح',
-    math: '📐 الرياضيات · فرض تأليفي · قوى · أولية',
+    math: '📐 الرياضيات · فرض ديسمبر · قوى · هندسة',
     arabic: '📖 العربية · جملة فعلية · إنتاج كتابي · قواعد',
     french: '🇫🇷 الفرنسية · Verbes pronominaux · Passé composé',
     english: '🇬🇧 الإنجليزية',
@@ -5560,7 +5708,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
-      'mathSynthSection',      // رياضيات — فرض تأليفي (الأحدث)
+      'mathExamDecSection',    // رياضيات — فرض ديسمبر (الأحدث)
+      'mathSynthSection',      // رياضيات — فرض تأليفي
       'ecosystemSection',      // س.ح.أ — وسط بيئي
       'mathExam2Section',      // رياضيات — فرض مراقبة
       'womenRightsSection',    // مدنية — حقوق المرأة
@@ -5610,7 +5759,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       geo: 'populationSection',
       arabic: 'verbFormsSection',
       science: 'ecosystemSection',
-      math: 'mathSynthSection',
+      math: 'mathExamDecSection',
       islamic: 'duaSection',
       history: 'egyptSection',
       physics: 'atmPressureSection',
@@ -5654,7 +5803,10 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     renderNatOpsEx();
     renderMathExam2Ex();
     renderMathSynthEx();
+    renderMathExamDecEx();
     renderEcosystemEx();
+    renderDistillEx();
+    initDistillLabs();
     renderDuaEx();
     renderAthensEx();
     renderEgyptEx();
@@ -6937,6 +7089,162 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     showToast('تم التصفير ↺');
   };
 
+  // ——— رياضيات · فرض ديسمبر: تمارين تصاعدية + فراغات + وضعيات ———
+  // type: 'mcq' | 'blank' · level: 1 سهل | 2 متوسط | 3 صعب
+  const MATH_EXAM_DEC_BANK = [
+    // —— المستوى 1: سهل ——
+    { id: 'md1', level: 1, type: 'blank', label: '√49 = ……', answer: '7', hint: 'الجذر التربيعي' },
+    { id: 'md2', level: 1, type: 'blank', label: '5² = ……', answer: '25', hint: '5×5' },
+    { id: 'md3', level: 1, type: 'blank', label: '2³ = ……', answer: '8', hint: '2×2×2' },
+    { id: 'md4', level: 1, type: 'mcq', label: 'a⁰ (حيث a ≠ 0) يساوي:', answer: '1', choices: ['0', '1', 'a', 'غير معرّف'] },
+    { id: 'md5', level: 1, type: 'mcq', label: 'مجموع زوايا أي مثلث:', answer: '180°', choices: ['90°', '180°', '360°', '270°'] },
+    { id: 'md6', level: 1, type: 'blank', label: 'زاويتان متتامتان مجموعهما …… درجة', answer: '90', hint: 'متتامتان' },
+    { id: 'md7', level: 1, type: 'blank', label: 'زاويتان متكاملتان مجموعهما …… درجة', answer: '180', hint: 'متكاملتان' },
+    { id: 'md8', level: 1, type: 'mcq', label: 'قاعدة القسمة على 4 تعتمد على:', answer: 'آخر رقمين', choices: ['أول رقم', 'آخر رقمين', 'مجموع الأرقام', 'عدد الأرقام'] },
+    // —— المستوى 2: متوسط ——
+    { id: 'md9', level: 2, type: 'blank', label: '2 × √49 + 3 × 5² = ……', answer: '89', hint: '2×7 + 3×25' },
+    { id: 'md10', level: 2, type: 'blank', label: '11⁶ × 11² = 11^……', answer: '8', hint: 'm+n' },
+    { id: 'md11', level: 2, type: 'blank', label: '3² × 3⁵ = 3^……', answer: '7', hint: 'اجمع الأسس' },
+    { id: 'md12', level: 2, type: 'mcq', label: 'وضعية: باقي قسمة 354 على 4 يساوي 2. الرقم a في 35a هو:', answer: '4', choices: ['2', '3', '4', '5'] },
+    { id: 'md13', level: 2, type: 'blank', label: 'مساحة مثلث قاعدته 6 cm وارتفاعه 2.5 cm = …… cm²', answer: '7.5', hint: '½×ق×ع' },
+    { id: 'md14', level: 2, type: 'mcq', label: 'وضعية: نقطة تبعد 3 cm عن المركز A ونصف القطر 3 cm. النقطة:', answer: 'على الدائرة', choices: ['داخل الدائرة', 'على الدائرة', 'خارج الدائرة', 'في المركز'] },
+    { id: 'md15', level: 2, type: 'blank', label: 'منصف زاوية قياسها 40° يعطي زاويتين كل منهما ……°', answer: '20', hint: 'نصف' },
+    { id: 'md16', level: 2, type: 'mcq', label: 'شرط الباقي r في القسمة الإقليدية:', answer: '0 ≤ r < القاسم', choices: ['r ≥ القاسم', '0 ≤ r < القاسم', 'r = 0 فقط', 'r > القاسم'] },
+    { id: 'md17', level: 2, type: 'blank', label: 'عدد يقبل القسمة على 9: مجموع أرقامه يجب أن يقبل القسمة على ……', answer: '9', hint: 'قاعدة 9' },
+    // —— المستوى 3: صعب ——
+    { id: 'md18', level: 3, type: 'blank', label: 'وضعية حساب: (11² − 2³) − (6 × 2³) = ……', answer: '65', hint: '(121-8)-48' },
+    { id: 'md19', level: 3, type: 'blank', label: '7² × 2³ + 7² × 91 + 7² × 1 = ……', answer: '4900', hint: '7²(8+91+1)' },
+    { id: 'md20', level: 3, type: 'mcq', label: 'وضعية: a = 4b + 5. هل هي قسمة إقليدية على 4؟', answer: 'لا (لأن 5 ≥ 4)', choices: ['نعم دائماً', 'لا (لأن 5 ≥ 4)', 'نعم إذا b=0', 'لا علاقة'] },
+    { id: 'md21', level: 3, type: 'blank', label: 'وضعية هندسية: ÂBC = 130° و ÂCB = 25°. الزاوية عند A = ……°', answer: '25', hint: '180-130-25' },
+    { id: 'md22', level: 3, type: 'blank', label: 'D(18) حيث 18 = 2¹×3² = (1+1)(2+1) = ……', answer: '6', hint: 'عدد القواسم' },
+    { id: 'md23', level: 3, type: 'mcq', label: 'وضعية: مستقيم يقطع دائرة في نقطتين → الوضع النسبي:', answer: 'متقاطعان', choices: ['مماس', 'متقاطعان', 'منفصلان', 'متوازيان'] },
+    { id: 'md24', level: 3, type: 'blank', label: 'أكتب 288 على شكل جداء عوامل أولية: 288 = 2^…… × 3²', answer: '5', hint: '288÷2÷2÷2÷2÷2=9' },
+    { id: 'md25', level: 3, type: 'blank', label: 'وضعية: عدد من الشكل 1●3●● يقبل القسمة على 25 و9. خانة العشرات للـ25 غالباً تنتهي بـ …… أو 00/50/75', answer: '00 أو 25 أو 50 أو 75', hint: 'قاعدة 25' }
+  ];
+  let mathExamDecActive = [];
+
+  function pickMathExamDecSet() {
+    const easy = shuffleArray(MATH_EXAM_DEC_BANK.filter(x => x.level === 1)).slice(0, 3);
+    const mid = shuffleArray(MATH_EXAM_DEC_BANK.filter(x => x.level === 2)).slice(0, 4);
+    const hard = shuffleArray(MATH_EXAM_DEC_BANK.filter(x => x.level === 3)).slice(0, 3);
+    mathExamDecActive = [...easy, ...mid, ...hard].map(item => ({
+      ...item,
+      choices: item.choices ? shuffleArray(item.choices.slice()) : undefined
+    }));
+  }
+
+  function levelBadge(level) {
+    if (level === 1) return '<span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-green-100 text-green-800">🟢 سهل</span>';
+    if (level === 2) return '<span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-amber-100 text-amber-800">🟡 متوسط</span>';
+    return '<span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-red-100 text-red-800">🔴 صعب</span>';
+  }
+
+  function renderMathExamDecEx() {
+    const el = document.getElementById('mathExamDecExList');
+    if (!el) return;
+    if (!mathExamDecActive.length) pickMathExamDecSet();
+    el.innerHTML = '';
+    mathExamDecActive.forEach((item, i) => {
+      let inputHtml = '';
+      if (item.type === 'blank') {
+        inputHtml = `<div class="flex items-center gap-2">
+          <input id="${item.id}" type="text" inputmode="text" placeholder="اكتب الجواب هنا ……" class="flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[11px] font-bold bg-white text-center" />
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+        <p class="text-[9px] text-slate-400">تلميح: ${item.hint || '—'}</p>`;
+      } else {
+        const opts = (item.choices || []).map(c => `<option value="${c}">${c}</option>`).join('');
+        inputHtml = `<div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— اختر —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>`;
+      }
+      const border = item.level === 1 ? 'border-green-200' : item.level === 2 ? 'border-amber-200' : 'border-red-200';
+      el.innerHTML += `<div class="bg-white rounded-xl p-2.5 border-2 ${border} shadow-sm space-y-1.5">
+        <div class="flex items-center justify-between gap-2">
+          <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+          ${levelBadge(item.level)}
+        </div>
+        ${inputHtml}
+      </div>`;
+    });
+    const res = document.getElementById('mathExamDecResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleMathExamDecEx = function () {
+    pickMathExamDecSet();
+    renderMathExamDecEx();
+    showToast('مجموعة جديدة تصاعدية 🔀');
+  };
+
+  window.checkMathExamDecEx = function () {
+    let ok = 0;
+    mathExamDecActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      const raw = (sel.value || '').trim();
+      const norm = raw.replace(/\s+/g, '').replace(/°/g, '');
+      const ans = String(item.answer).replace(/\s+/g, '').replace(/°/g, '');
+      // قبول إجابات قريبة للفراغات الرقمية
+      let good = norm === ans || raw === item.answer;
+      if (!good && item.type === 'blank') {
+        const n = parseFloat(raw.replace(',', '.'));
+        const a = parseFloat(String(item.answer).replace(',', '.'));
+        if (!isNaN(n) && !isNaN(a) && Math.abs(n - a) < 0.01) good = true;
+      }
+      if (good) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = item.type === 'blank'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-green-400 text-[11px] font-bold bg-green-50 text-center'
+          : 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (raw === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = item.type === 'blank'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-amber-300 text-[11px] font-bold bg-amber-50 text-center'
+          : 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = item.type === 'blank'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-red-400 text-[11px] font-bold bg-red-50 text-center'
+          : 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('mathExamDecResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = mathExamDecActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border text-center ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 ممتاز! أتقنت المستويات الثلاثة' : 'النتيجة: ' + ok + ' / ' + total + ' — راجع التلميحات';
+    }
+    showToast(ok + ' / ' + mathExamDecActive.length);
+  };
+
+  window.resetMathExamDecEx = function () {
+    mathExamDecActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = item.type === 'blank'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[11px] font-bold bg-white text-center'
+          : 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('mathExamDecResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
   // ——— س.ح.أ · الوسط البيئي ———
   const ECOSYSTEM_BANK = [
     { id: 'eco1', label: 'الوسط البيئي يتكوّن من:', answer: 'كائنات حية وعوامل لا حية', choices: ['كائنات حية فقط', 'كائنات حية وعوامل لا حية', 'عوامل لا حية فقط', 'صخور فقط'] },
@@ -7544,7 +7852,95 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     });
     const res = document.getElementById('distillResult');
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    initDistillLabs();
     showToast('تم التصفير ↺');
+  };
+
+  // تمارين عملية مصوّرة: ترتيب الخطوات + مصير العناصر
+  const DISTILL_ORDER_STEPS = [
+    { id: 'do1', text: 'تسخين الماء المالح حتى الغليان', order: 1 },
+    { id: 'do2', text: 'صعود بخار الماء في الأنبوب', order: 2 },
+    { id: 'do3', text: 'تبريد البخار بماء بارد (تكثّف)', order: 3 },
+    { id: 'do4', text: 'تجميع الماء المقطّر (القُطار)', order: 4 }
+  ];
+  const DISTILL_FATE_ITEMS = [
+    { id: 'df1', label: 'الملح', answer: 'يبقى في الإناء الأصلي', choices: ['يصعد مع البخار', 'يبقى في الإناء الأصلي', 'يتحول إلى قُطار', 'يذوب في الماء البارد'] },
+    { id: 'df2', label: 'الماء (من المزيج)', answer: 'يتبخّر ثم يتكثّف قُطاراً', choices: ['يبقى مع الملح دائماً', 'يتبخّر ثم يتكثّف قُطاراً', 'يختفي', 'يصبح ملحاً'] },
+    { id: 'df3', label: 'البخار في الأنبوب', answer: 'يتكثّف إلى قطرات ماء', choices: ['يبقى بخاراً إلى الأبد', 'يتكثّف إلى قطرات ماء', 'يصبح ملحاً', 'يعود موقداً'] },
+    { id: 'df4', label: 'القُطار الناتج', answer: 'ماء مقطّر بدون ملح', choices: ['ماء أكثر ملوحة', 'ماء مقطّر بدون ملح', 'ملح نقي', 'مزيج غير متجانس'] }
+  ];
+
+  function initDistillLabs() {
+    const orderEl = document.getElementById('distillOrderLab');
+    if (orderEl) {
+      const shuffled = shuffleArray(DISTILL_ORDER_STEPS.slice());
+      orderEl.innerHTML = shuffled.map(s => `
+        <div class="flex items-center gap-2 bg-cyan-50/80 rounded-lg p-1.5 border border-cyan-100">
+          <select id="${s.id}" class="w-14 px-1 py-1 rounded-lg border border-slate-200 text-[11px] font-bold bg-white text-center">
+            <option value="">—</option>
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
+          </select>
+          <span class="text-[11px] font-bold text-slate-800 flex-1">${s.text}</span>
+        </div>`).join('');
+    }
+    const fateEl = document.getElementById('distillFateLab');
+    if (fateEl) {
+      fateEl.innerHTML = DISTILL_FATE_ITEMS.map(item => {
+        const opts = shuffleArray(item.choices.slice()).map(c => `<option value="${c}">${c}</option>`).join('');
+        return `<div class="flex flex-col gap-1 bg-sky-50/80 rounded-lg p-1.5 border border-sky-100">
+          <p class="text-[11px] font-bold text-slate-800">${item.label}</p>
+          <select id="${item.id}" class="w-full px-2 py-1 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">
+            <option value="">— اختر —</option>${opts}
+          </select>
+        </div>`;
+      }).join('');
+    }
+    const or = document.getElementById('distillOrderLabResult');
+    if (or) { or.classList.add('hidden'); or.innerHTML = ''; }
+    const fr = document.getElementById('distillFateLabResult');
+    if (fr) { fr.classList.add('hidden'); fr.innerHTML = ''; }
+  }
+
+  window.checkDistillOrderLab = function () {
+    let ok = 0;
+    DISTILL_ORDER_STEPS.forEach(s => {
+      const sel = document.getElementById(s.id);
+      if (!sel) return;
+      if (sel.value === String(s.order)) {
+        ok++;
+        sel.className = 'w-14 px-1 py-1 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50 text-center';
+      } else {
+        sel.className = 'w-14 px-1 py-1 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50 text-center';
+      }
+    });
+    const res = document.getElementById('distillOrderLabResult');
+    if (res) {
+      res.classList.remove('hidden');
+      res.className = 'text-[11px] font-bold text-center p-1.5 rounded-lg ' + (ok === 4 ? 'bg-green-50 text-green-800' : 'bg-amber-50 text-amber-800');
+      res.innerText = ok === 4 ? '🎉 الترتيب صحيح: تسخين → بخار → تكثّف → قُطار' : 'صحيح: ' + ok + ' / 4 — راقب المخطط';
+    }
+    showToast(ok + ' / 4');
+  };
+
+  window.checkDistillFateLab = function () {
+    let ok = 0;
+    DISTILL_FATE_ITEMS.forEach(item => {
+      const sel = document.getElementById(item.id);
+      if (!sel) return;
+      if (sel.value === item.answer) {
+        ok++;
+        sel.className = 'w-full px-2 py-1 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else {
+        sel.className = 'w-full px-2 py-1 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+    });
+    const res = document.getElementById('distillFateLabResult');
+    if (res) {
+      res.classList.remove('hidden');
+      res.className = 'text-[11px] font-bold text-center p-1.5 rounded-lg ' + (ok === DISTILL_FATE_ITEMS.length ? 'bg-green-50 text-green-800' : 'bg-amber-50 text-amber-800');
+      res.innerText = ok === DISTILL_FATE_ITEMS.length ? '🎉 ممتاز! فهمت مصير كل عنصر' : 'صحيح: ' + ok + ' / ' + DISTILL_FATE_ITEMS.length;
+    }
+    showToast(ok + ' / ' + DISTILL_FATE_ITEMS.length);
   };
 
   // ——— المقاومات والمكثفات (تمارين عملية بشريط الألوان) ———
@@ -7851,7 +8247,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
   };
 
-  const DISTILL_FATE_ITEMS = [
+  const DISTILL_FATE_LEGACY = [
     { id: 'ft1', label: 'الملح بعد غليان الماء وتبخّره', answer: 'يبقى في الإناء الأصلي (الدورق)', options: ['يبقى في الإناء الأصلي (الدورق)', 'ينزل مع القُطار', 'يتحوّل إلى ماء بارد'] },
     { id: 'ft2', label: 'بخار الماء عند مروره في الأنبوب المبرّد', answer: 'يتكثّف ويتحوّل إلى قطرات ماء نقي', options: ['يبقى بخاراً في الهواء', 'يتكثّف ويتحوّل إلى قطرات ماء نقي', 'يختلط بالملح مجدداً'] },
     { id: 'ft3', label: 'السائل المتجمّع في الإناء الثاني (القُطار)', answer: 'ماء نقي (بدون ملح)', options: ['ماء مالح مركّز', 'ماء نقي (بدون ملح)', 'ماء الحنفية'] }
@@ -7860,7 +8256,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
   function renderDistillFate() {
     const list = document.getElementById('distillFateList');
     if (!list) return;
-    list.innerHTML = DISTILL_FATE_ITEMS.map((item, idx) => `
+    list.innerHTML = DISTILL_FATE_LEGACY.map((item, idx) => `
       <div class="bg-slate-50 p-2 rounded-lg border border-slate-200 space-y-1">
         <p class="text-[11px] font-bold text-slate-800">${idx + 1}) ${item.label}:</p>
         <select id="fate_${item.id}" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">
@@ -7873,7 +8269,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
 
   window.checkDistillFate = function () {
     let ok = 0;
-    DISTILL_FATE_ITEMS.forEach(item => {
+    DISTILL_FATE_LEGACY.forEach(item => {
       const sel = document.getElementById('fate_' + item.id);
       if (!sel) return;
       if (sel.value === item.answer) {
