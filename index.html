@@ -7147,11 +7147,12 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     mathExamDecActive.forEach((item, i) => {
       let inputHtml = '';
       if (item.type === 'blank') {
-        inputHtml = `<div class="flex items-center gap-2">
-          <input id="${item.id}" type="text" inputmode="text" placeholder="اكتب الجواب هنا ……" class="flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[11px] font-bold bg-white text-center" />
-          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        inputHtml = `<div class="flex items-center gap-2" dir="ltr">
+          <input id="${item.id}" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="..." class="flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[12px] font-bold bg-white text-left" style="direction:ltr;text-align:left" />
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4" dir="rtl"></span>
         </div>
-        <p class="text-[9px] text-slate-400">تلميح: ${item.hint || '—'}</p>`;
+        <p class="text-[9px] text-slate-400" dir="rtl">تلميح: ${item.hint || '—'}</p>
+        <p id="ans_${item.id}" class="hidden text-[10px] font-bold text-emerald-700 bg-emerald-50 rounded-lg px-2 py-1 border border-emerald-200" dir="rtl"></p>`;
       } else {
         const opts = (item.choices || []).map(c => `<option value="${c}">${c}</option>`).join('');
         inputHtml = `<div class="flex items-center gap-2">
@@ -7159,7 +7160,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
             <option value="">— اختر —</option>${opts}
           </select>
           <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
-        </div>`;
+        </div>
+        <p id="ans_${item.id}" class="hidden text-[10px] font-bold text-emerald-700 bg-emerald-50 rounded-lg px-2 py-1 border border-emerald-200" dir="rtl"></p>`;
       }
       const border = item.level === 1 ? 'border-green-200' : item.level === 2 ? 'border-amber-200' : 'border-red-200';
       el.innerHTML += `<div class="bg-white rounded-xl p-2.5 border-2 ${border} shadow-sm space-y-1.5">
@@ -7185,11 +7187,11 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     mathExamDecActive.forEach(item => {
       const sel = document.getElementById(item.id);
       const fb = document.getElementById('fb_' + item.id);
+      const ansEl = document.getElementById('ans_' + item.id);
       if (!sel || !fb) return;
       const raw = (sel.value || '').trim();
       const norm = raw.replace(/\s+/g, '').replace(/°/g, '');
       const ans = String(item.answer).replace(/\s+/g, '').replace(/°/g, '');
-      // قبول إجابات قريبة للفراغات الرقمية
       let good = norm === ans || raw === item.answer;
       if (!good && item.type === 'blank') {
         const n = parseFloat(raw.replace(',', '.'));
@@ -7201,20 +7203,19 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
         fb.innerText = '✔';
         fb.className = 'text-[11px] font-bold text-green-600 w-4';
         sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-green-400 text-[11px] font-bold bg-green-50 text-center'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-green-400 text-[12px] font-bold bg-green-50 text-left'
           : 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
-      } else if (raw === '') {
-        fb.innerText = '؟';
-        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
-        sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-amber-300 text-[11px] font-bold bg-amber-50 text-center'
-          : 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+        if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerText = ''; }
       } else {
-        fb.innerText = '✘';
-        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        fb.innerText = raw === '' ? '؟' : '✘';
+        fb.className = 'text-[11px] font-bold ' + (raw === '' ? 'text-amber-600' : 'text-red-600') + ' w-4';
         sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-red-400 text-[11px] font-bold bg-red-50 text-center'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-red-400 text-[12px] font-bold bg-red-50 text-left'
           : 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+        if (ansEl) {
+          ansEl.classList.remove('hidden');
+          ansEl.innerText = '✅ الإجابة الصحيحة: ' + item.answer;
+        }
       }
       fb.classList.remove('hidden');
     });
@@ -7223,7 +7224,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       res.classList.remove('hidden');
       const total = mathExamDecActive.length;
       res.className = 'p-2 rounded-xl text-[11px] font-bold border text-center ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
-      res.innerText = ok === total ? '🎉 ممتاز! أتقنت المستويات الثلاثة' : 'النتيجة: ' + ok + ' / ' + total + ' — راجع التلميحات';
+      res.innerText = ok === total ? '🎉 ممتاز! كل الإجابات صحيحة' : 'النتيجة: ' + ok + ' / ' + total + ' — انظر الإجابة الصحيحة تحت كل سؤال';
     }
     showToast(ok + ' / ' + mathExamDecActive.length);
   };
@@ -7232,13 +7233,15 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     mathExamDecActive.forEach(item => {
       const sel = document.getElementById(item.id);
       const fb = document.getElementById('fb_' + item.id);
+      const ansEl = document.getElementById('ans_' + item.id);
       if (sel) {
         sel.value = '';
         sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[11px] font-bold bg-white text-center'
+          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[12px] font-bold bg-white text-left'
           : 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
       }
       if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerText = ''; }
     });
     const res = document.getElementById('mathExamDecResult');
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
