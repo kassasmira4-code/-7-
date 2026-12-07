@@ -527,20 +527,27 @@
     </div>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
-    <button type="button" onclick="switchSubject('math')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-fuchsia-600 to-pink-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-fuchsia-300">
-      <span class="text-2xl shrink-0">📏</span>
+    <button type="button" onclick="switchSubject('arabic')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-rose-600 to-red-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-rose-300">
+      <span class="text-2xl shrink-0">📝</span>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-1.5 flex-wrap">
-          <p class="text-[12px] font-extrabold truncate">فرض تأليفي · قوى وهندسة (ديسمبر)</p>
+          <p class="text-[12px] font-extrabold truncate">المبني للمجهول · الجملة الفعلية</p>
           <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-yellow-300 text-yellow-900">الأحدث</span>
         </div>
-        <p class="text-[10px] text-fuchsia-100 mt-0.5">رياضيات · اقرأ الدرس ثم حلّ التمارين</p>
+        <p class="text-[10px] text-rose-100 mt-0.5">عربية · اقرأ الدرس ثم حلّ التمارين</p>
       </div>
-      <span class="material-symbols-outlined text-[20px] text-fuchsia-100 shrink-0">arrow_back</span>
+      <span class="material-symbols-outlined text-[20px] text-rose-100 shrink-0">arrow_back</span>
     </button>
 
     <p class="text-[9px] font-bold text-amber-800/70 px-0.5">دروس مضافة سابقاً</p>
     <div class="grid grid-cols-2 gap-1.5">
+      <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-fuchsia-200 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">📏</span>
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-800 truncate">فرض قوى وهندسة</p>
+          <p class="text-[9px] text-fuchsia-600">رياضيات</p>
+        </div>
+      </button>
       <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-violet-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">🔢</span>
         <div class="min-w-0">
@@ -2280,6 +2287,104 @@
         <button type="button" onclick="checkVerbFormsEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow">تحقق ✓</button>
       </div>
       <div id="verbFormsResult" class="hidden p-2 rounded-xl text-[11px] font-bold border"></div>
+    </div>
+  </section>
+
+  <!-- عربية · المبني للمجهول والجملة الفعلية البسيطة -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-rose-400 flex flex-col space-y-3" id="passiveVoiceSection" data-subject="arabic">
+    <div class="flex items-center gap-2">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-rose-500 to-red-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">edit_note</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">المبني للمجهول · الجملة الفعلية</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-rose-500 text-white">جديد</span>
+        </div>
+        <span class="text-[11px] text-slate-500">نائب الفاعل · تحويل المعلوم → المجهول · 7 أساسي</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-rose-600 via-red-600 to-pink-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-rose-100 mb-1">الدرس 6 — الأشكال الأساسية للجملة الفعلية البسيطة</p>
+      <p class="text-[12px] leading-relaxed">الشكل: <b>فعل مبني للمجهول + نائب فاعل</b> · أو مع متمّم.</p>
+    </div>
+
+    <div class="rounded-2xl border border-rose-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-rose-800">① الشكلان الأساسيان</p>
+      <div class="grid grid-cols-1 gap-2 text-[11px]">
+        <div class="bg-rose-50 rounded-xl p-2.5 border border-rose-100">
+          <p class="font-bold text-rose-900">الشكل 1</p>
+          <p class="text-slate-700"><b>فعل مبني للمجهول</b> + <b>نائب فاعل</b></p>
+          <p class="text-slate-500 mt-1">مثال: <b>كُتِبَ الدرسُ</b></p>
+        </div>
+        <div class="bg-pink-50 rounded-xl p-2.5 border border-pink-100">
+          <p class="font-bold text-pink-900">الشكل 2</p>
+          <p class="text-slate-700"><b>فعل مبني للمجهول</b> + <b>نائب فاعل</b> + <b>متمّم</b></p>
+          <p class="text-slate-500 mt-1">مثال: <b>وُهِبَ المواطنُ وطنَه الحبَّ</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-amber-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-amber-800">② من المعلوم إلى المجهول</p>
+      <ul class="text-[11px] text-slate-700 space-y-1.5">
+        <li>• يُحذف <b>الفاعل</b> فيصير المفعول به <b>نائب فاعل</b> (مرفوع)</li>
+        <li>• يُغيَّر الفعل إلى صيغة المبني للمجهول: فَعَلَ → <b>فُعِلَ</b> · يَفْعَلُ → <b>يُفْعَلُ</b></li>
+        <li>• مثال: <b>زيّن التلاميذُ ردهةَ المدرسة بالورود</b> → <b>زُيِّنَتْ ردهةُ المدرسة بالورود</b></li>
+        <li>• مثال: <b>أكل الأسدُ الثورين</b> → <b>أُكِلَ الثوران</b></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-sky-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-sky-800">③ وظيفة المكوّنات (من النص)</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[10px] border-collapse">
+          <thead>
+            <tr class="bg-sky-100 text-sky-900">
+              <th class="border border-sky-200 p-1.5">الجملة</th>
+              <th class="border border-sky-200 p-1.5">الكلمة</th>
+              <th class="border border-sky-200 p-1.5">الوظيفة</th>
+            </tr>
+          </thead>
+          <tbody class="text-center text-slate-700">
+            <tr><td class="border border-sky-100 p-1.5">يَحْلُمُ الرجلُ</td><td class="border border-sky-100 p-1.5 font-bold">الرجلُ</td><td class="border border-sky-100 p-1.5">فاعل</td></tr>
+            <tr class="bg-sky-50/50"><td class="border border-sky-100 p-1.5">ذَكَرَ المهاجرُ وطنَه</td><td class="border border-sky-100 p-1.5 font-bold">وطنَه</td><td class="border border-sky-100 p-1.5">مفعول به</td></tr>
+            <tr><td class="border border-sky-100 p-1.5">وُهِبَ المواطنُ وطنَه الحبَّ</td><td class="border border-sky-100 p-1.5 font-bold">المواطنُ</td><td class="border border-sky-100 p-1.5">نائب فاعل</td></tr>
+            <tr class="bg-sky-50/50"><td class="border border-sky-100 p-1.5">ذُكِرَ الوطنُ</td><td class="border border-sky-100 p-1.5 font-bold">الوطنُ</td><td class="border border-sky-100 p-1.5">نائب فاعل</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-violet-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-violet-800">④ قواعد مهمّة (خلاصة الدفتر)</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• نائب الفاعل يحلّ محلّ الفاعل المحذوف ويكون <b>مرفوعاً</b></li>
+        <li>• الأفعال المتعدّية إلى مفعول به واحد قابلة للتحويل إلى المجهول بسهولة</li>
+        <li>• الفعل اللازم (لا يحتاج مفعولاً) لا يُبنى عادة للمجهول بنفس السهولة</li>
+        <li>• «يُغرَسُ الوطنُ في القلب» — الفاعل محذوف، <b>الوطنُ</b> نائب فاعل</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• معلوم = نعرف الفاعل · مجهول = الفاعل محذوف + نائب فاعل</p>
+      <p>• فَعَلَ → فُعِلَ · المفعول به يصبح مرفوعاً (نائب فاعل)</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-rose-200 bg-rose-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-rose-900 flex items-center gap-1">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        تمارين مميّزة — المبني للمجهول
+      </p>
+      <div class="flex flex-col space-y-2" id="passiveVoiceExList"></div>
+      <div class="flex gap-2 flex-wrap">
+        <button type="button" onclick="shufflePassiveVoiceEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-rose-800 text-xs font-bold border border-rose-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetPassiveVoiceEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkPassiveVoiceEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="passiveVoiceResult" class="hidden p-2 rounded-xl text-[11px] font-bold border"></div>
     </div>
   </section>
 
@@ -5689,7 +5794,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     const SUBJECT_TITLES = {
     home: 'الرئيسية · الأدوات والمسح',
     math: '📐 الرياضيات · فرض ديسمبر · قوى · هندسة',
-    arabic: '📖 العربية · جملة فعلية · إنتاج كتابي · قواعد',
+    arabic: '📖 العربية · مبني للمجهول · جملة فعلية',
     french: '🇫🇷 الفرنسية · Verbes pronominaux · Passé composé',
     english: '🇬🇧 الإنجليزية',
     civic: '⚖️ التربية المدنية · حقوق المرأة · المساواة',
@@ -5708,7 +5813,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
-      'mathExamDecSection',    // رياضيات — فرض ديسمبر (الأحدث)
+      'passiveVoiceSection',   // عربية — مبني للمجهول (الأحدث)
+      'mathExamDecSection',    // رياضيات — فرض ديسمبر
       'mathSynthSection',      // رياضيات — فرض تأليفي
       'ecosystemSection',      // س.ح.أ — وسط بيئي
       'mathExam2Section',      // رياضيات — فرض مراقبة
@@ -5757,7 +5863,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       french: 'passeComposeSection',
       tech: 'resistorCapSection',
       geo: 'populationSection',
-      arabic: 'verbFormsSection',
+      arabic: 'passiveVoiceSection',
       science: 'ecosystemSection',
       math: 'mathExamDecSection',
       islamic: 'duaSection',
@@ -5804,6 +5910,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     renderMathExam2Ex();
     renderMathSynthEx();
     renderMathExamDecEx();
+    renderPassiveVoiceEx();
     renderEcosystemEx();
     renderDistillEx();
     initDistillLabs();
@@ -6768,6 +6875,113 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     showToast('تم التصفير ↺');
   };
 
+  // ——— عربية · المبني للمجهول والجملة الفعلية ———
+  const PASSIVE_VOICE_BANK = [
+    { id: 'pv1', label: 'في «ذُكِرَ الوطنُ» كلمة الوطنُ هي:', answer: 'نائب فاعل', choices: ['فاعل', 'مفعول به', 'نائب فاعل', 'مبتدأ'] },
+    { id: 'pv2', label: 'في «يَحْلُمُ الرجلُ» كلمة الرجلُ هي:', answer: 'فاعل', choices: ['نائب فاعل', 'فاعل', 'مفعول به', 'صفة'] },
+    { id: 'pv3', label: 'في «ذَكَرَ المهاجرُ وطنَه» كلمة وطنَه هي:', answer: 'مفعول به', choices: ['فاعل', 'نائب فاعل', 'مفعول به', 'حال'] },
+    { id: 'pv4', label: 'تحويل «أكل الأسدُ الثورين» إلى المجهول:', answer: 'أُكِلَ الثوران', choices: ['أكل الثوران الأسد', 'أُكِلَ الثوران', 'يُؤكل الأسد', 'أَكَلَ الثورين'] },
+    { id: 'pv5', label: 'عند البناء للمجهول، الفاعل:', answer: 'يُحذف', choices: ['يبقى كما هو', 'يُحذف', 'يصبح مفعولاً به', 'يُنصب'] },
+    { id: 'pv6', label: 'المفعول به عند التحويل إلى المجهول يصبح:', answer: 'نائب فاعل (مرفوع)', choices: ['مفعولاً به منصوباً', 'نائب فاعل (مرفوع)', 'فاعلاً منصوباً', 'حالاً'] },
+    { id: 'pv7', label: 'صيغة فَعَلَ في المبني للمجهول غالباً:', answer: 'فُعِلَ', choices: ['يَفْعَلُ', 'فُعِلَ', 'افْعَلْ', 'فاعل'] },
+    { id: 'pv8', label: '«زُيِّنَتْ ردهةُ المدرسة بالورود» — نائب الفاعل:', answer: 'ردهةُ', choices: ['زُيِّنَتْ', 'ردهةُ', 'بالورود', 'المدرسة فقط كجار'] },
+    { id: 'pv9', label: 'الشكل: فعل مبني للمجهول + نائب فاعل هو:', answer: 'شكل أساسي للجملة الفعلية المجهولة', choices: ['جملة اسمية فقط', 'شكل أساسي للجملة الفعلية المجهولة', 'خطأ نحوي', 'لا يُستعمل في العربية'] },
+    { id: 'pv10', label: 'في «يُغرَسُ الوطنُ في القلب» المكوّن المحذوف هو:', answer: 'الفاعل', choices: ['المفعول به', 'الفاعل', 'الحال', 'التمييز'] },
+    { id: 'pv11', label: 'من حلّ محلّ الفاعل في الجملة المجهولة؟', answer: 'نائب الفاعل', choices: ['المبتدأ', 'نائب الفاعل', 'الخبر', 'النعت'] },
+    { id: 'pv12', label: 'تحويل «رأى التلاميذُ رندا» تقريباً إلى المجهول:', answer: 'رُئِيَتْ رندا', choices: ['رأى رندا التلاميذ', 'رُئِيَتْ رندا', 'ترى رندا', 'رندا رأت'] },
+    { id: 'pv13', label: 'الجملة المبنية للمعلوم تعني أننا:', answer: 'نعرف الفاعل', choices: ['لا نعرف الفاعل', 'نعرف الفاعل', 'حذفنا الفعل', 'لا يوجد مفعول'] },
+    { id: 'pv14', label: 'الجملة المبنية للمجهول تعني أننا:', answer: 'حذفنا الفاعل', choices: ['زدنا فاعلاً', 'حذفنا الفاعل', 'حذفنا الفعل', 'نصبنا الفعل'] },
+    { id: 'pv15', label: '«وُهِبَ المواطنُ وطنَه الحبَّ» — المواطنُ:', answer: 'نائب فاعل', choices: ['فاعل', 'مفعول به', 'نائب فاعل', 'متمّم فقط'] },
+    { id: 'pv16', label: 'الفعل اللازم (بدون مفعول به) عند البناء للمجهول:', answer: 'أصعب / غير معتاد بنفس السهولة', choices: ['أسهل دائماً', 'أصعب / غير معتاد بنفس السهولة', 'ممنوع في كل اللغات', 'لا يتغيّر أبداً'] },
+    { id: 'pv17', label: 'نائب الفاعل حكمه الإعرابي:', answer: 'الرفع', choices: ['النصب', 'الرفع', 'الجر', 'الجزم'] },
+    { id: 'pv18', label: 'مثال صحيح لمبني للمجهول:', answer: 'كُتِبَ الدرسُ', choices: ['كتبَ التلميذُ الدرسَ', 'كُتِبَ الدرسُ', 'يكتبُ التلميذُ', 'اكتبْ الدرسَ'] },
+    { id: 'pv19', label: 'في التحويل: زيّن التلاميذُ الردهةَ →', answer: 'زُيِّنَتْ الردهةُ', choices: ['زيّن الردهة التلاميذ', 'زُيِّنَتْ الردهةُ', 'تزيّن الردهة', 'زيّنوا الردهة'] },
+    { id: 'pv20', label: 'خلاصة الدرس:', answer: 'معلوم/مجهول + نائب فاعل + تحويل فَعَلَ→فُعِلَ', choices: ['أسماء فقط', 'معلوم/مجهول + نائب فاعل + تحويل فَعَلَ→فُعِلَ', 'لا نائب فاعل في العربية', 'المجهول ممنوع'] }
+  ];
+  let passiveVoiceActive = [];
+
+  function pickPassiveVoiceSet() {
+    passiveVoiceActive = shuffleArray(PASSIVE_VOICE_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices)
+    }));
+  }
+
+  function renderPassiveVoiceEx() {
+    const el = document.getElementById('passiveVoiceExList');
+    if (!el) return;
+    if (!passiveVoiceActive.length) pickPassiveVoiceSet();
+    el.innerHTML = '';
+    passiveVoiceActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-rose-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— اختر —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('passiveVoiceResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shufflePassiveVoiceEx = function () {
+    pickPassiveVoiceSet();
+    renderPassiveVoiceEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkPassiveVoiceEx = function () {
+    let ok = 0;
+    passiveVoiceActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      const good = sel.value === item.answer;
+      if (good) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('passiveVoiceResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = passiveVoiceActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 ممتاز! أتقنت المبني للمجهول' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + passiveVoiceActive.length);
+  };
+
+  window.resetPassiveVoiceEx = function () {
+    passiveVoiceActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('passiveVoiceResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
   // ——— تربية مدنية · حقوق المرأة وواجباتها ———
   const WOMEN_RIGHTS_BANK = [
     { id: 'wr1', label: 'من حقوق المرأة كأم:', answer: 'حضانة الأبناء', choices: ['رفض تربية الأبناء', 'حضانة الأبناء', 'إهمال الأسرة', 'منع الدراسة'] },
@@ -7091,35 +7305,36 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
 
   // ——— رياضيات · فرض ديسمبر: تمارين تصاعدية + فراغات + وضعيات ———
   // type: 'mcq' | 'blank' · level: 1 سهل | 2 متوسط | 3 صعب
+  // الصيغ الرياضية داخل <bdi dir="ltr"> حتى لا تنعكس في الصفحة العربية
   const MATH_EXAM_DEC_BANK = [
     // —— المستوى 1: سهل ——
-    { id: 'md1', level: 1, type: 'blank', label: '√49 = ……', answer: '7', hint: 'الجذر التربيعي' },
-    { id: 'md2', level: 1, type: 'blank', label: '5² = ……', answer: '25', hint: '5×5' },
-    { id: 'md3', level: 1, type: 'blank', label: '2³ = ……', answer: '8', hint: '2×2×2' },
-    { id: 'md4', level: 1, type: 'mcq', label: 'a⁰ (حيث a ≠ 0) يساوي:', answer: '1', choices: ['0', '1', 'a', 'غير معرّف'] },
+    { id: 'md1', level: 1, type: 'blank', label: '<bdi dir="ltr">√49 = ……</bdi>', answer: '7', hint: 'الجذر التربيعي' },
+    { id: 'md2', level: 1, type: 'blank', label: '<bdi dir="ltr">5² = ……</bdi>', answer: '25', hint: '5×5' },
+    { id: 'md3', level: 1, type: 'blank', label: '<bdi dir="ltr">2³ = ……</bdi>', answer: '8', hint: '2×2×2' },
+    { id: 'md4', level: 1, type: 'mcq', label: '<bdi dir="ltr">a⁰</bdi> (حيث a ≠ 0) يساوي:', answer: '1', choices: ['0', '1', 'a', 'غير معرّف'] },
     { id: 'md5', level: 1, type: 'mcq', label: 'مجموع زوايا أي مثلث:', answer: '180°', choices: ['90°', '180°', '360°', '270°'] },
-    { id: 'md6', level: 1, type: 'blank', label: 'زاويتان متتامتان مجموعهما …… درجة', answer: '90', hint: 'متتامتان' },
-    { id: 'md7', level: 1, type: 'blank', label: 'زاويتان متكاملتان مجموعهما …… درجة', answer: '180', hint: 'متكاملتان' },
+    { id: 'md6', level: 1, type: 'blank', label: 'زاويتان متتامتان مجموعهما <bdi dir="ltr">……</bdi> درجة', answer: '90', hint: 'متتامتان' },
+    { id: 'md7', level: 1, type: 'blank', label: 'زاويتان متكاملتان مجموعهما <bdi dir="ltr">……</bdi> درجة', answer: '180', hint: 'متكاملتان' },
     { id: 'md8', level: 1, type: 'mcq', label: 'قاعدة القسمة على 4 تعتمد على:', answer: 'آخر رقمين', choices: ['أول رقم', 'آخر رقمين', 'مجموع الأرقام', 'عدد الأرقام'] },
     // —— المستوى 2: متوسط ——
-    { id: 'md9', level: 2, type: 'blank', label: '2 × √49 + 3 × 5² = ……', answer: '89', hint: '2×7 + 3×25' },
-    { id: 'md10', level: 2, type: 'blank', label: '11⁶ × 11² = 11^……', answer: '8', hint: 'm+n' },
-    { id: 'md11', level: 2, type: 'blank', label: '3² × 3⁵ = 3^……', answer: '7', hint: 'اجمع الأسس' },
-    { id: 'md12', level: 2, type: 'mcq', label: 'وضعية: باقي قسمة 354 على 4 يساوي 2. الرقم a في 35a هو:', answer: '4', choices: ['2', '3', '4', '5'] },
-    { id: 'md13', level: 2, type: 'blank', label: 'مساحة مثلث قاعدته 6 cm وارتفاعه 2.5 cm = …… cm²', answer: '7.5', hint: '½×ق×ع' },
-    { id: 'md14', level: 2, type: 'mcq', label: 'وضعية: نقطة تبعد 3 cm عن المركز A ونصف القطر 3 cm. النقطة:', answer: 'على الدائرة', choices: ['داخل الدائرة', 'على الدائرة', 'خارج الدائرة', 'في المركز'] },
-    { id: 'md15', level: 2, type: 'blank', label: 'منصف زاوية قياسها 40° يعطي زاويتين كل منهما ……°', answer: '20', hint: 'نصف' },
+    { id: 'md9', level: 2, type: 'blank', label: '<bdi dir="ltr">2 × √49 + 3 × 5² = ……</bdi>', answer: '89', hint: '2×7 + 3×25' },
+    { id: 'md10', level: 2, type: 'blank', label: '<bdi dir="ltr">11⁶ × 11² = 11^……</bdi>', answer: '8', hint: 'm+n' },
+    { id: 'md11', level: 2, type: 'blank', label: '<bdi dir="ltr">3² × 3⁵ = 3^……</bdi>', answer: '7', hint: 'اجمع الأسس' },
+    { id: 'md12', level: 2, type: 'mcq', label: 'وضعية: باقي قسمة <bdi dir="ltr">354</bdi> على 4 يساوي 2. الرقم a في <bdi dir="ltr">35a</bdi> هو:', answer: '4', choices: ['2', '3', '4', '5'] },
+    { id: 'md13', level: 2, type: 'blank', label: 'مساحة مثلث قاعدته <bdi dir="ltr">6 cm</bdi> وارتفاعه <bdi dir="ltr">2.5 cm</bdi> = <bdi dir="ltr">…… cm²</bdi>', answer: '7.5', hint: '½×ق×ع' },
+    { id: 'md14', level: 2, type: 'mcq', label: 'وضعية: نقطة تبعد <bdi dir="ltr">3 cm</bdi> عن المركز A ونصف القطر <bdi dir="ltr">3 cm</bdi>. النقطة:', answer: 'على الدائرة', choices: ['داخل الدائرة', 'على الدائرة', 'خارج الدائرة', 'في المركز'] },
+    { id: 'md15', level: 2, type: 'blank', label: 'منصف زاوية قياسها <bdi dir="ltr">40°</bdi> يعطي زاويتين كل منهما <bdi dir="ltr">……°</bdi>', answer: '20', hint: 'نصف' },
     { id: 'md16', level: 2, type: 'mcq', label: 'شرط الباقي r في القسمة الإقليدية:', answer: '0 ≤ r < القاسم', choices: ['r ≥ القاسم', '0 ≤ r < القاسم', 'r = 0 فقط', 'r > القاسم'] },
-    { id: 'md17', level: 2, type: 'blank', label: 'عدد يقبل القسمة على 9: مجموع أرقامه يجب أن يقبل القسمة على ……', answer: '9', hint: 'قاعدة 9' },
+    { id: 'md17', level: 2, type: 'blank', label: 'عدد يقبل القسمة على 9: مجموع أرقامه يجب أن يقبل القسمة على <bdi dir="ltr">……</bdi>', answer: '9', hint: 'قاعدة 9' },
     // —— المستوى 3: صعب ——
-    { id: 'md18', level: 3, type: 'blank', label: 'وضعية حساب: (11² − 2³) − (6 × 2³) = ……', answer: '65', hint: '(121-8)-48' },
-    { id: 'md19', level: 3, type: 'blank', label: '7² × 2³ + 7² × 91 + 7² × 1 = ……', answer: '4900', hint: '7²(8+91+1)' },
-    { id: 'md20', level: 3, type: 'mcq', label: 'وضعية: a = 4b + 5. هل هي قسمة إقليدية على 4؟', answer: 'لا (لأن 5 ≥ 4)', choices: ['نعم دائماً', 'لا (لأن 5 ≥ 4)', 'نعم إذا b=0', 'لا علاقة'] },
-    { id: 'md21', level: 3, type: 'blank', label: 'وضعية هندسية: ÂBC = 130° و ÂCB = 25°. الزاوية عند A = ……°', answer: '25', hint: '180-130-25' },
-    { id: 'md22', level: 3, type: 'blank', label: 'D(18) حيث 18 = 2¹×3² = (1+1)(2+1) = ……', answer: '6', hint: 'عدد القواسم' },
+    { id: 'md18', level: 3, type: 'blank', label: 'وضعية حساب: <bdi dir="ltr">(11² − 2³) − (6 × 2³) = ……</bdi>', answer: '65', hint: '(121-8)-48' },
+    { id: 'md19', level: 3, type: 'blank', label: '<bdi dir="ltr">7² × 2³ + 7² × 91 + 7² × 1 = ……</bdi>', answer: '4900', hint: '7²(8+91+1)' },
+    { id: 'md20', level: 3, type: 'mcq', label: 'وضعية: <bdi dir="ltr">a = 4b + 5</bdi>. هل هي قسمة إقليدية على 4؟', answer: 'لا (لأن 5 ≥ 4)', choices: ['نعم دائماً', 'لا (لأن 5 ≥ 4)', 'نعم إذا b=0', 'لا علاقة'] },
+    { id: 'md21', level: 3, type: 'blank', label: 'وضعية هندسية: <bdi dir="ltr">ÂBC = 130°</bdi> و <bdi dir="ltr">ÂCB = 25°</bdi>. الزاوية عند A = <bdi dir="ltr">……°</bdi>', answer: '25', hint: '180-130-25' },
+    { id: 'md22', level: 3, type: 'blank', label: '<bdi dir="ltr">D(18)</bdi> حيث <bdi dir="ltr">18 = 2¹×3² = (1+1)(2+1) = ……</bdi>', answer: '6', hint: 'عدد القواسم' },
     { id: 'md23', level: 3, type: 'mcq', label: 'وضعية: مستقيم يقطع دائرة في نقطتين → الوضع النسبي:', answer: 'متقاطعان', choices: ['مماس', 'متقاطعان', 'منفصلان', 'متوازيان'] },
-    { id: 'md24', level: 3, type: 'blank', label: 'أكتب 288 على شكل جداء عوامل أولية: 288 = 2^…… × 3²', answer: '5', hint: '288÷2÷2÷2÷2÷2=9' },
-    { id: 'md25', level: 3, type: 'blank', label: 'وضعية: عدد من الشكل 1●3●● يقبل القسمة على 25 و9. خانة العشرات للـ25 غالباً تنتهي بـ …… أو 00/50/75', answer: '00 أو 25 أو 50 أو 75', hint: 'قاعدة 25' }
+    { id: 'md24', level: 3, type: 'blank', label: 'أكتب <bdi dir="ltr">288</bdi> على شكل جداء عوامل أولية: <bdi dir="ltr">288 = 2^…… × 3²</bdi>', answer: '5', hint: '288÷2÷2÷2÷2÷2=9' },
+    { id: 'md25', level: 3, type: 'blank', label: 'وضعية: عدد من الشكل <bdi dir="ltr">1●3●●</bdi> يقبل القسمة على 25 و9. النهاية للقسمة على 25: <bdi dir="ltr">……</bdi>', answer: '00 أو 25 أو 50 أو 75', hint: 'قاعدة 25' }
   ];
   let mathExamDecActive = [];
 
@@ -7147,9 +7362,11 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     mathExamDecActive.forEach((item, i) => {
       let inputHtml = '';
       if (item.type === 'blank') {
-        inputHtml = `<div class="flex items-center gap-2" dir="ltr">
-          <input id="${item.id}" type="text" inputmode="decimal" dir="ltr" autocomplete="off" placeholder="..." class="flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[12px] font-bold bg-white text-left" style="direction:ltr;text-align:left" />
-          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4" dir="rtl"></span>
+        inputHtml = `<div class="w-full" dir="ltr" style="direction:ltr">
+          <div class="flex items-center gap-2" dir="ltr" style="direction:ltr">
+            <input id="${item.id}" type="text" inputmode="decimal" dir="ltr" lang="en" autocomplete="off" placeholder="..." class="flex-1 px-3 py-2 rounded-lg border-2 border-dashed border-fuchsia-300 text-[14px] font-bold bg-white" style="direction:ltr !important;text-align:left !important;unicode-bidi:isolate" />
+            <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4" dir="rtl"></span>
+          </div>
         </div>
         <p class="text-[9px] text-slate-400" dir="rtl">تلميح: ${item.hint || '—'}</p>
         <p id="ans_${item.id}" class="hidden text-[10px] font-bold text-emerald-700 bg-emerald-50 rounded-lg px-2 py-1 border border-emerald-200" dir="rtl"></p>`;
@@ -7202,19 +7419,25 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
         ok++;
         fb.innerText = '✔';
         fb.className = 'text-[11px] font-bold text-green-600 w-4';
-        sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-green-400 text-[12px] font-bold bg-green-50 text-left'
-          : 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
-        if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerText = ''; }
+        if (item.type === 'blank') {
+          sel.className = 'flex-1 px-3 py-2 rounded-lg border-2 border-green-400 text-[14px] font-bold bg-green-50';
+          sel.style.cssText = 'direction:ltr !important;text-align:left !important;unicode-bidi:isolate';
+        } else {
+          sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+        }
+        if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerHTML = ''; }
       } else {
         fb.innerText = raw === '' ? '؟' : '✘';
         fb.className = 'text-[11px] font-bold ' + (raw === '' ? 'text-amber-600' : 'text-red-600') + ' w-4';
-        sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-red-400 text-[12px] font-bold bg-red-50 text-left'
-          : 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+        if (item.type === 'blank') {
+          sel.className = 'flex-1 px-3 py-2 rounded-lg border-2 border-red-400 text-[14px] font-bold bg-red-50';
+          sel.style.cssText = 'direction:ltr !important;text-align:left !important;unicode-bidi:isolate';
+        } else {
+          sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+        }
         if (ansEl) {
           ansEl.classList.remove('hidden');
-          ansEl.innerText = '✅ الإجابة الصحيحة: ' + item.answer;
+          ansEl.innerHTML = '✅ الإجابة الصحيحة: <bdi dir="ltr" style="unicode-bidi:isolate">' + item.answer + '</bdi>';
         }
       }
       fb.classList.remove('hidden');
@@ -7236,12 +7459,15 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       const ansEl = document.getElementById('ans_' + item.id);
       if (sel) {
         sel.value = '';
-        sel.className = item.type === 'blank'
-          ? 'flex-1 px-2 py-1.5 rounded-lg border-2 border-dashed border-fuchsia-300 text-[12px] font-bold bg-white text-left'
-          : 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+        if (item.type === 'blank') {
+          sel.className = 'flex-1 px-3 py-2 rounded-lg border-2 border-dashed border-fuchsia-300 text-[14px] font-bold bg-white';
+          sel.style.cssText = 'direction:ltr !important;text-align:left !important;unicode-bidi:isolate';
+        } else {
+          sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+        }
       }
       if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
-      if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerText = ''; }
+      if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerHTML = ''; }
     });
     const res = document.getElementById('mathExamDecResult');
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
