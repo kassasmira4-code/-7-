@@ -527,20 +527,27 @@
     </div>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
-    <button type="button" onclick="switchSubject('arabic')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-rose-600 to-red-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-rose-300">
-      <span class="text-2xl shrink-0">📝</span>
+    <button type="button" onclick="switchSubject('french')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-orange-600 to-amber-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-orange-300">
+      <span class="text-2xl shrink-0">🇫🇷</span>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-1.5 flex-wrap">
-          <p class="text-[12px] font-extrabold truncate">المبني للمجهول · الجملة الفعلية</p>
+          <p class="text-[12px] font-extrabold truncate">Dialogue · Négation · Types de phrases</p>
           <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-yellow-300 text-yellow-900">الأحدث</span>
         </div>
-        <p class="text-[10px] text-rose-100 mt-0.5">عربية · اقرأ الدرس ثم حلّ التمارين</p>
+        <p class="text-[10px] text-orange-100 mt-0.5">فرنسية · 4 دروس · اقرأ ثم حلّ التمارين</p>
       </div>
-      <span class="material-symbols-outlined text-[20px] text-rose-100 shrink-0">arrow_back</span>
+      <span class="material-symbols-outlined text-[20px] text-orange-100 shrink-0">arrow_back</span>
     </button>
 
     <p class="text-[9px] font-bold text-amber-800/70 px-0.5">دروس مضافة سابقاً</p>
     <div class="grid grid-cols-2 gap-1.5">
+      <button type="button" onclick="switchSubject('arabic')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-rose-200 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">📝</span>
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-800 truncate">المبني للمجهول</p>
+          <p class="text-[9px] text-rose-600">عربية</p>
+        </div>
+      </button>
       <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-fuchsia-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">📏</span>
         <div class="min-w-0">
@@ -2543,6 +2550,299 @@
       <button type="button" onclick="checkPasseComposeEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow">تحقق ✓</button>
     </div>
     <div id="passeComposeResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+  </section>
+
+  <!-- Française · L'hiver à la campagne -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-sky-400 flex flex-col space-y-3" id="hiverCampagneSection" dir="ltr" data-subject="french">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">ac_unit</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">L'hiver à la campagne</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-sky-500 text-white">Nouveau</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Compréhension · Personnages · Problème / Solution · 7e</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-sky-600 via-blue-600 to-indigo-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-sky-100 mb-1">Lecture / Récit</p>
+      <p class="text-[12px] leading-relaxed">L'hiver · la campagne · un enfant de la ville · le grand-oncle · le chauffage central</p>
+    </div>
+
+    <div class="rounded-2xl border border-sky-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-sky-800">① Situation</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <b>Temps :</b> l'hiver (novembre / décembre) — saison froide</li>
+        <li>• <b>Lieu :</b> la campagne, chez les grands-parents</li>
+        <li>• <b>Événement :</b> l'enfant passe l'hiver à la campagne</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-blue-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-blue-800">② Personnages</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <b>L'enfant</b> (narrateur « je ») : enfant des villes, fragile</li>
+        <li>• <b>Le grand-oncle</b> : c'est lui qui a découvert la souffrance de l'enfant</li>
+        <li>• <b>Les grands-parents</b> : vivent à la campagne</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-indigo-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-indigo-800">③ Problème et solution</p>
+      <div class="bg-indigo-50 rounded-xl p-2 border border-indigo-100 text-[11px] space-y-1">
+        <p><b>Problème :</b> l'enfant souffre du froid (phalanges enflées, pieds gelés…)</p>
+        <p>Le chauffage traditionnel (cheminée + poêles) est insuffisant.</p>
+        <p><b>Solution :</b> le grand-oncle propose d'installer un <b>chauffage central</b> (méthode moderne).</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• Hiver = froid · Campagne ≠ ville · Narrateur = « je »</p>
+      <p>• Problème → Solution (chauffage central)</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-sky-200 bg-sky-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-sky-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercices — L'hiver à la campagne
+      </p>
+      <div class="flex flex-col space-y-2" id="hiverCampagneExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleHiverCampagneEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-sky-800 text-xs font-bold border border-sky-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetHiverCampagneEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkHiverCampagneEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="hiverCampagneResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
+  </section>
+
+  <!-- Française · Types et formes de phrases -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-violet-400 flex flex-col space-y-3" id="phraseTypesSection" dir="ltr" data-subject="french">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">format_quote</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">Types et formes de phrases</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-violet-500 text-white">Nouveau</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Déclarative · Interrogative · Exclamative · Impérative · 7e</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-violet-600 via-purple-600 to-fuchsia-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-violet-100 mb-1">Grammaire</p>
+      <p class="text-[12px] leading-relaxed">4 types de phrases · Forme affirmative / négative</p>
+    </div>
+
+    <div class="rounded-2xl border border-violet-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-violet-800">① Les 4 types</p>
+      <div class="grid grid-cols-1 gap-1.5 text-[11px]">
+        <div class="bg-violet-50 rounded-lg p-2 border border-violet-100"><b>Déclarative</b> (.) — informe, raconte</div>
+        <div class="bg-purple-50 rounded-lg p-2 border border-purple-100"><b>Interrogative</b> (?) — pose une question</div>
+        <div class="bg-fuchsia-50 rounded-lg p-2 border border-fuchsia-100"><b>Exclamative</b> (!) — exprime un sentiment</div>
+        <div class="bg-pink-50 rounded-lg p-2 border border-pink-100"><b>Impérative</b> (! ou .) — ordre, conseil, interdiction</div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-purple-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-purple-800">② Formes : affirmative / négative</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[10px] border-collapse">
+          <thead>
+            <tr class="bg-purple-100 text-purple-900">
+              <th class="border border-purple-200 p-1.5">Affirmatif</th>
+              <th class="border border-purple-200 p-1.5">Négatif</th>
+            </tr>
+          </thead>
+          <tbody class="text-center text-slate-700">
+            <tr><td class="border border-purple-100 p-1">toujours / souvent</td><td class="border border-purple-100 p-1">ne … jamais</td></tr>
+            <tr class="bg-purple-50/50"><td class="border border-purple-100 p-1">encore</td><td class="border border-purple-100 p-1">ne … plus</td></tr>
+            <tr><td class="border border-purple-100 p-1">quelqu'un</td><td class="border border-purple-100 p-1">ne … personne</td></tr>
+            <tr class="bg-purple-50/50"><td class="border border-purple-100 p-1">déjà</td><td class="border border-purple-100 p-1">ne … pas encore</td></tr>
+            <tr><td class="border border-purple-100 p-1">quelque chose</td><td class="border border-purple-100 p-1">ne … rien</td></tr>
+            <tr class="bg-purple-50/50"><td class="border border-purple-100 p-1">partout</td><td class="border border-purple-100 p-1">ne … nulle part</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• . ? ! تحدد النوع · ne…pas للشكل السلبي</p>
+      <p>• Impérative = أمر / نصيحة · Exclamative = شعور</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-violet-200 bg-violet-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-violet-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercices — Types de phrases
+      </p>
+      <div class="flex flex-col space-y-2" id="phraseTypesExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shufflePhraseTypesEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-violet-800 text-xs font-bold border border-violet-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetPhraseTypesEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkPhraseTypesEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="phraseTypesResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
+  </section>
+
+  <!-- Française · Dialogue et verbes de parole -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-orange-400 flex flex-col space-y-3" id="dialogueVerbesSection" dir="ltr" data-subject="french">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">chat</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">Dialogue · Verbes de parole</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-orange-500 text-white">Nouveau</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Récit + dialogue · Synonymes de « dire » · 7e</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-orange-600 via-amber-600 to-yellow-700 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-orange-100 mb-1">Écrit · Récit intégrant un dialogue</p>
+      <p class="text-[12px] leading-relaxed">Ponctuation · Verbes introducteurs · Répliques</p>
+    </div>
+
+    <div class="rounded-2xl border border-orange-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-orange-800">① Synonymes de « dire »</p>
+      <div class="grid grid-cols-2 gap-1.5 text-[11px]">
+        <div class="bg-orange-50 rounded-lg p-2 border border-orange-100"><b>répéter</b> — dire encore</div>
+        <div class="bg-amber-50 rounded-lg p-2 border border-amber-100"><b>avouer</b> — reconnaître</div>
+        <div class="bg-yellow-50 rounded-lg p-2 border border-yellow-100"><b>chuchoter</b> — à voix basse</div>
+        <div class="bg-orange-50 rounded-lg p-2 border border-orange-100"><b>répondre</b> — donner une réponse</div>
+        <div class="bg-amber-50 rounded-lg p-2 border border-amber-100"><b>demander</b> — poser une question</div>
+        <div class="bg-yellow-50 rounded-lg p-2 border border-yellow-100"><b>s'écrier</b> — dire avec force</div>
+        <div class="bg-orange-50 rounded-lg p-2 border border-orange-100"><b>expliquer</b> — faire comprendre</div>
+        <div class="bg-amber-50 rounded-lg p-2 border border-amber-100"><b>implorer</b> — supplier</div>
+        <div class="bg-yellow-50 rounded-lg p-2 border border-yellow-100"><b>confier</b> — dire un secret</div>
+        <div class="bg-orange-50 rounded-lg p-2 border border-orange-100"><b>s'exclamer</b> — exprimer une émotion</div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-amber-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-amber-800">② Exemples (choix du verbe)</p>
+      <ul class="text-[11px] text-slate-700 space-y-1.5">
+        <li>• L'enfant dit encore une fois → <b>répète</b></li>
+        <li>• Il finit par (…) dire qu'il avait cassé les œufs → <b>avouer</b></li>
+        <li>• Tu peux me (…) tes secrets → <b>confier</b></li>
+        <li>• « Ne crie pas », (…) l'enfant à voix basse → <b>chuchote</b></li>
+        <li>• S'il te plaît, viens m'aider, (…) maman → <b>implore</b></li>
+        <li>• « Bravo ! », (…) ses parents → <b>s'exclament</b></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-yellow-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-yellow-800">③ Ponctuation du dialogue</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• Guillemets <b>« … »</b> pour les paroles</li>
+        <li>• Tiret <b>—</b> ou verbe introducteur (dit, répond…)</li>
+        <li>• Point d'interrogation / d'exclamation selon le type</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• dire ≠ toujours « dit » — اختر الفعل المناسب للمعنى</p>
+      <p>• chuchoter = بصوت خافت · s'écrier = بصوت عالٍ</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-orange-200 bg-orange-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-orange-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercices — Dialogue et verbes
+      </p>
+      <div class="flex flex-col space-y-2" id="dialogueVerbesExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleDialogueVerbesEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-orange-800 text-xs font-bold border border-orange-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetDialogueVerbesEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkDialogueVerbesEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="dialogueVerbesResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
+  </section>
+
+  <!-- Française · Négation et réponses négatives -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-teal-400 flex flex-col space-y-3" id="negationFrSection" dir="ltr" data-subject="french">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-teal-500 to-cyan-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">block</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">Négation · Réponses négatives</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-teal-500 text-white">Nouveau</span>
+        </div>
+        <span class="text-[11px] text-slate-500">ne…pas · jamais · plus · personne · rien · 7e</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-teal-600 via-cyan-600 to-sky-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-teal-100 mb-1">Grammaire · Forme négative</p>
+      <p class="text-[12px] leading-relaxed">Transformer une phrase affirmative en négative</p>
+    </div>
+
+    <div class="rounded-2xl border border-teal-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-teal-800">① Tableau des négations</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[10px] border-collapse">
+          <thead>
+            <tr class="bg-teal-100 text-teal-900">
+              <th class="border border-teal-200 p-1.5">Affirmatif</th>
+              <th class="border border-teal-200 p-1.5">Négatif</th>
+            </tr>
+          </thead>
+          <tbody class="text-center text-slate-700">
+            <tr><td class="border border-teal-100 p-1">oui / toujours</td><td class="border border-teal-100 p-1"><b>ne … jamais</b></td></tr>
+            <tr class="bg-teal-50/50"><td class="border border-teal-100 p-1">encore</td><td class="border border-teal-100 p-1"><b>ne … plus</b></td></tr>
+            <tr><td class="border border-teal-100 p-1">quelqu'un</td><td class="border border-teal-100 p-1"><b>ne … personne</b></td></tr>
+            <tr class="bg-teal-50/50"><td class="border border-teal-100 p-1">déjà</td><td class="border border-teal-100 p-1"><b>ne … pas encore</b></td></tr>
+            <tr><td class="border border-teal-100 p-1">quelque chose / tout</td><td class="border border-teal-100 p-1"><b>ne … rien</b></td></tr>
+            <tr class="bg-teal-50/50"><td class="border border-teal-100 p-1">partout</td><td class="border border-teal-100 p-1"><b>ne … nulle part</b></td></tr>
+            <tr><td class="border border-teal-100 p-1">chaque / toutes</td><td class="border border-teal-100 p-1"><b>aucun(e) … ne</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-cyan-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-cyan-800">② Exemples de réponses</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• As-tu trouvé des truites ? → <b>Non, je n'ai pas trouvé de truites.</b></li>
+        <li>• Le ciel est-il toujours clair ? → <b>Non, le ciel n'est jamais clair.</b></li>
+        <li>• Veux-tu encore prendre le métro ? → <b>Non, je ne veux plus prendre le métro.</b></li>
+        <li>• Toutes les filles sont-elles là ? → <b>Non, aucune fille n'est là.</b></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• ne … pas / jamais / plus / rien / personne</p>
+      <p>• بعد النفي: de بدل un/des غالباً (pas de truites)</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-teal-200 bg-teal-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-teal-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercices — Négation
+      </p>
+      <div class="flex flex-col space-y-2" id="negationFrExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleNegationFrEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-teal-800 text-xs font-bold border border-teal-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetNegationFrEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkNegationFrEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="negationFrResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
   </section>
 
   <!-- علوم · الدارة الكهربائية -->
@@ -5795,7 +6095,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     home: 'الرئيسية · الأدوات والمسح',
     math: '📐 الرياضيات · فرض ديسمبر · قوى · هندسة',
     arabic: '📖 العربية · مبني للمجهول · جملة فعلية',
-    french: '🇫🇷 الفرنسية · Verbes pronominaux · Passé composé',
+    french: '🇫🇷 الفرنسية · Dialogue · Négation · Types',
     english: '🇬🇧 الإنجليزية',
     civic: '⚖️ التربية المدنية · حقوق المرأة · المساواة',
     physics: '🔬 الفيزياء · التقطير · الضغط الجوي',
@@ -5813,7 +6113,11 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
-      'passiveVoiceSection',   // عربية — مبني للمجهول (الأحدث)
+      'dialogueVerbesSection', // فرنسية — dialogue (الأحدث)
+      'negationFrSection',     // فرنسية — négation
+      'phraseTypesSection',    // فرنسية — types de phrases
+      'hiverCampagneSection',  // فرنسية — hiver campagne
+      'passiveVoiceSection',   // عربية — مبني للمجهول
       'mathExamDecSection',    // رياضيات — فرض ديسمبر
       'mathSynthSection',      // رياضيات — فرض تأليفي
       'ecosystemSection',      // س.ح.أ — وسط بيئي
@@ -5860,7 +6164,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     // الصعود لأعلى الصفحة ثم إظهار الدرس الجديد في المقدمة
     try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) {}
     const firstNew = {
-      french: 'passeComposeSection',
+      french: 'dialogueVerbesSection',
       tech: 'resistorCapSection',
       geo: 'populationSection',
       arabic: 'passiveVoiceSection',
@@ -5927,6 +6231,10 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     renderEnglishEx();
     renderFrenchEx();
     renderPasseComposeEx();
+    renderHiverCampagneEx();
+    renderPhraseTypesEx();
+    renderDialogueVerbesEx();
+    renderNegationFrEx();
     renderElectricEx();
     renderNajibEx();
     renderTaalifi();
@@ -8744,6 +9052,425 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
     });
     const res = document.getElementById('passeComposeResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+  // ——— Française · L'hiver à la campagne ———
+  const HIVER_CAMPAGNE_BANK = [
+    { id: 'hc1', label: 'L\'hiver est une saison…', answer: 'froide', choices: ['chaude', 'froide', 'humide seulement', 'tropicale'] },
+    { id: 'hc2', label: 'Le récit se passe…', answer: 'à la campagne', choices: ['à la ville seulement', 'à la campagne', 'à la mer', 'à l\'école'] },
+    { id: 'hc3', label: 'Le narrateur est…', answer: 'l\'enfant (« je »)', choices: ['le grand-oncle seulement', 'l\'enfant (« je »)', 'un animal', 'le maire'] },
+    { id: 'hc4', label: 'L\'enfant est décrit comme…', answer: 'fragile (enfant des villes)', choices: ['très robuste', 'fragile (enfant des villes)', 'âgé', 'fermier'] },
+    { id: 'hc5', label: 'Qui a découvert la souffrance de l\'enfant ?', answer: 'Le grand-oncle', choices: ['La maîtresse', 'Le grand-oncle', 'Un voisin inconnu', 'Personne'] },
+    { id: 'hc6', label: 'Le problème principal est…', answer: 'le froid / la souffrance de l\'enfant', choices: ['la faim seulement', 'le froid / la souffrance de l\'enfant', 'les devoirs', 'la pluie d\'été'] },
+    { id: 'hc7', label: 'Le chauffage traditionnel utilise…', answer: 'cheminée et poêles', choices: ['climatisation', 'cheminée et poêles', 'panneaux solaires seulement', 'rien'] },
+    { id: 'hc8', label: 'Ce chauffage traditionnel est…', answer: 'insuffisant', choices: ['parfait', 'insuffisant', 'trop moderne', 'interdit'] },
+    { id: 'hc9', label: 'La solution proposée est…', answer: 'installer un chauffage central', choices: ['partir en ville', 'installer un chauffage central', 'fermer les fenêtres seulement', 'dormir dehors'] },
+    { id: 'hc10', label: 'Le chauffage central est une méthode…', answer: 'moderne', choices: ['ancienne seulement', 'moderne', 'interdite', 'magique'] },
+    { id: 'hc11', label: 'Les grands-parents habitent…', answer: 'à la campagne', choices: ['en ville', 'à la campagne', 'à l\'étranger', 'nulle part'] },
+    { id: 'hc12', label: 'Mois mentionnés pour l\'hiver…', answer: 'novembre / décembre', choices: ['juillet / août', 'novembre / décembre', 'mars seulement', 'juin'] },
+    { id: 'hc13', label: '« Phalanges enflées » montre…', answer: 'que l\'enfant souffre du froid', choices: ['qu\'il est content', 'que l\'enfant souffre du froid', 'qu\'il joue', 'rien'] },
+    { id: 'hc14', label: 'Lieu ≠ ville dans le récit :', answer: 'la campagne', choices: ['la plage', 'la campagne', 'l\'aéroport', 'le stade'] },
+    { id: 'hc15', label: 'Résumé juste :', answer: 'Enfant fragile à la campagne en hiver → froid → chauffage central', choices: ['Été à la mer', 'Enfant fragile à la campagne en hiver → froid → chauffage central', 'Voyage en avion', 'Pas de problème'] }
+  ];
+  let hiverCampagneActive = [];
+
+  function pickHiverCampagneSet() {
+    hiverCampagneActive = shuffleArray(HIVER_CAMPAGNE_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices)
+    }));
+  }
+
+  function renderHiverCampagneEx() {
+    const el = document.getElementById('hiverCampagneExList');
+    if (!el) return;
+    if (!hiverCampagneActive.length) pickHiverCampagneSet();
+    el.innerHTML = '';
+    hiverCampagneActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-sky-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— choisir —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('hiverCampagneResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleHiverCampagneEx = function () {
+    pickHiverCampagneSet();
+    renderHiverCampagneEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkHiverCampagneEx = function () {
+    let ok = 0;
+    hiverCampagneActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('hiverCampagneResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = hiverCampagneActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 Bravo ! L\'hiver à la campagne' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + hiverCampagneActive.length);
+  };
+
+  window.resetHiverCampagneEx = function () {
+    hiverCampagneActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('hiverCampagneResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+  // ——— Française · Types et formes de phrases ———
+  const PHRASE_TYPES_BANK = [
+    { id: 'pt1', label: '« J\'ai mis du chocolat dans ta malle. » Type ?', answer: 'Déclarative', choices: ['Interrogative', 'Déclarative', 'Impérative', 'Exclamative'] },
+    { id: 'pt2', label: '« Ne les mange pas d\'un coup. » Type ?', answer: 'Impérative', choices: ['Déclarative', 'Impérative', 'Interrogative', 'Exclamative'] },
+    { id: 'pt3', label: '« N\'avons-nous rien oublié ? » Type ?', answer: 'Interrogative', choices: ['Déclarative', 'Exclamative', 'Interrogative', 'Impérative'] },
+    { id: 'pt4', label: '« Comme la gare est archi bondée ! » Type ?', answer: 'Exclamative', choices: ['Déclarative', 'Impérative', 'Exclamative', 'Interrogative'] },
+    { id: 'pt5', label: '« Garde-le bien ! » Type ?', answer: 'Impérative', choices: ['Déclarative', 'Interrogative', 'Impérative', 'Négative seulement'] },
+    { id: 'pt6', label: 'Une phrase interrogative se termine souvent par…', answer: '?', choices: ['.', '?', '!', ','] },
+    { id: 'pt7', label: 'Une phrase déclarative se termine par…', answer: '.', choices: ['?', '!', '.', ';'] },
+    { id: 'pt8', label: 'Forme négative de « toujours » :', answer: 'ne … jamais', choices: ['ne … plus', 'ne … jamais', 'ne … rien', 'ne … personne'] },
+    { id: 'pt9', label: 'Forme négative de « encore » :', answer: 'ne … plus', choices: ['ne … jamais', 'ne … plus', 'ne … rien', 'ne … nulle part'] },
+    { id: 'pt10', label: 'Forme négative de « quelque chose » :', answer: 'ne … rien', choices: ['ne … personne', 'ne … rien', 'ne … jamais', 'ne … plus'] },
+    { id: 'pt11', label: 'Forme négative de « quelqu\'un » :', answer: 'ne … personne', choices: ['ne … rien', 'ne … personne', 'ne … plus', 'ne … jamais'] },
+    { id: 'pt12', label: '« Est-ce que nous prenons le train ? » est…', answer: 'Interrogative', choices: ['Déclarative', 'Interrogative', 'Impérative', 'Exclamative'] },
+    { id: 'pt13', label: 'La phrase impérative sert à…', answer: 'donner un ordre / un conseil', choices: ['raconter seulement', 'donner un ordre / un conseil', 'poser une question seulement', 'saluer'] },
+    { id: 'pt14', label: 'La phrase exclamative exprime…', answer: 'un sentiment (joie, surprise…)', choices: ['une date', 'un sentiment (joie, surprise…)', 'un calcul', 'une adresse'] },
+    { id: 'pt15', label: '« Quelle belle prairie ! » Type ?', answer: 'Exclamative', choices: ['Interrogative', 'Déclarative', 'Exclamative', 'Impérative'] },
+    { id: 'pt16', label: 'Réponse négative à « As-tu trouvé des truites ? »', answer: 'Non, je n\'ai pas trouvé de truites.', choices: ['Oui, toujours', 'Non, je n\'ai pas trouvé de truites.', 'Peut-être', 'Rien'] },
+    { id: 'pt17', label: '« déjà » → négatif :', answer: 'ne … pas encore', choices: ['ne … jamais', 'ne … pas encore', 'ne … plus', 'ne … rien'] },
+    { id: 'pt18', label: 'Combien de types de phrases principaux ?', answer: '4', choices: ['2', '3', '4', '6'] },
+    { id: 'pt19', label: 'Forme affirmative ≠', answer: 'forme avec ne…pas / ne…jamais…', choices: ['phrase sans négation', 'forme avec ne…pas / ne…jamais…', 'phrase longue', 'phrase courte'] },
+    { id: 'pt20', label: 'Récapitulatif juste :', answer: '4 types + 2 formes (affirmative / négative)', choices: ['1 type seulement', '4 types + 2 formes (affirmative / négative)', 'Pas de négation en français', 'Seulement l\'impératif'] }
+  ];
+  let phraseTypesActive = [];
+
+  function pickPhraseTypesSet() {
+    phraseTypesActive = shuffleArray(PHRASE_TYPES_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices)
+    }));
+  }
+
+  function renderPhraseTypesEx() {
+    const el = document.getElementById('phraseTypesExList');
+    if (!el) return;
+    if (!phraseTypesActive.length) pickPhraseTypesSet();
+    el.innerHTML = '';
+    phraseTypesActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-violet-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— choisir —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('phraseTypesResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shufflePhraseTypesEx = function () {
+    pickPhraseTypesSet();
+    renderPhraseTypesEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkPhraseTypesEx = function () {
+    let ok = 0;
+    phraseTypesActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('phraseTypesResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = phraseTypesActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 Bravo ! Types de phrases' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + phraseTypesActive.length);
+  };
+
+  window.resetPhraseTypesEx = function () {
+    phraseTypesActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('phraseTypesResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+  // ——— Française · Dialogue et verbes de parole ———
+  const DIALOGUE_VERBES_BANK = [
+    { id: 'dv1', label: 'L\'enfant dit encore une fois → verbe précis :', answer: 'répéter', choices: ['avouer', 'répéter', 'chuchoter', 'implorer'] },
+    { id: 'dv2', label: 'Dire un secret à quelqu\'un →', answer: 'confier', choices: ['s\'écrier', 'confier', 'répondre', 'demander'] },
+    { id: 'dv3', label: 'Parler à voix basse →', answer: 'chuchoter', choices: ['s\'exclamer', 'chuchoter', 'expliquer', 'avouer'] },
+    { id: 'dv4', label: 'Reconnaître une faute →', answer: 'avouer', choices: ['répéter', 'avouer', 'demander', 's\'écrier'] },
+    { id: 'dv5', label: 'Poser une question →', answer: 'demander', choices: ['répondre', 'demander', 'confier', 'chuchoter'] },
+    { id: 'dv6', label: 'Donner une réponse →', answer: 'répondre', choices: ['demander', 'répondre', 'implorer', 'répéter'] },
+    { id: 'dv7', label: 'Supplier / supplier avec émotion →', answer: 'implorer', choices: ['expliquer', 'implorer', 'avouer', 'chuchoter'] },
+    { id: 'dv8', label: 'Dire avec force / crier de joie →', answer: 's\'écrier', choices: ['chuchoter', 's\'écrier', 'confier', 'demander'] },
+    { id: 'dv9', label: '« Ne crie pas », … l\'enfant à voix basse', answer: 'chuchote', choices: ['s\'écrie', 'chuchote', 'explique', 'avoue'] },
+    { id: 'dv10', label: 'S\'il te plaît, viens m\'aider, … maman', answer: 'implore', choices: ['répond', 'implore', 'répète', 'confie'] },
+    { id: 'dv11', label: 'Les guillemets « » servent à :', answer: 'marquer les paroles', choices: ['finir la phrase', 'marquer les paroles', 'indiquer le lieu', 'compter les mots'] },
+    { id: 'dv12', label: 'Un verbe introducteur introduit :', answer: 'les paroles d\'un personnage', choices: ['un lieu', 'les paroles d\'un personnage', 'une date', 'un adjectif'] },
+    { id: 'dv13', label: '« Bravo ! » disent-ils → on peut aussi dire :', answer: 's\'exclament-ils', choices: ['chuchotent-ils', 's\'exclament-ils', 'avouent-ils', 'demandent-ils'] },
+    { id: 'dv14', label: 'Faire comprendre quelque chose →', answer: 'expliquer', choices: ['implorer', 'expliquer', 'répéter', 'confier'] },
+    { id: 'dv15', label: 'Dans un dialogue, le tiret ou « dit » indique :', answer: 'qui parle', choices: ['le temps', 'qui parle', 'le lieu seulement', 'la négation'] },
+    { id: 'dv16', label: 'Synonyme fort de « dire » pour une émotion vive :', answer: 's\'exclamer / s\'écrier', choices: ['chuchoter', 's\'exclamer / s\'écrier', 'confier', 'demander doucement'] },
+    { id: 'dv17', label: 'Il finit par (…) qu\'il avait cassé les œufs', answer: 'avouer', choices: ['chuchoter', 'avouer', 's\'écrier', 'répéter sans sens'] },
+    { id: 'dv18', label: 'Récit + dialogue = texte qui :', answer: 'raconte et fait parler les personnages', choices: ['ne contient que des listes', 'raconte et fait parler les personnages', 'n\'a pas de verbes', 'est toujours négatif'] },
+    { id: 'dv19', label: 'Tu peux me (…) tes secrets', answer: 'confier', choices: ['s\'écrier', 'confier', 'implorer', 'répondre'] },
+    { id: 'dv20', label: 'Pour réussir, le fermier m\'a (…) ce qu\'il faut faire', answer: 'expliqué', choices: ['chuchoté seulement', 'expliqué', 'imploré', 'répété sans sens'] }
+  ];
+  let dialogueVerbesActive = [];
+
+  function pickDialogueVerbesSet() {
+    dialogueVerbesActive = shuffleArray(DIALOGUE_VERBES_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices)
+    }));
+  }
+
+  function renderDialogueVerbesEx() {
+    const el = document.getElementById('dialogueVerbesExList');
+    if (!el) return;
+    if (!dialogueVerbesActive.length) pickDialogueVerbesSet();
+    el.innerHTML = '';
+    dialogueVerbesActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-orange-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— choisir —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('dialogueVerbesResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleDialogueVerbesEx = function () {
+    pickDialogueVerbesSet();
+    renderDialogueVerbesEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkDialogueVerbesEx = function () {
+    let ok = 0;
+    dialogueVerbesActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('dialogueVerbesResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = dialogueVerbesActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 Bravo ! Dialogue maîtrisé' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + dialogueVerbesActive.length);
+  };
+
+  window.resetDialogueVerbesEx = function () {
+    dialogueVerbesActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('dialogueVerbesResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+  // ——— Française · Négation ———
+  const NEGATION_FR_BANK = [
+    { id: 'nf1', label: 'toujours → forme négative :', answer: 'ne … jamais', choices: ['ne … plus', 'ne … jamais', 'ne … rien', 'ne … personne'] },
+    { id: 'nf2', label: 'encore → forme négative :', answer: 'ne … plus', choices: ['ne … jamais', 'ne … plus', 'ne … pas encore', 'ne … rien'] },
+    { id: 'nf3', label: 'quelque chose → forme négative :', answer: 'ne … rien', choices: ['ne … personne', 'ne … rien', 'ne … jamais', 'ne … plus'] },
+    { id: 'nf4', label: 'quelqu\'un → forme négative :', answer: 'ne … personne', choices: ['ne … rien', 'ne … personne', 'ne … nulle part', 'ne … plus'] },
+    { id: 'nf5', label: 'déjà → forme négative :', answer: 'ne … pas encore', choices: ['ne … jamais', 'ne … pas encore', 'ne … plus', 'ne … rien'] },
+    { id: 'nf6', label: 'partout → forme négative :', answer: 'ne … nulle part', choices: ['ne … personne', 'ne … nulle part', 'ne … rien', 'ne … jamais'] },
+    { id: 'nf7', label: 'As-tu trouvé des truites ? → Non, …', answer: 'je n\'ai pas trouvé de truites', choices: ['j\'ai trouvé des truites', 'je n\'ai pas trouvé de truites', 'je trouve toujours', 'oui toujours'] },
+    { id: 'nf8', label: 'Le ciel est-il toujours clair ? → Non, …', answer: 'le ciel n\'est jamais clair', choices: ['le ciel est toujours clair', 'le ciel n\'est jamais clair', 'le ciel est encore clair', 'oui'] },
+    { id: 'nf9', label: 'Veux-tu encore prendre le métro ? → Non, …', answer: 'je ne veux plus prendre le métro', choices: ['je veux encore', 'je ne veux plus prendre le métro', 'je prends toujours', 'oui'] },
+    { id: 'nf10', label: 'Toutes les filles sont-elles là ? → Non, …', answer: 'aucune fille n\'est là', choices: ['toutes sont là', 'aucune fille n\'est là', 'quelqu\'une est là', 'oui'] },
+    { id: 'nf11', label: 'La négation de base en français :', answer: 'ne … pas', choices: ['ne … oui', 'ne … pas', 'pas … ne seulement', 'jamais seul'] },
+    { id: 'nf12', label: 'Après une négation, « des » devient souvent :', answer: 'de', choices: ['du', 'de', 'les', 'un'] },
+    { id: 'nf13', label: '« Personne ne » signifie :', answer: 'aucun individu', choices: ['tout le monde', 'aucun individu', 'quelque chose', 'partout'] },
+    { id: 'nf14', label: '« Ne … rien » s\'oppose à :', answer: 'quelque chose / tout', choices: ['quelqu\'un', 'quelque chose / tout', 'partout', 'toujours'] },
+    { id: 'nf15', label: 'Le champ est-il déjà labouré ? → Non, …', answer: 'le champ n\'est pas encore labouré', choices: ['il est déjà labouré', 'le champ n\'est pas encore labouré', 'toujours labouré', 'oui'] },
+    { id: 'nf16', label: 'As-tu vu tous les magasins ? → Non, …', answer: 'je n\'ai vu aucun magasin / pas tous', choices: ['j\'ai tout vu', 'je n\'ai vu aucun magasin / pas tous', 'toujours', 'partout'] },
+    { id: 'nf17', label: 'Forme affirmative de « ne … jamais » :', answer: 'toujours / souvent', choices: ['jamais', 'toujours / souvent', 'rien', 'personne'] },
+    { id: 'nf18', label: 'Forme affirmative de « ne … plus » :', answer: 'encore', choices: ['jamais', 'encore', 'rien', 'personne'] },
+    { id: 'nf19', label: 'Une réponse négative commence souvent par :', answer: 'Non', choices: ['Oui', 'Non', 'Peut-être toujours', 'Déjà'] },
+    { id: 'nf20', label: '« Aucun(e) … ne » correspond à :', answer: 'chaque / tous / toutes (négatif)', choices: ['toujours', 'chaque / tous / toutes (négatif)', 'encore', 'quelque part'] }
+  ];
+  let negationFrActive = [];
+
+  function pickNegationFrSet() {
+    negationFrActive = shuffleArray(NEGATION_FR_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices)
+    }));
+  }
+
+  function renderNegationFrEx() {
+    const el = document.getElementById('negationFrExList');
+    if (!el) return;
+    if (!negationFrActive.length) pickNegationFrSet();
+    el.innerHTML = '';
+    negationFrActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-teal-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— choisir —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('negationFrResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleNegationFrEx = function () {
+    pickNegationFrSet();
+    renderNegationFrEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkNegationFrEx = function () {
+    let ok = 0;
+    negationFrActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('negationFrResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = negationFrActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 Bravo ! Négation maîtrisée' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + negationFrActive.length);
+  };
+
+  window.resetNegationFrEx = function () {
+    negationFrActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('negationFrResult');
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
     showToast('تم التصفير ↺');
   };
