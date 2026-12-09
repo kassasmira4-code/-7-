@@ -527,20 +527,27 @@
     </div>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
-    <button type="button" onclick="switchSubject('french')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-orange-600 to-amber-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-orange-300">
-      <span class="text-2xl shrink-0">🇫🇷</span>
+    <button type="button" onclick="switchSubject('math')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-indigo-600 to-blue-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-indigo-300">
+      <span class="text-2xl shrink-0">📐</span>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-1.5 flex-wrap">
-          <p class="text-[12px] font-extrabold truncate">Dialogue · Négation · Types de phrases</p>
+          <p class="text-[12px] font-extrabold truncate">سلسلة تمارين · ديسمبر 2026</p>
           <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-yellow-300 text-yellow-900">الأحدث</span>
         </div>
-        <p class="text-[10px] text-orange-100 mt-0.5">فرنسية · 4 دروس · اقرأ ثم حلّ التمارين</p>
+        <p class="text-[10px] text-indigo-100 mt-0.5">رياضيات · قوى · قواسم · هندسة</p>
       </div>
-      <span class="material-symbols-outlined text-[20px] text-orange-100 shrink-0">arrow_back</span>
+      <span class="material-symbols-outlined text-[20px] text-indigo-100 shrink-0">arrow_back</span>
     </button>
 
     <p class="text-[9px] font-bold text-amber-800/70 px-0.5">دروس مضافة سابقاً</p>
     <div class="grid grid-cols-2 gap-1.5">
+      <button type="button" onclick="switchSubject('french')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-orange-200 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">🇫🇷</span>
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-800 truncate">Dialogue · Négation</p>
+          <p class="text-[9px] text-orange-600">فرنسية</p>
+        </div>
+      </button>
       <button type="button" onclick="switchSubject('arabic')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-rose-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">📝</span>
         <div class="min-w-0">
@@ -1420,6 +1427,101 @@
         <button type="button" onclick="checkMathExamDecEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-700 text-white text-xs font-bold shadow">تحقق ✓</button>
       </div>
       <div id="mathExamDecResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center"></div>
+    </div>
+  </section>
+
+  <!-- رياضيات · سلسلة تمارين ديسمبر 2026 -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-indigo-400 flex flex-col space-y-3" id="mathSerieDecSection" data-subject="math">
+    <div class="flex items-center gap-2">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">assignment</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">سلسلة تمارين · ديسمبر 2026</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-indigo-500 text-white">جديد</span>
+        </div>
+        <span class="text-[11px] text-slate-500">قوى · قواسم · قسمة · هندسة زوايا · 7 أساسي</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-indigo-100 mb-1">سلسلة تمارين 7 أساسي — الأستاذة بن رمضان</p>
+      <p class="text-[12px] leading-relaxed">اختيار · صواب/خطأ · حساب · تفكيك · مثلث قائم · دائرة</p>
+    </div>
+
+    <div class="rounded-2xl border border-indigo-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-indigo-800">① قوى وحسابات</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <bdi dir="ltr">(5¹ + 5×1⁴) − 2 × 2 × 3³ = 42</bdi></li>
+        <li>• عدد قواسم <bdi dir="ltr">7³ × 5² × 3 × 49</bdi> (مع 49=7²) = <b>36</b></li>
+        <li>• <bdi dir="ltr">25×64 + 4³×100 = 20³</bdi></li>
+        <li>• <bdi dir="ltr">5³ − 2²×5 = 125 − 20 = 105</bdi></li>
+        <li>• <bdi dir="ltr">(124+7⁵)⁰ + 7×(2³+2) = 1 + 70 = 71</bdi></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-blue-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-blue-800">② صيغة قوة · تفكيك أولي</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <bdi dir="ltr">(5⁷)² × 2¹³ × 2 = 5¹⁴ × 2¹⁴ = 10¹⁴</bdi></li>
+        <li>• <bdi dir="ltr">3×5⁷ + 2×5⁷ = 5⁷×(3+2) = 5⁸</bdi></li>
+        <li>• <bdi dir="ltr">54 = 2 × 3³</bdi> · <bdi dir="ltr">D(54) = (1+1)(3+1) = 8</bdi></li>
+        <li>• <bdi dir="ltr">2500 = 2² × 5⁴</bdi> مربع كامل · <bdi dir="ltr">√(16×2500) = 200</bdi></li>
+        <li>• <bdi dir="ltr">54⁷ = 2⁷ × 3²¹</bdi></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-cyan-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-cyan-800">③ قابلية القسمة</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• للقسمة على <b>25</b>: ينتهي بـ 00 أو 25 أو 50 أو 75</li>
+        <li>• للقسمة على <b>3</b>: مجموع الأرقام يقبل القسمة على 3</li>
+        <li>• للقسمة على <b>4</b>: آخر رقمين يقبلان القسمة على 4</li>
+        <li>• 621 ليس أولياً (يقبل القسمة على 3) · 592 يقبل القسمة على 4</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-violet-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-violet-800">④ هندسة — مثلث قائم · منصف · مسقط · دائرة</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• مثلث قائم في A و <bdi dir="ltr">ÂBC = 55°</bdi> → <bdi dir="ltr">ÂCB = 35°</bdi> · <bdi dir="ltr">ÂBA = 90°</bdi></li>
+        <li>• زاويتان متتامتان = <b>90°</b> · متكاملتان = <b>180°</b></li>
+        <li>• منصف الزاوية يقسمها نصفين · نقطة على المنصف متساوية البعد عن الضلعين</li>
+        <li>• المسقط العمودي لنقطة F على [CB] = النقطة D حيث <bdi dir="ltr">FD ⊥ CB</bdi></li>
+        <li>• دائرة مركزها B ونصف قطر 3 cm: الوضع مع (AC) حسب المسافة من B إلى المستقيم</li>
+        <li>• إذا كان نصف القطر = المسافة → <b>مماس</b> · أصغر → منفصل · أكبر → متقاطعان</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-emerald-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-emerald-800">⑤ من الفرض التأليفي (نماذج إضافية)</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <bdi dir="ltr">A = 2⁴ × 5³ × 3³</bdi> → عدد القواسم <bdi dir="ltr">D(A) = 5×4×4 = 80</bdi></li>
+        <li>• <bdi dir="ltr">2² + 5² × 3 = 4 + 75 = 79</bdi> (الضرب قبل الجمع)</li>
+        <li>• <bdi dir="ltr">√2500 = 50</bdi> · 2500 مربع كامل</li>
+        <li>• عدد من الشكل <bdi dir="ltr">2•6•5</bdi> يقبل القسمة على 25 و3 عند اختيار الأرقام المناسبة</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• a⁰ = 1 (a≠0) · aᵐ×aⁿ = aᵐ⁺ⁿ · (aᵐ)ⁿ = aᵐⁿ</p>
+      <p>• D(n) = جداء (الأس+1) بعد التفكيك الأولي</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-indigo-900 flex items-center gap-1">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        تمارين مميّزة — سلسلة ديسمبر
+      </p>
+      <div class="flex flex-col space-y-2" id="mathSerieDecExList"></div>
+      <div class="flex gap-2 flex-wrap">
+        <button type="button" onclick="shuffleMathSerieDecEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-indigo-800 text-xs font-bold border border-indigo-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetMathSerieDecEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkMathSerieDecEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="mathSerieDecResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center"></div>
     </div>
   </section>
 
@@ -6113,7 +6215,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
-      'dialogueVerbesSection', // فرنسية — dialogue (الأحدث)
+      'mathSerieDecSection',   // رياضيات — سلسلة ديسمبر (الأحدث)
+      'dialogueVerbesSection', // فرنسية — dialogue
       'negationFrSection',     // فرنسية — négation
       'phraseTypesSection',    // فرنسية — types de phrases
       'hiverCampagneSection',  // فرنسية — hiver campagne
@@ -6169,7 +6272,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       geo: 'populationSection',
       arabic: 'passiveVoiceSection',
       science: 'ecosystemSection',
-      math: 'mathExamDecSection',
+      math: 'mathSerieDecSection',
       islamic: 'duaSection',
       history: 'egyptSection',
       physics: 'atmPressureSection',
@@ -6214,6 +6317,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     renderMathExam2Ex();
     renderMathSynthEx();
     renderMathExamDecEx();
+    renderMathSerieDecEx();
     renderPassiveVoiceEx();
     renderEcosystemEx();
     renderDistillEx();
@@ -7778,6 +7882,123 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       if (ansEl) { ansEl.classList.add('hidden'); ansEl.innerHTML = ''; }
     });
     const res = document.getElementById('mathExamDecResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+
+  // ——— رياضيات · سلسلة تمارين ديسمبر 2026 ———
+  const MATH_SERIE_DEC_BANK = [
+    { id: 'msd1', label: '<bdi dir="ltr">(5¹ + 5×1⁴) − 2×2×3³</bdi> يساوي:', answer: '42', choices: ['0', '42', '54', '24'] },
+    { id: 'msd2', label: 'عدد قواسم <bdi dir="ltr">7³×5²×3×49</bdi> (49=7²) هو:', answer: '36', choices: ['24', '36', '48', '30'] },
+    { id: 'msd3', label: '<bdi dir="ltr">25×64 + 4³×100</bdi> يساوي:', answer: '20³', choices: ['4000', '80³', '20³', '25³'] },
+    { id: 'msd4', label: '<bdi dir="ltr">5³ − 2²×5</bdi> = …', answer: '105', choices: ['85', '105', '125', '20'] },
+    { id: 'msd5', label: '<bdi dir="ltr">(124+7⁵)⁰ + 7×(2³+2)</bdi> = …', answer: '71', choices: ['70', '71', '1', '78'] },
+    { id: 'msd6', label: '<bdi dir="ltr">(5⁷)² × 2¹³ × 2</bdi> = …', answer: '10¹⁴', choices: ['5¹⁴', '10¹⁴', '2¹⁴', '5⁷'] },
+    { id: 'msd7', label: '<bdi dir="ltr">3×5⁷ + 2×5⁷</bdi> = …', answer: '5⁸', choices: ['5⁷', '5⁸', '15⁷', '5¹⁴'] },
+    { id: 'msd8', label: '<bdi dir="ltr">54 =</bdi> …', answer: '2 × 3³', choices: ['2² × 3²', '2 × 3³', '3 × 18', '6 × 9'] },
+    { id: 'msd9', label: '<bdi dir="ltr">D(54)</bdi> عدد القواسم =', answer: '8', choices: ['6', '8', '9', '4'] },
+    { id: 'msd10', label: '<bdi dir="ltr">2500</bdi> هو:', answer: 'مربع كامل', choices: ['عدد أولي', 'مربع كامل', 'لا يقبل الجذر', 'فردي فقط'] },
+    { id: 'msd11', label: '<bdi dir="ltr">√2500</bdi> =', answer: '50', choices: ['25', '50', '100', '500'] },
+    { id: 'msd12', label: '<bdi dir="ltr">√(16×2500)</bdi> =', answer: '200', choices: ['50', '100', '200', '400'] },
+    { id: 'msd13', label: '<bdi dir="ltr">54⁷ =</bdi> …', answer: '2⁷ × 3²¹', choices: ['2⁷ × 3⁷', '2⁷ × 3²¹', '54×7', '3²¹ فقط'] },
+    { id: 'msd14', label: '621 عدد أولي؟', answer: 'خطأ (يقبل القسمة على 3)', choices: ['صواب', 'خطأ (يقبل القسمة على 3)', 'خطأ لأنه زوجي', 'صواب لأنه فردي'] },
+    { id: 'msd15', label: '592 يقبل القسمة على 4؟', answer: 'صواب (آخر رقمين 92÷4)', choices: ['خطأ', 'صواب (آخر رقمين 92÷4)', 'صواب لأنه زوجي فقط', 'خطأ لأن 5 فردي'] },
+    { id: 'msd16', label: '<bdi dir="ltr">A = 2⁴×5³×3³</bdi> → <bdi dir="ltr">D(A)</bdi> =', answer: '80', choices: ['60', '80', '48', '24'] },
+    { id: 'msd17', label: '<bdi dir="ltr">2² + 5² × 3</bdi> =', answer: '79', choices: ['87', '79', '39', '52'] },
+    { id: 'msd18', label: 'أولوية العمليات: الضرب يُحسب:', answer: 'قبل الجمع والطرح', choices: ['بعد الجمع', 'قبل الجمع والطرح', 'في آخر خطوة فقط', 'لا أهمية للترتيب'] },
+    { id: 'msd19', label: 'زاويتان متتامتان مجموعهما:', answer: '90°', choices: ['60°', '90°', '180°', '360°'] },
+    { id: 'msd20', label: 'زاويتان متكاملتان مجموعهما:', answer: '180°', choices: ['90°', '180°', '270°', '45°'] },
+    { id: 'msd21', label: 'مجموع زوايا المثلث =', answer: '180°', choices: ['90°', '180°', '360°', '270°'] },
+    { id: 'msd22', label: 'منصف الزاوية يقسمها إلى:', answer: 'زاويتين متساويتين', choices: ['ثلاث زوايا', 'زاويتين متساويتين', 'زاوية قائمة فقط', 'لا شيء'] },
+    { id: 'msd23', label: 'مثلث قائم في A و <bdi dir="ltr">ÂBC=55°</bdi> → <bdi dir="ltr">ÂCB</bdi> =', answer: '35°', choices: ['55°', '35°', '90°', '45°'] },
+    { id: 'msd24', label: 'مثلث قائم في A و <bdi dir="ltr">ÂBC=50°</bdi> → <bdi dir="ltr">ÂCB</bdi> =', answer: '40°', choices: ['50°', '40°', '90°', '30°'] },
+    { id: 'msd25', label: 'المسقط العمودي لنقطة على مستقيم هو:', answer: 'أقصر مسافة (عمود)', choices: ['أي مستقيم', 'أقصر مسافة (عمود)', 'موازٍ', 'قطر'] },
+    { id: 'msd26', label: 'نقطة على منصف الزاوية متساوية البعد عن:', answer: 'ضلعي الزاوية', choices: ['رأس الزاوية فقط', 'ضلعي الزاوية', 'أي نقطة عشوائية', 'مركز الدائرة فقط'] },
+    { id: 'msd27', label: 'دائرة تمسّ مستقيماً في نقطة واحدة → الوضع:', answer: 'مماس', choices: ['متقاطعان', 'مماس', 'منفصلان', 'متوازيان'] },
+    { id: 'msd28', label: 'دائرة تقطع مستقيماً في نقطتين → الوضع:', answer: 'متقاطعان', choices: ['مماس', 'متقاطعان', 'منفصلان', 'متحدان'] },
+    { id: 'msd29', label: 'للقسمة على 25 ينتهي العدد بـ:', answer: '00 أو 25 أو 50 أو 75', choices: ['أي رقمين', '00 أو 25 أو 50 أو 75', 'فردي فقط', '3 أو 9'] },
+    { id: 'msd30', label: '<bdi dir="ltr">2022×8² + 2022×6²</bdi> يبدأ بـ:', answer: 'إخراج 2022 عامل مشترك', choices: ['جمع الأسس فقط', 'إخراج 2022 عامل مشترك', 'لا تبسيط', 'القسمة على 8'] }
+  ];
+  let mathSerieDecActive = [];
+
+  function pickMathSerieDecSet() {
+    mathSerieDecActive = shuffleArray(MATH_SERIE_DEC_BANK).slice(0, 12).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices.slice())
+    }));
+  }
+
+  function renderMathSerieDecEx() {
+    const el = document.getElementById('mathSerieDecExList');
+    if (!el) return;
+    if (!mathSerieDecActive.length) pickMathSerieDecSet();
+    el.innerHTML = '';
+    mathSerieDecActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-indigo-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— اختر —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('mathSerieDecResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleMathSerieDecEx = function () {
+    pickMathSerieDecSet();
+    renderMathSerieDecEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkMathSerieDecEx = function () {
+    let ok = 0;
+    mathSerieDecActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('mathSerieDecResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = mathSerieDecActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border text-center ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 ممتاز! سلسلة ديسمبر' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + mathSerieDecActive.length);
+  };
+
+  window.resetMathSerieDecEx = function () {
+    mathSerieDecActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('mathSerieDecResult');
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
     showToast('تم التصفير ↺');
   };
