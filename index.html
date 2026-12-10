@@ -527,20 +527,27 @@
     </div>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
-    <button type="button" onclick="switchSubject('math')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-indigo-600 to-blue-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-indigo-300">
-      <span class="text-2xl shrink-0">📐</span>
+    <button type="button" onclick="switchSubject('science')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-stone-600 to-amber-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-stone-400">
+      <span class="text-2xl shrink-0">🪨</span>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-1.5 flex-wrap">
-          <p class="text-[12px] font-extrabold truncate">سلسلة تمارين · ديسمبر 2026</p>
+          <p class="text-[12px] font-extrabold truncate">الصخور الرسوبية · الرمل والطين</p>
           <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-yellow-300 text-yellow-900">الأحدث</span>
         </div>
-        <p class="text-[10px] text-indigo-100 mt-0.5">رياضيات · قوى · قواسم · هندسة</p>
+        <p class="text-[10px] text-amber-100 mt-0.5">س.ح.أ · كلس · رمل · طين · تفاعل مع الحمض</p>
       </div>
-      <span class="material-symbols-outlined text-[20px] text-indigo-100 shrink-0">arrow_back</span>
+      <span class="material-symbols-outlined text-[20px] text-amber-100 shrink-0">arrow_back</span>
     </button>
 
     <p class="text-[9px] font-bold text-amber-800/70 px-0.5">دروس مضافة سابقاً</p>
     <div class="grid grid-cols-2 gap-1.5">
+      <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-indigo-200 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">📐</span>
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-800 truncate">سلسلة تمارين ديسمبر</p>
+          <p class="text-[9px] text-indigo-600">رياضيات</p>
+        </div>
+      </button>
       <button type="button" onclick="switchSubject('french')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-orange-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">🇫🇷</span>
         <div class="min-w-0">
@@ -3531,6 +3538,96 @@
     </div>
   </section>
 
+  <!-- س.ح.أ · الصخور الرسوبية وخصائص الرمل والطين -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-stone-400 flex flex-col space-y-3" id="carbonateSection" data-subject="science">
+    <div class="flex items-center gap-2">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-stone-500 to-amber-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">landscape</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">الصخور الرسوبية · الرمل والطين</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-stone-600 text-white">جديد</span>
+        </div>
+        <span class="text-[11px] text-slate-500">كلس · طباشير · رمل · طين · تفاعل مع الحمض · 7 أساسي</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-stone-600 via-amber-700 to-orange-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-amber-100 mb-1">س.ح.أ — الصخور الرسوبية</p>
+      <p class="text-[12px] leading-relaxed">كلس · رمل · طين · تفاعل مع الحمض · نفاذية وصلابة</p>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-stone-800">① ما هي الصخور الرسوبية؟</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• صخور تتكوّن من تراكم رواسب (حبيبات، بقايا كائنات…) ثم تصلّبها</li>
+        <li>• أمثلة: <b>الرمل</b> · <b>الطين</b> · <b>الكلس</b> · <b>الطباشير</b></li>
+        <li>• بعضها يحتوي <b>كربونات الكالسيوم</b> (مثل الكلس والطباشير) فيتفاعل مع الحمض</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-amber-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-amber-800">② الخاصية الكيميائية المميزة</p>
+      <div class="bg-amber-50 rounded-xl p-2.5 border border-amber-100 text-[11px] space-y-1">
+        <p>يتفاعل <b>الحمض</b> (مثل حمض كلوريد الهيدروجين) مع الكلس فيحرّر <b>فقاعات غاز ثاني أكسيد الكربون CO₂</b>.</p>
+        <p class="font-bold text-amber-900">→ هذا التفاعل يدلّ على وجود الكربونات.</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-orange-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-orange-800">③ خصائص الرمل والطين (جدول)</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[10px] border-collapse">
+          <thead>
+            <tr class="bg-orange-100 text-orange-900">
+              <th class="border border-orange-200 p-1.5">الخاصية</th>
+              <th class="border border-orange-200 p-1.5">الرمل</th>
+              <th class="border border-orange-200 p-1.5">الطين</th>
+            </tr>
+          </thead>
+          <tbody class="text-center text-slate-700">
+            <tr><td class="border border-orange-100 p-1.5 font-bold">البنية</td><td class="border border-orange-100 p-1.5">حبيبية</td><td class="border border-orange-100 p-1.5">متماسكة قابلة للتفتيت</td></tr>
+            <tr class="bg-orange-50/50"><td class="border border-orange-100 p-1.5 font-bold">النفاذية</td><td class="border border-orange-100 p-1.5">منفذة</td><td class="border border-orange-100 p-1.5">عديمة النفاذية</td></tr>
+            <tr><td class="border border-orange-100 p-1.5 font-bold">الصلابة</td><td class="border border-orange-100 p-1.5">عالية نسبياً</td><td class="border border-orange-100 p-1.5">ليّنة</td></tr>
+            <tr class="bg-orange-50/50"><td class="border border-orange-100 p-1.5 font-bold">التفاعل مع الحمض</td><td class="border border-orange-100 p-1.5">لا يتفاعل</td><td class="border border-orange-100 p-1.5">لا يتفاعل</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-[10px] text-slate-500">للصخور عدة خصائص ترتبط بالمعادن المكوّنة لها.</p>
+    </div>
+
+    <div class="rounded-2xl border border-sky-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-sky-800">④ ملاحظات من الدفتر</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• الرمل: حبيبات منفصلة → الماء يمرّ بسهولة (نفاذية عالية)</li>
+        <li>• الطين: حبيبات دقيقة متماسكة → يمنع مرور الماء</li>
+        <li>• الكلس/الطباشير/الرخام: تحتوي كربونات → تتفاعل مع الحمض (فقاعات)</li>
+        <li>• غياب الفقاعات مع الرمل أو الطين → لا كربونات ظاهرة</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1">
+      <p class="font-extrabold text-stone-800">📌 خلاصة</p>
+      <p>• رسوبية = رمل · طين · كلس · طباشير</p>
+      <p>• كلس/طباشير + حمض → CO₂ · رمل منفذ · طين كتيم</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-stone-300 bg-stone-50/50 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-stone-900 flex items-center gap-1">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        تمارين مميّزة — الصخور الرسوبية
+      </p>
+      <div class="flex flex-col space-y-2" id="carbonateExList"></div>
+      <div class="flex gap-2 flex-wrap">
+        <button type="button" onclick="shuffleCarbonateEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-stone-800 text-xs font-bold border border-stone-300 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetCarbonateEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkCarbonateEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-stone-600 hover:bg-stone-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="carbonateResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center"></div>
+    </div>
+  </section>
+
   <!-- تكنيك · المقاومات والمكثفات (من كراس التلميذ) -->
   <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-orange-200 flex flex-col space-y-3" id="resistorCapSection" data-subject="tech">
     <div class="flex items-center gap-2">
@@ -6202,7 +6299,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     civic: '⚖️ التربية المدنية · حقوق المرأة · المساواة',
     physics: '🔬 الفيزياء · التقطير · الضغط الجوي',
     tech: '⚙️ التكنيك · الدارة الكهربائية · المقاومات والمكثفات',
-    science: '🧬 س.ح.أ · وسط بيئي · صخور رسوبية',
+    science: '🧬 س.ح.أ · صخور رسوبية · وسط بيئي',
     geo: '🌍 الجغرافيا · البروج · الحركية · الإعمار والخلاء',
     islamic: '🕌 التربية الإسلامية · الدعاء والشفاعة',
     history: '📜 التاريخ · أثينا · مصر الفرعونية'
@@ -6215,7 +6312,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
-      'mathSerieDecSection',   // رياضيات — سلسلة ديسمبر (الأحدث)
+      'carbonateSection',      // س.ح.أ — صخور رسوبية (الأحدث)
+      'mathSerieDecSection',   // رياضيات — سلسلة ديسمبر
       'dialogueVerbesSection', // فرنسية — dialogue
       'negationFrSection',     // فرنسية — négation
       'phraseTypesSection',    // فرنسية — types de phrases
@@ -6271,7 +6369,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       tech: 'resistorCapSection',
       geo: 'populationSection',
       arabic: 'passiveVoiceSection',
-      science: 'ecosystemSection',
+      science: 'carbonateSection',
       math: 'mathSerieDecSection',
       islamic: 'duaSection',
       history: 'egyptSection',
@@ -6320,6 +6418,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     renderMathSerieDecEx();
     renderPassiveVoiceEx();
     renderEcosystemEx();
+    renderCarbonateEx();
     renderDistillEx();
     initDistillLabs();
     renderDuaEx();
@@ -7999,6 +8098,113 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
     });
     const res = document.getElementById('mathSerieDecResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+
+  // ——— س.ح.أ · الصخور الرسوبية والرمل والطين ———
+  const CARBONATE_BANK = [
+    { id: 'cb1', label: 'الصخور الرسوبية تتكوّن من:', answer: 'تراكم رواسب ثم تصلّبها', choices: ['حمم بركانية فقط', 'تراكم رواسب ثم تصلّبها', 'ذوبان المعادن في الهواء', 'تجمّد الماء فقط'] },
+    { id: 'cb2', label: 'من أمثلة الصخور الرسوبية:', answer: 'الرمل والطين والكلس والطباشير', choices: ['الرمل فقط', 'الرمل والطين والكلس والطباشير', 'الخشب', 'الزجاج الصناعي'] },
+    { id: 'cb3', label: 'عند تفاعل الحمض مع الكلس يتحرّر:', answer: 'غاز ثاني أكسيد الكربون (فقاعات)', choices: ['ماء فقط', 'غاز ثاني أكسيد الكربون (فقاعات)', 'أكسجين بلا فقاعات', 'لا شيء'] },
+    { id: 'cb4', label: 'ظهور فقاعات مع الحمض يدلّ على:', answer: 'وجود الكربونات', choices: ['وجود حديد فقط', 'وجود الكربونات', 'غياب المعادن', 'النفاذية العالية'] },
+    { id: 'cb5', label: 'بنية الرمل:', answer: 'حبيبية', choices: ['متماسكة كالطين', 'حبيبية', 'زجاجية', 'معدنية فقط بلا شكل'] },
+    { id: 'cb6', label: 'نفاذية الرمل:', answer: 'منفذة (الماء يمر بسهولة)', choices: ['عديمة النفاذية', 'منفذة (الماء يمر بسهولة)', 'لا علاقة بالماء', 'تمنع الهواء فقط'] },
+    { id: 'cb7', label: 'نفاذية الطين:', answer: 'عديمة النفاذية تقريباً', choices: ['عالية جداً', 'عديمة النفاذية تقريباً', 'مثل الرمل تماماً', 'لا تُقاس'] },
+    { id: 'cb8', label: 'صلابة الطين مقارنة بالرمل:', answer: 'ألين (ليّن)', choices: ['أقسى دائماً', 'ألين (ليّن)', 'متساوية', 'صلبة كالرخام'] },
+    { id: 'cb9', label: 'الرمل مع حمض كلوريد الهيدروجين:', answer: 'لا يتفاعل عادة', choices: ['يفور بقوة', 'لا يتفاعل عادة', 'يتحوّل إلى كلس', 'ينتج رخاماً'] },
+    { id: 'cb10', label: 'الطين مع الحمض:', answer: 'لا يتفاعل عادة', choices: ['يفور مثل الكلس', 'لا يتفاعل عادة', 'ينتج CO₂ دائماً', 'يصبح رملاً'] },
+    { id: 'cb11', label: 'خصائص الصخور ترتبط أساساً بـ:', answer: 'المعادن المكوّنة لها', choices: ['لون السماء', 'المعادن المكوّنة لها', 'حجم الكراس', 'اسم المدينة'] },
+    { id: 'cb12', label: 'الرخام أصله غالباً:', answer: 'تحول الكلس', choices: ['تحول الرمل فقط', 'تحول الكلس', 'نبات متحجّر', 'ماء متجمد'] },
+    { id: 'cb13', label: 'لماذا يمرّ الماء في الرمل بسهولة؟', answer: 'لأن بنيته حبيبية وفيها فراغات', choices: ['لأنه كتيم', 'لأن بنيته حبيبية وفيها فراغات', 'لأنه ليّن كالطين', 'لأنه يتفاعل مع الحمض'] },
+    { id: 'cb14', label: 'لماذا لا يمرّ الماء بسهولة في الطين؟', answer: 'حبيبات دقيقة متماسكة (قليلة الفراغات)', choices: ['لأنه حبيبي كالرمل', 'حبيبات دقيقة متماسكة (قليلة الفراغات)', 'لأنه يتفاعل مع الحمض', 'لأنه صلب كالحديد'] },
+    { id: 'cb15', label: 'اختبار الحمض على عيّنة كلسية يعطي:', answer: 'فقاعات CO₂', choices: ['لا شيء', 'فقاعات CO₂', 'لهباً أخضر', 'صوتاً فقط بلا غاز'] },
+    { id: 'cb16', label: 'الرمل والطين من حيث التفاعل مع الحمض:', answer: 'متشابهان (لا يتفاعلان عادة)', choices: ['الرمل يفور والطين لا', 'متشابهان (لا يتفاعلان عادة)', 'كلاهما يفور بقوة', 'الطين يفور فقط'] },
+    { id: 'cb17', label: 'الطباشير والكلس من الصخور:', answer: 'الرسوبية (وقد تحتوي كربونات)', choices: ['البركانية فقط', 'الرسوبية (وقد تحتوي كربونات)', 'النباتية', 'الصناعية'] },
+    { id: 'cb18', label: 'إذا لم تظهر فقاعات مع الحمض فالعينة غالباً:', answer: 'ليست غنية بالكربونات (مثل رمل أو طين)', choices: ['كلس نقي', 'ليست غنية بالكربونات (مثل رمل أو طين)', 'طباشير دائماً', 'رخام مؤكد'] },
+    { id: 'cb19', label: 'النفاذية العالية تفيد في:', answer: 'مرور الماء عبر التربة/الرمل', choices: ['منع الماء تماماً', 'مرور الماء عبر التربة/الرمل', 'صناعة الحمض', 'إلغاء الصلابة'] },
+    { id: 'cb20', label: 'خلاصة الدرس:', answer: 'رسوبية: رمل منفذ · طين كتيم · كلس+حمض→CO₂', choices: ['كل الصخور تفور', 'رسوبية: رمل منفذ · طين كتيم · كلس+حمض→CO₂', 'لا خصائص للصخور', 'الرمل = الطين'] }
+  ];
+  let carbonateActive = [];
+
+  function pickCarbonateSet() {
+    carbonateActive = shuffleArray(CARBONATE_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices.slice())
+    }));
+  }
+
+  function renderCarbonateEx() {
+    const el = document.getElementById('carbonateExList');
+    if (!el) return;
+    if (!carbonateActive.length) pickCarbonateSet();
+    el.innerHTML = '';
+    carbonateActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-stone-200 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— اختر —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('carbonateResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleCarbonateEx = function () {
+    pickCarbonateSet();
+    renderCarbonateEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkCarbonateEx = function () {
+    let ok = 0;
+    carbonateActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('carbonateResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = carbonateActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border text-center ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 ممتاز! أتقنت الصخور الرسوبية' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + carbonateActive.length);
+  };
+
+  window.resetCarbonateEx = function () {
+    carbonateActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('carbonateResult');
     if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
     showToast('تم التصفير ↺');
   };
