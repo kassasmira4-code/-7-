@@ -527,20 +527,27 @@
     </div>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
-    <button type="button" onclick="switchSubject('science')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-stone-600 to-amber-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-stone-400">
-      <span class="text-2xl shrink-0">🪨</span>
+    <button type="button" onclick="switchSubject('english')" class="w-full flex items-center gap-2.5 p-3 rounded-xl bg-gradient-to-l from-cyan-600 to-teal-700 text-white shadow-md active:scale-[0.98] transition-all text-right border-2 border-cyan-300">
+      <span class="text-2xl shrink-0">✏️</span>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-1.5 flex-wrap">
-          <p class="text-[12px] font-extrabold truncate">الصخور الرسوبية · الرمل والطين</p>
+          <p class="text-[12px] font-extrabold truncate">Present Simple · Follow-up</p>
           <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-yellow-300 text-yellow-900">الأحدث</span>
         </div>
-        <p class="text-[10px] text-amber-100 mt-0.5">س.ح.أ · كلس · رمل · طين · تفاعل مع الحمض</p>
+        <p class="text-[10px] text-cyan-100 mt-0.5">إنجليزية · Verb+s · Plurals · Frequency</p>
       </div>
-      <span class="material-symbols-outlined text-[20px] text-amber-100 shrink-0">arrow_back</span>
+      <span class="material-symbols-outlined text-[20px] text-cyan-100 shrink-0">arrow_back</span>
     </button>
 
     <p class="text-[9px] font-bold text-amber-800/70 px-0.5">دروس مضافة سابقاً</p>
     <div class="grid grid-cols-2 gap-1.5">
+      <button type="button" onclick="switchSubject('science')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-stone-300 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">🪨</span>
+        <div class="min-w-0">
+          <p class="text-[10px] font-bold text-slate-800 truncate">الصخور الرسوبية</p>
+          <p class="text-[9px] text-stone-600">س.ح.أ</p>
+        </div>
+      </button>
       <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-indigo-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">📐</span>
         <div class="min-w-0">
@@ -2544,6 +2551,193 @@
     </div>
     <div id="englishResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
   </section>
+
+
+  <!-- English · Daily routine & time -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-blue-400 flex flex-col space-y-3" id="dailyRoutineSection" dir="ltr" data-subject="english">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">schedule</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">Daily routine · What time is it?</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-blue-500 text-white">New</span>
+        </div>
+        <span class="text-[11px] text-slate-500">In / On / At · Clock times · 7th grade</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-blue-600 via-indigo-600 to-violet-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-blue-100 mb-1">How do you spend your day?</p>
+      <p class="text-[12px] leading-relaxed">Daily routine · Telling the time · Prepositions</p>
+    </div>
+
+    <div class="rounded-2xl border border-blue-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-blue-800">① Text — My day</p>
+      <div class="bg-blue-50 rounded-xl p-2.5 border border-blue-100 text-[11px] text-slate-700 leading-relaxed">
+        <p>Every day, I get up quite early at <b>twenty past six</b>.</p>
+        <p>First I have a shower and comb my hair. Second I get dressed. Then I have breakfast.</p>
+        <p>I usually go to school by bike but I never go on foot because it's <b>far from</b> my house.</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-indigo-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-indigo-800">② Vocabulary</p>
+      <div class="grid grid-cols-2 gap-1.5 text-[11px]">
+        <div class="bg-indigo-50 rounded-lg p-2 border border-indigo-100 text-center"><b>early</b> ≠ late</div>
+        <div class="bg-violet-50 rounded-lg p-2 border border-violet-100 text-center"><b>far (from)</b> ≠ near / next to</div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-sky-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-sky-800">③ Prepositions of time: In · On · At</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[10px] border-collapse">
+          <thead>
+            <tr class="bg-sky-100 text-sky-900">
+              <th class="border border-sky-200 p-1.5">In</th>
+              <th class="border border-sky-200 p-1.5">On</th>
+              <th class="border border-sky-200 p-1.5">At</th>
+            </tr>
+          </thead>
+          <tbody class="text-center text-slate-700">
+            <tr><td class="border border-sky-100 p-1">parts of the day</td><td class="border border-sky-100 p-1">Days</td><td class="border border-sky-100 p-1">time (o'clock)</td></tr>
+            <tr class="bg-sky-50/50"><td class="border border-sky-100 p-1">Months</td><td class="border border-sky-100 p-1">—</td><td class="border border-sky-100 p-1">Night</td></tr>
+            <tr><td class="border border-sky-100 p-1">Seasons</td><td class="border border-sky-100 p-1">—</td><td class="border border-sky-100 p-1">midday / noon</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-[10px] text-slate-500">Examples: <b>in</b> the morning · <b>on</b> Monday · <b>at</b> 7 o'clock</p>
+    </div>
+
+    <div class="rounded-2xl border border-violet-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-violet-800">④ What time is it?</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <b>quarter past</b> twelve → 12:15</li>
+        <li>• <b>half past</b> three / thirty → 3:30</li>
+        <li>• <b>ten past</b> nine → 9:10</li>
+        <li>• <b>five to</b> ten → 9:55</li>
+        <li>• It's <b>midday</b> = It's <b>noon</b></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• past = بعد الساعة · to = قبل الساعة التالية</p>
+      <p>• In morning/month · On day · At clock time</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-blue-200 bg-blue-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-blue-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercises — Daily routine & time
+      </p>
+      <div class="flex flex-col space-y-2" id="dailyRoutineExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleDailyRoutineEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-blue-800 text-xs font-bold border border-blue-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetDailyRoutineEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkDailyRoutineEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="dailyRoutineResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center" dir="rtl"></div>
+    </div>
+  </section>
+
+  <!-- English · Present simple & plurals -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-cyan-400 flex flex-col space-y-3" id="presentSimpleSection" dir="ltr" data-subject="english">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-cyan-500 to-teal-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">spellcheck</span>
+      </div>
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h3 class="text-sm font-extrabold text-slate-800">Present Simple · Follow-up</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-cyan-500 text-white">New</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Adverbs of frequency · Verb + s · Irregular plurals · 7th</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-cyan-600 via-teal-600 to-emerald-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-cyan-100 mb-1">Follow-up · Grammar</p>
+      <p class="text-[12px] leading-relaxed">Questions · Frequency adverbs · He/She/It + s · Plurals</p>
+    </div>
+
+    <div class="rounded-2xl border border-cyan-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-cyan-800">① Follow-up questions</p>
+      <ul class="text-[11px] text-slate-700 space-y-1.5">
+        <li>• What time do you usually get up? → <b>I usually get up at seven.</b></li>
+        <li>• Where does your friend live? → <b>My friend lives in Algeria.</b></li>
+        <li>• Where do your parents work? → <b>My parents work in a primary school.</b></li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-teal-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-teal-800">② Present Simple + frequency adverbs</p>
+      <p class="text-[11px] text-slate-600">Present Simple is used with:</p>
+      <div class="grid grid-cols-3 gap-1.5 text-[10px] text-center">
+        <div class="bg-teal-50 rounded-lg p-1.5 border border-teal-100 font-bold">Always</div>
+        <div class="bg-teal-50 rounded-lg p-1.5 border border-teal-100 font-bold">Usually</div>
+        <div class="bg-teal-50 rounded-lg p-1.5 border border-teal-100 font-bold">Sometimes</div>
+        <div class="bg-cyan-50 rounded-lg p-1.5 border border-cyan-100 font-bold">Often</div>
+        <div class="bg-cyan-50 rounded-lg p-1.5 border border-cyan-100 font-bold">Rarely</div>
+        <div class="bg-cyan-50 rounded-lg p-1.5 border border-cyan-100 font-bold">Never</div>
+        <div class="bg-emerald-50 rounded-lg p-1.5 border border-emerald-100 font-bold col-span-3">Everyday / Every day</div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-emerald-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-emerald-800">③ He / She / It → Verb + s</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• Most verbs: work → <b>works</b> · live → <b>lives</b></li>
+        <li>• Ending <b>-o, -s, -sh, -ch, -x</b> → add <b>-es</b> (goes, watches, washes)</li>
+        <li>• Ending consonant + <b>y</b> → <b>-ies</b> (study → studies)</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-sky-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-sky-800">④ Irregular plurals</p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-[10px] border-collapse">
+          <thead>
+            <tr class="bg-sky-100 text-sky-900">
+              <th class="border border-sky-200 p-1.5">Singular</th>
+              <th class="border border-sky-200 p-1.5">Plural</th>
+            </tr>
+          </thead>
+          <tbody class="text-center text-slate-700">
+            <tr><td class="border border-sky-100 p-1">half</td><td class="border border-sky-100 p-1 font-bold">halves</td></tr>
+            <tr class="bg-sky-50/50"><td class="border border-sky-100 p-1">a knife</td><td class="border border-sky-100 p-1 font-bold">knives</td></tr>
+            <tr><td class="border border-sky-100 p-1">a man</td><td class="border border-sky-100 p-1 font-bold">men</td></tr>
+            <tr class="bg-sky-50/50"><td class="border border-sky-100 p-1">a woman</td><td class="border border-sky-100 p-1 font-bold">women</td></tr>
+            <tr><td class="border border-sky-100 p-1">a foot</td><td class="border border-sky-100 p-1 font-bold">feet</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• He/She/It + فعل ينتهي بـ s/es/ies</p>
+      <p>• always / usually / never مع Present Simple</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-cyan-200 bg-cyan-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-cyan-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercises — Present Simple
+      </p>
+      <div class="flex flex-col space-y-2" id="presentSimpleExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shufflePresentSimpleEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-cyan-800 text-xs font-bold border border-cyan-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetPresentSimpleEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkPresentSimpleEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="presentSimpleResult" class="hidden p-2 rounded-xl text-[11px] font-bold border text-center" dir="rtl"></div>
+    </div>
+  </section>
+
+
 
   <!-- Français · Verbes pronominaux -->
   <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-pink-200 flex flex-col space-y-3" id="frenchSection" dir="ltr" data-subject="french">
@@ -6295,7 +6489,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     math: '📐 الرياضيات · فرض ديسمبر · قوى · هندسة',
     arabic: '📖 العربية · مبني للمجهول · جملة فعلية',
     french: '🇫🇷 الفرنسية · Dialogue · Négation · Types',
-    english: '🇬🇧 الإنجليزية',
+    english: '🇬🇧 English · Present Simple · Time',
     civic: '⚖️ التربية المدنية · حقوق المرأة · المساواة',
     physics: '🔬 الفيزياء · التقطير · الضغط الجوي',
     tech: '⚙️ التكنيك · الدارة الكهربائية · المقاومات والمكثفات',
@@ -6312,7 +6506,9 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
-      'carbonateSection',      // س.ح.أ — صخور رسوبية (الأحدث)
+      'presentSimpleSection',  // إنجليزية — present simple (الأحدث)
+      'dailyRoutineSection',   // إنجليزية — daily routine
+      'carbonateSection',      // س.ح.أ — صخور رسوبية
       'mathSerieDecSection',   // رياضيات — سلسلة ديسمبر
       'dialogueVerbesSection', // فرنسية — dialogue
       'negationFrSection',     // فرنسية — négation
@@ -6365,6 +6561,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     // الصعود لأعلى الصفحة ثم إظهار الدرس الجديد في المقدمة
     try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) {}
     const firstNew = {
+      english: 'presentSimpleSection',
       french: 'dialogueVerbesSection',
       tech: 'resistorCapSection',
       geo: 'populationSection',
@@ -6432,6 +6629,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     renderSchoolRulesEx();
     renderSedimentEx();
     renderEnglishEx();
+    renderDailyRoutineEx();
+    renderPresentSimpleEx();
     renderFrenchEx();
     renderPasseComposeEx();
     renderHiverCampagneEx();
@@ -9903,7 +10102,221 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
   };
 
   // ——— English · Aly's penfriend ———
-  const ENGLISH_BANK = [
+  
+  // ——— English · Daily routine & time ———
+  
+  // ——— English · Present Simple & plurals ———
+  const PRESENT_SIMPLE_BANK = [
+    { id: 'ps1', label: 'What time do you usually get up? →', answer: 'I usually get up at seven', choices: ['I got up at seven', 'I usually get up at seven', 'I am get up at seven', 'I gets up at seven'] },
+    { id: 'ps2', label: 'Where does your friend live? →', answer: 'My friend lives in Algeria', choices: ['My friend live in Algeria', 'My friend lives in Algeria', 'My friend living Algeria', 'My friends lives Algeria'] },
+    { id: 'ps3', label: 'Where do your parents work? →', answer: 'My parents work in a primary school', choices: ['My parents works in a primary school', 'My parents work in a primary school', 'My parent work school', 'My parents working school'] },
+    { id: 'ps4', label: 'Present Simple is used with:', answer: 'always, usually, often, never…', choices: ['yesterday only', 'always, usually, often, never…', 'will and going to only', 'past continuous only'] },
+    { id: 'ps5', label: 'He / She / It → the verb takes:', answer: '+ s / es / ies', choices: ['no change', '+ s / es / ies', '+ ed always', '+ ing only'] },
+    { id: 'ps6', label: 'She ___ to school every day. (go)', answer: 'goes', choices: ['go', 'goes', 'going', 'gone'] },
+    { id: 'ps7', label: 'He ___ TV in the evening. (watch)', answer: 'watches', choices: ['watch', 'watches', 'watching', 'watched'] },
+    { id: 'ps8', label: 'She ___ English. (study)', answer: 'studies', choices: ['study', 'studys', 'studies', 'studying'] },
+    { id: 'ps9', label: 'Frequency adverb closest to 100%:', answer: 'Always', choices: ['Never', 'Sometimes', 'Always', 'Rarely'] },
+    { id: 'ps10', label: 'Frequency adverb = 0%:', answer: 'Never', choices: ['Always', 'Usually', 'Never', 'Often'] },
+    { id: 'ps11', label: 'half → plural:', answer: 'halves', choices: ['halfs', 'halves', 'halfes', 'halvies'] },
+    { id: 'ps12', label: 'a knife → plural:', answer: 'knives', choices: ['knifes', 'knives', 'knife', 'knivies'] },
+    { id: 'ps13', label: 'a man → plural:', answer: 'men', choices: ['mans', 'men', 'mens', 'manes'] },
+    { id: 'ps14', label: 'a woman → plural:', answer: 'women', choices: ['womans', 'women', 'womens', 'womanes'] },
+    { id: 'ps15', label: 'a foot → plural:', answer: 'feet', choices: ['foots', 'feet', 'feets', 'footies'] },
+    { id: 'ps16', label: 'Verb ending with -ch → add:', answer: '-es', choices: ['-s only', '-es', '-ies', '-ing'] },
+    { id: 'ps17', label: 'Verb ending with consonant + y →', answer: 'change y to ies', choices: ['add s only', 'change y to ies', 'add ed', 'no change'] },
+    { id: 'ps18', label: 'I ___ get up early. (usually)', answer: 'usually', choices: ['usual', 'usually', 'use', 'used'] },
+    { id: 'ps19', label: 'My friend ___ in Algeria. (live)', answer: 'lives', choices: ['live', 'lives', 'living', 'lived'] },
+    { id: 'ps20', label: 'Summary: Present Simple +', answer: 'frequency adverbs + he/she/it +s', choices: ['only past tense', 'frequency adverbs + he/she/it +s', 'no plurals', 'will only'] }
+  ];
+  let presentSimpleActive = [];
+
+  function pickPresentSimpleSet() {
+    presentSimpleActive = shuffleArray(PRESENT_SIMPLE_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices.slice())
+    }));
+  }
+
+  function renderPresentSimpleEx() {
+    const el = document.getElementById('presentSimpleExList');
+    if (!el) return;
+    if (!presentSimpleActive.length) pickPresentSimpleSet();
+    el.innerHTML = '';
+    presentSimpleActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-cyan-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— choose —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('presentSimpleResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shufflePresentSimpleEx = function () {
+    pickPresentSimpleSet();
+    renderPresentSimpleEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkPresentSimpleEx = function () {
+    let ok = 0;
+    presentSimpleActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('presentSimpleResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = presentSimpleActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border text-center ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 Great! Present Simple mastered' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + presentSimpleActive.length);
+  };
+
+  window.resetPresentSimpleEx = function () {
+    presentSimpleActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('presentSimpleResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+const DAILY_ROUTINE_BANK = [
+    { id: 'dr1', label: 'I get up at twenty past six. The time is:', answer: '6:20', choices: ['6:00', '6:20', '5:40', '7:20'] },
+    { id: 'dr2', label: 'early ≠ …', answer: 'late', choices: ['near', 'late', 'far', 'next'] },
+    { id: 'dr3', label: 'far (from) ≠ …', answer: 'near / next to', choices: ['late', 'early', 'near / next to', 'always'] },
+    { id: 'dr4', label: 'We use IN with:', answer: 'parts of the day, months, seasons', choices: ['days only', 'parts of the day, months, seasons', 'clock times only', 'names of people'] },
+    { id: 'dr5', label: 'We use ON with:', answer: 'days', choices: ['months', 'days', 'clock times', 'seasons'] },
+    { id: 'dr6', label: 'We use AT with:', answer: 'clock time, night, midday', choices: ['months only', 'clock time, night, midday', 'seasons only', 'days of the week only'] },
+    { id: 'dr7', label: '___ Monday', answer: 'On', choices: ['In', 'On', 'At', 'To'] },
+    { id: 'dr8', label: '___ the morning', answer: 'In', choices: ['On', 'In', 'At', 'To'] },
+    { id: 'dr9', label: '___ 7 o\'clock', answer: 'At', choices: ['In', 'On', 'At', 'To'] },
+    { id: 'dr10', label: 'It\'s quarter past twelve →', answer: '12:15', choices: ['12:00', '12:15', '12:30', '11:45'] },
+    { id: 'dr11', label: 'It\'s half past three →', answer: '3:30', choices: ['3:00', '3:15', '3:30', '2:30'] },
+    { id: 'dr12', label: 'It\'s ten past nine →', answer: '9:10', choices: ['9:00', '9:10', '8:50', '10:09'] },
+    { id: 'dr13', label: 'It\'s five to ten →', answer: '9:55', choices: ['10:05', '9:55', '5:10', '10:00'] },
+    { id: 'dr14', label: 'midday =', answer: 'noon', choices: ['midnight', 'noon', 'evening', 'morning'] },
+    { id: 'dr15', label: 'past (in time) means:', answer: 'after the hour', choices: ['before the next hour', 'after the hour', 'exactly on the hour', 'never'] },
+    { id: 'dr16', label: 'to (in time) means:', answer: 'before the next hour', choices: ['after the hour', 'before the next hour', 'exactly noon', 'always'] },
+    { id: 'dr17', label: 'I go to school ___ bike', answer: 'by', choices: ['on', 'by', 'at', 'in'] },
+    { id: 'dr18', label: 'I never go on foot because it\'s ___ my house', answer: 'far from', choices: ['next to', 'far from', 'in', 'on'] },
+    { id: 'dr19', label: '___ night', answer: 'At', choices: ['In', 'On', 'At', 'To'] },
+    { id: 'dr20', label: '___ summer', answer: 'In', choices: ['On', 'At', 'In', 'To'] }
+  ];
+  let dailyRoutineActive = [];
+
+  function pickDailyRoutineSet() {
+    dailyRoutineActive = shuffleArray(DAILY_ROUTINE_BANK).slice(0, 10).map(item => ({
+      ...item,
+      choices: shuffleArray(item.choices.slice())
+    }));
+  }
+
+  function renderDailyRoutineEx() {
+    const el = document.getElementById('dailyRoutineExList');
+    if (!el) return;
+    if (!dailyRoutineActive.length) pickDailyRoutineSet();
+    el.innerHTML = '';
+    dailyRoutineActive.forEach((item, i) => {
+      const opts = item.choices.map(c => `<option value="${c}">${c}</option>`).join('');
+      el.innerHTML += `<div class="bg-white rounded-lg p-2 border border-blue-100 space-y-1">
+        <p class="text-[11px] font-bold text-slate-800">${i + 1}) ${item.label}</p>
+        <div class="flex items-center gap-2">
+          <select id="${item.id}" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50">
+            <option value="">— choose —</option>${opts}
+          </select>
+          <span id="fb_${item.id}" class="text-[11px] font-bold hidden w-4"></span>
+        </div>
+      </div>`;
+    });
+    const res = document.getElementById('dailyRoutineResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleDailyRoutineEx = function () {
+    pickDailyRoutineSet();
+    renderDailyRoutineEx();
+    showToast('تمارين مختلفة 🔀');
+  };
+
+  window.checkDailyRoutineEx = function () {
+    let ok = 0;
+    dailyRoutineActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (!sel || !fb) return;
+      if (sel.value === item.answer) {
+        ok++;
+        fb.innerText = '✔';
+        fb.className = 'text-[11px] font-bold text-green-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-green-400 text-[11px] font-bold bg-green-50';
+      } else if (sel.value === '') {
+        fb.innerText = '؟';
+        fb.className = 'text-[11px] font-bold text-amber-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-amber-300 text-[11px] font-bold bg-amber-50';
+      } else {
+        fb.innerText = '✘';
+        fb.className = 'text-[11px] font-bold text-red-600 w-4';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-red-400 text-[11px] font-bold bg-red-50';
+      }
+      fb.classList.remove('hidden');
+    });
+    const res = document.getElementById('dailyRoutineResult');
+    if (res) {
+      res.classList.remove('hidden');
+      const total = dailyRoutineActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border text-center ' + (ok === total ? 'bg-green-50 border-green-200 text-green-800' : 'bg-amber-50 border-amber-200 text-amber-800');
+      res.innerText = ok === total ? '🎉 Great! Daily routine & time mastered' : 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + dailyRoutineActive.length);
+  };
+
+  window.resetDailyRoutineEx = function () {
+    dailyRoutineActive.forEach(item => {
+      const sel = document.getElementById(item.id);
+      const fb = document.getElementById('fb_' + item.id);
+      if (sel) {
+        sel.value = '';
+        sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-slate-50';
+      }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+    });
+    const res = document.getElementById('dailyRoutineResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير ↺');
+  };
+
+const ENGLISH_BANK = [
     { id: 'en1', label: 'penfriend =', answer: 'penpal', choices: ['teacher', 'penpal', 'island', 'noise'] },
     { id: 'en2', label: 'Noise (n) → adjective?', answer: 'noisy', choices: ['noise', 'noisy', 'quiet', 'calm'] },
     { id: 'en3', label: 'pleased = …', answer: 'glad / happy / delighted', choices: ['sad', 'angry', 'glad / happy / delighted', 'noisy'] },
