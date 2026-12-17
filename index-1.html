@@ -439,21 +439,63 @@
       <button id="tabAdminLogin" class="flex-1 py-2 rounded-lg text-xs font-bold text-slate-600" onclick="switchLoginTab('admin')">مدير</button>
     </div>
 
-    <!-- Student Login -->
+    <!-- Student Login / Register -->
     <div id="studentLoginForm" class="flex flex-col space-y-2.5">
-      <div>
-        <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">اختر التلميذ</label>
-        <select id="loginStudentSelect" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-blue-500"></select>
+      <div class="flex gap-1 bg-slate-50 rounded-xl p-1 border border-slate-100">
+        <button type="button" id="subTabLogin" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold bg-blue-600 text-white shadow" onclick="switchStudentAuthMode('login')">دخول</button>
+        <button type="button" id="subTabRegister" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold text-slate-600" onclick="switchStudentAuthMode('register')">تسجيل جديد</button>
       </div>
-      <div>
-        <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">كلمة السر</label>
-        <input id="loginStudentPassword" type="password" placeholder="أدخل كلمة السر" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-blue-500"/>
+
+      <!-- دخول -->
+      <div id="studentAuthLoginBox" class="flex flex-col space-y-2.5">
+        <div>
+          <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">اختر التلميذ</label>
+          <select id="loginStudentSelect" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-blue-500"></select>
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">كلمة السر</label>
+          <input id="loginStudentPassword" type="password" placeholder="أدخل كلمة السر" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-blue-500"/>
+        </div>
+        <button type="button" onclick="doStudentLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-md active:scale-95 transition-all flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[20px]">login</span>
+          دخول إلى فضاء التلميذ
+        </button>
+        <p class="text-[10px] text-center text-slate-400">إذا لم يكن اسمك في القائمة → اضغط <b>تسجيل جديد</b></p>
       </div>
-      <button onclick="doStudentLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-md active:scale-95 transition-all flex items-center justify-center gap-2">
-        <span class="material-symbols-outlined text-[20px]">login</span>
-        دخول إلى فضاء التلميذ
-      </button>
-      <p class="text-[10px] text-center text-slate-400">الكلمة الافتراضية لكل تلميذ: <b>1234</b></p>
+
+      <!-- تسجيل جديد -->
+      <div id="studentAuthRegisterBox" class="hidden flex flex-col space-y-2.5">
+        <div class="rounded-xl bg-emerald-50 border border-emerald-100 p-2.5 text-[11px] text-emerald-900 leading-relaxed">
+          أنشئ حسابك الآن — سيُنشأ <b>ملفك الخاص</b> تلقائياً (نتائج · كراسات · اختبارات).
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">الاسم واللقب *</label>
+          <input id="regStudentName" type="text" placeholder="مثال: أحمد بن محمد" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-emerald-500"/>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">القسم</label>
+            <input id="regStudentGrade" type="text" value="7 أساسي" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-emerald-500"/>
+          </div>
+          <div>
+            <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">المؤسسة</label>
+            <input id="regStudentSchool" type="text" value="إعدادية الغزالة" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-emerald-500"/>
+          </div>
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">كلمة السر *</label>
+          <input id="regStudentPassword" type="password" placeholder="اختر كلمة سر (4 أرقام على الأقل)" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-emerald-500"/>
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">تأكيد كلمة السر *</label>
+          <input id="regStudentPassword2" type="password" placeholder="أعد كتابة كلمة السر" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-emerald-500"/>
+        </div>
+        <button type="button" onclick="doStudentRegister()" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-md active:scale-95 transition-all flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[20px]">person_add</span>
+          إنشاء ملفي والدخول
+        </button>
+        <p class="text-[10px] text-center text-slate-400">بعد التسجيل تُحفظ بياناتك على هذا الجهاز · المدير يراها في لوحته</p>
+      </div>
     </div>
 
     <!-- Admin Login -->
@@ -5158,7 +5200,7 @@
         <p class="text-[10px] text-slate-500">إضافة · تعديل · حذف · إعادة كلمة السر</p>
       </div>
       <div class="flex items-center gap-1.5">
-        <button class="px-2.5 py-1.5 rounded-xl bg-teal-600 text-white text-[10px] font-bold flex items-center gap-1 shadow active:scale-95" onclick="exportAllStudentsA4()" title="طباعة كل التلاميذ A4">
+        <button class="px-2.5 py-1.5 rounded-xl bg-teal-600 text-white text-[10px] font-bold flex items-center gap-1 shadow active:scale-95" onclick="exportAllStudentsA4()" title="تحميل/طباعة كل التلاميذ A4">
           <span class="material-symbols-outlined text-[16px]">print</span>
           A4 للكل
         </button>
@@ -6974,6 +7016,100 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       sel.appendChild(opt);
     });
   }
+
+
+  window.switchStudentAuthMode = function (mode) {
+    var loginBox = document.getElementById('studentAuthLoginBox');
+    var regBox = document.getElementById('studentAuthRegisterBox');
+    var tabL = document.getElementById('subTabLogin');
+    var tabR = document.getElementById('subTabRegister');
+    if (!loginBox || !regBox) return;
+    if (mode === 'register') {
+      loginBox.classList.add('hidden');
+      regBox.classList.remove('hidden');
+      if (tabL) tabL.className = 'flex-1 py-1.5 rounded-lg text-[11px] font-bold text-slate-600';
+      if (tabR) tabR.className = 'flex-1 py-1.5 rounded-lg text-[11px] font-bold bg-emerald-600 text-white shadow';
+    } else {
+      regBox.classList.add('hidden');
+      loginBox.classList.remove('hidden');
+      if (tabL) tabL.className = 'flex-1 py-1.5 rounded-lg text-[11px] font-bold bg-blue-600 text-white shadow';
+      if (tabR) tabR.className = 'flex-1 py-1.5 rounded-lg text-[11px] font-bold text-slate-600';
+    }
+  };
+
+  window.doStudentRegister = function () {
+    try {
+      var nameEl = document.getElementById('regStudentName');
+      var passEl = document.getElementById('regStudentPassword');
+      var pass2El = document.getElementById('regStudentPassword2');
+      var gradeEl = document.getElementById('regStudentGrade');
+      var schoolEl = document.getElementById('regStudentSchool');
+      var name = (nameEl && nameEl.value ? nameEl.value : '').trim();
+      var pass = (passEl && passEl.value ? passEl.value : '').trim();
+      var pass2 = (pass2El && pass2El.value ? pass2El.value : '').trim();
+      var grade = (gradeEl && gradeEl.value ? gradeEl.value : '7 أساسي').trim() || '7 أساسي';
+      var school = (schoolEl && schoolEl.value ? schoolEl.value : (typeof SCHOOL_NAME !== 'undefined' ? SCHOOL_NAME : 'إعدادية الغزالة')).trim();
+
+      if (!name || name.length < 3) {
+        showToast('أدخل الاسم واللقب (3 أحرف على الأقل)', 'error');
+        return;
+      }
+      if (!pass || pass.length < 4) {
+        showToast('كلمة السر 4 أحرف/أرقام على الأقل', 'error');
+        return;
+      }
+      if (pass !== pass2) {
+        showToast('كلمتا السر غير متطابقتين', 'error');
+        return;
+      }
+
+      var exists = students.some(function (s) {
+        return String(s.name || '').trim() === name;
+      });
+      if (exists) {
+        showToast('هذا الاسم مسجّل — استخدم تبويب دخول', 'error');
+        switchStudentAuthMode('login');
+        return;
+      }
+
+      var maxId = 0;
+      students.forEach(function (s) {
+        if (s.id && s.id > maxId) maxId = s.id;
+      });
+
+      var avatar = (typeof DEFAULT_AVATAR !== 'undefined') ? DEFAULT_AVATAR : '';
+      var newStudent = {
+        id: maxId + 1,
+        name: name,
+        school: school,
+        grade: grade,
+        avg: '—',
+        password: pass,
+        avatar: avatar,
+        photoLessons: [],
+        exercises: [],
+        t1Exam: null,
+        t1ExamHistory: [],
+        registeredAt: new Date().toISOString(),
+        selfRegistered: true
+      };
+      students.push(newStudent);
+      saveStudents();
+      try {
+        if (typeof pushBackup === 'function') pushBackup(makeBackupSnapshot('تسجيل تلميذ — ' + name));
+      } catch (e) {}
+
+      try { populateLoginSelect(); } catch (e2) {}
+
+      currentSession = { type: 'student', studentId: newStudent.id };
+      try { localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession)); } catch (e3) {}
+      enterStudentApp();
+      showToast('مرحباً ' + name + ' — تم إنشاء ملفك ✓');
+    } catch (err) {
+      console.error(err);
+      showToast('تعذّر التسجيل', 'error');
+    }
+  };
 
   window.doStudentLogin = function () {
     const id = parseInt(document.getElementById('loginStudentSelect').value, 10);
@@ -13766,8 +13902,11 @@ ${link}
           </div>
         </div>
         <div class="flex items-center gap-1 shrink-0">
-          <button onclick="event.stopPropagation(); exportStudentA4(${s.id})" class="p-1.5 rounded-lg bg-white hover:bg-teal-50 text-teal-700 shadow-sm" title="تصدير A4">
-            <span class="material-symbols-outlined text-[17px]">picture_as_pdf</span>
+          <button onclick="event.stopPropagation(); downloadStudentA4(${s.id})" class="p-1.5 rounded-lg bg-white hover:bg-teal-50 text-teal-700 shadow-sm" title="تحميل تقرير A4">
+            <span class="material-symbols-outlined text-[17px]">download</span>
+          </button>
+          <button onclick="event.stopPropagation(); exportStudentA4(${s.id})" class="p-1.5 rounded-lg bg-white hover:bg-emerald-50 text-emerald-700 shadow-sm" title="طباعة A4">
+            <span class="material-symbols-outlined text-[17px]">print</span>
           </button>
           <button onclick="event.stopPropagation(); exportStudentJSON(${s.id})" class="p-1.5 rounded-lg bg-white hover:bg-indigo-50 text-indigo-600 shadow-sm" title="تصدير JSON">
             <span class="material-symbols-outlined text-[17px]">download</span>
@@ -14021,51 +14160,126 @@ ${link}
     '</div>';
   }
 
-  function openA4PrintWindow(innerPagesHtml, title) {
-    var docHtml = '<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"/>' +
+  function getA4DocumentHtml(innerPagesHtml, title) {
+    return '<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"/>' +
+      '<meta name="viewport" content="width=device-width, initial-scale=1"/>' +
       '<title>' + (title || 'تقرير A4') + '</title>' +
       '<style>' +
-      '@page { size: A4 portrait; margin: 12mm; }' +
-      'html,body{margin:0;padding:0;background:#fff;color:#0f172a;font-family:"Segoe UI",Tahoma,Arial,sans-serif;}' +
-      '.a4-page{width:100%;max-width:186mm;min-height:270mm;margin:0 auto;padding:0;box-sizing:border-box;page-break-after:always;}' +
+      '@page{size:A4 portrait;margin:12mm;}' +
+      'html,body{margin:0;padding:0;background:#fff;color:#0f172a;font-family:Tahoma,"Segoe UI",Arial,sans-serif;}' +
+      '.a4-page{width:100%;max-width:186mm;min-height:260mm;margin:0 auto 12px;padding:8px 4px;box-sizing:border-box;page-break-after:always;}' +
       '.a4-page:last-child{page-break-after:auto;}' +
-      '.a4-header{border-bottom:2px solid #1d4ed8;padding-bottom:8px;margin-bottom:14px;}' +
+      '.a4-header{border-bottom:2px solid #1d4ed8;padding-bottom:8px;margin-bottom:12px;}' +
       '.a4-table{width:100%;border-collapse:collapse;font-size:12px;}' +
       '.a4-table th,.a4-table td{border:1px solid #cbd5e1;padding:6px 8px;text-align:right;}' +
       '.a4-table th{background:#eff6ff;}' +
-      '@media print{body{margin:0}}' +
-      '</style></head><body>' + innerPagesHtml +
-      '<script>window.onload=function(){setTimeout(function(){window.print();},250);};</' + 'script>' +
-      '</body></html>';
-    var w = window.open('', '_blank', 'noopener,noreferrer,width=900,height=700');
-    if (!w) {
-      // popup blocked → fallback same-page print
-      var area = document.getElementById('studentA4PrintArea');
-      if (!area) { showToast('اسمح بالنوافذ المنبثقة للطباعة', 'error'); return; }
-      area.innerHTML = innerPagesHtml;
-      area.style.display = 'block';
-      document.body.classList.add('printing-a4');
+      '</style></head><body>' + innerPagesHtml + '</body></html>';
+  }
+
+  /** طباعة آمنة بدون window.open (لا تغلق التطبيق على Android) */
+  function printA4Safe(innerPagesHtml, title) {
+    var area = document.getElementById('studentA4PrintArea');
+    if (!area) {
+      showToast('منطقة الطباعة غير جاهزة', 'error');
+      return;
+    }
+    area.innerHTML = innerPagesHtml;
+    area.setAttribute('aria-hidden', 'false');
+    area.style.cssText = 'display:block;position:fixed;left:0;top:0;width:100%;height:auto;z-index:99999;background:#fff;overflow:auto;';
+
+    // iframe مخفي للطباعة — لا يغادر الصفحة
+    var oldFrame = document.getElementById('a4PrintFrame');
+    if (oldFrame) oldFrame.remove();
+    var frame = document.createElement('iframe');
+    frame.id = 'a4PrintFrame';
+    frame.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;opacity:0;pointer-events:none;';
+    document.body.appendChild(frame);
+
+    var docHtml = getA4DocumentHtml(innerPagesHtml, title);
+    var printed = false;
+    function doPrint() {
+      if (printed) return;
+      printed = true;
+      try {
+        var fw = frame.contentWindow;
+        if (fw) {
+          fw.focus();
+          fw.print();
+        } else {
+          window.print();
+        }
+      } catch (e) {
+        try { window.print(); } catch (e2) {}
+      }
       setTimeout(function () {
-        window.print();
+        try {
+          area.style.display = 'none';
+          area.innerHTML = '';
+          area.setAttribute('aria-hidden', 'true');
+          area.style.cssText = 'display:none';
+        } catch (e3) {}
+        try { if (frame && frame.parentNode) frame.parentNode.removeChild(frame); } catch (e4) {}
+      }, 800);
+    }
+
+    try {
+      var fdoc = frame.contentDocument || frame.contentWindow.document;
+      fdoc.open();
+      fdoc.write(docHtml);
+      fdoc.close();
+      setTimeout(doPrint, 300);
+    } catch (err) {
+      // fallback: طباعة نفس الصفحة
+      setTimeout(function () {
+        try { window.print(); } catch (e) {}
         setTimeout(function () {
           area.style.display = 'none';
           area.innerHTML = '';
-          document.body.classList.remove('printing-a4');
+          area.style.cssText = 'display:none';
         }, 500);
       }, 200);
-      return;
     }
-    w.document.open();
-    w.document.write(docHtml);
-    w.document.close();
+  }
+
+  function downloadA4Html(innerPagesHtml, filename) {
+    try {
+      var fname = safeDownloadFilename(filename || 'report_A4', 'report_A4') + '.html';
+      // اسم لاتيني لضمان عمل التحميل على Android
+      if (/[^\x00-\x7F]/.test(fname)) {
+        fname = 'najah7_report_' + Date.now() + '.html';
+      }
+      var docHtml = getA4DocumentHtml(innerPagesHtml, filename || 'تقرير');
+      var ok = downloadBlob(fname, docHtml, 'text/html;charset=utf-8');
+      if (ok) {
+        showToast('تم إرسال التحميل: ' + fname);
+      } else {
+        showA4PreviewInApp(innerPagesHtml, 'معاينة التقرير');
+        showToast('فتح المعاينة داخل التطبيق');
+      }
+      return ok;
+    } catch (e) {
+      console.error(e);
+      try { showA4PreviewInApp(innerPagesHtml, 'معاينة التقرير'); } catch (e2) {}
+      showToast('فتح المعاينة — استخدم طباعة من المتصفح', 'error');
+      return false;
+    }
   }
 
   window.exportStudentA4 = function (id) {
     var st = students.find(function (s) { return s.id === id; });
     if (!st) { showToast('التلميذ غير موجود', 'error'); return; }
     try {
-      openA4PrintWindow(buildStudentA4HTML(st), 'تقرير — ' + st.name);
-      showToast('تقرير A4: ' + st.name + ' — اختر حفظ كـ PDF');
+      var pages = buildStudentA4HTML(st);
+      // على الجوال: تحميل ملف أولاً أكثر أماناً + طباعة iframe
+      var isMobile = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent || '');
+      if (isMobile) {
+        downloadA4Html(pages, 'تقرير_' + String(st.name || 'تلميذ').replace(/[\\/:*?"<>|]/g, '_') + '.html');
+        // طباعة اختيارية بعد التحميل دون إغلاق التطبيق
+        setTimeout(function () { printA4Safe(pages, st.name); }, 400);
+      } else {
+        printA4Safe(pages, 'تقرير — ' + st.name);
+      }
+      showToast('تقرير A4: ' + st.name);
     } catch (e) {
       console.error(e);
       showToast('تعذّرت الطباعة', 'error');
@@ -14075,11 +14289,39 @@ ${link}
   window.exportAllStudentsA4 = function () {
     if (!students.length) { showToast('لا يوجد تلاميذ', 'error'); return; }
     try {
-      openA4PrintWindow(students.map(buildStudentA4HTML).join(''), 'تقارير كل التلاميذ');
-      showToast('طباعة ' + students.length + ' صفحة A4');
+      var pages = students.map(buildStudentA4HTML).join('');
+      var isMobile = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent || '');
+      if (isMobile) {
+        downloadA4Html(pages, 'تقارير_كل_التلاميذ.html');
+        setTimeout(function () { printA4Safe(pages, 'كل التلاميذ'); }, 400);
+      } else {
+        printA4Safe(pages, 'تقارير كل التلاميذ');
+      }
+      showToast('A4: ' + students.length + ' تلميذ');
     } catch (e) {
       console.error(e);
       showToast('تعذّرت الطباعة', 'error');
+    }
+  };
+
+  /** زر تحميل فقط بدون طباعة — لا يغلق التطبيق */
+  window.downloadStudentA4 = function (id) {
+    try {
+      var sid = typeof id === 'string' ? parseInt(id, 10) : id;
+      var st = students.find(function (s) { return s.id === sid || s.id === id; });
+      if (!st) { showToast('التلميذ غير موجود', 'error'); return; }
+      var pages = buildStudentA4HTML(st);
+      var ok = downloadA4Html(pages, 'najah7_' + st.id + '_report.html');
+      if (!ok) {
+        showA4PreviewInApp(pages, 'تقرير — ' + st.name);
+      }
+    } catch (e) {
+      console.error(e);
+      showToast('خطأ في التحميل — جرّب المعاينة', 'error');
+      try {
+        var st2 = students.find(function (s) { return s.id === id; });
+        if (st2) showA4PreviewInApp(buildStudentA4HTML(st2), st2.name);
+      } catch (e2) {}
     }
   };
 
@@ -14097,15 +14339,89 @@ ${link}
   };
 
 
-  function downloadBlob(filename, content, mime) {
-    const blob = new Blob([content], { type: mime || 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = filename;
-    a.click();
-    URL.revokeObjectURL(url);
+  function safeDownloadFilename(name, fallback) {
+    var n = String(name || fallback || 'file')
+      .replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_')
+      .replace(/\s+/g, '_')
+      .slice(0, 80);
+    if (!n) n = fallback || 'file';
+    return n;
   }
+
+  function downloadBlob(filename, content, mime) {
+    try {
+      var type = mime || 'text/plain;charset=utf-8';
+      var fname = safeDownloadFilename(filename, 'najah7_file');
+      // تأكيد الامتداد
+      if (type.indexOf('html') >= 0 && !/\.html?$/i.test(fname)) fname += '.html';
+      if (type.indexOf('json') >= 0 && !/\.json$/i.test(fname)) fname += '.json';
+      if (type.indexOf('csv') >= 0 && !/\.csv$/i.test(fname)) fname += '.csv';
+
+      var blob = new Blob([content], { type: type });
+      // طريقة 1: object URL + عنصر في الصفحة (يعمل على أغلب المتصفحات)
+      if (typeof URL !== 'undefined' && URL.createObjectURL) {
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = fname;
+        a.rel = 'noopener';
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () {
+          try { document.body.removeChild(a); } catch (e) {}
+          try { URL.revokeObjectURL(url); } catch (e2) {}
+        }, 1500);
+        return true;
+      }
+      // طريقة 2: data URI
+      var reader = new FileReader();
+      reader.onload = function () {
+        var a2 = document.createElement('a');
+        a2.href = reader.result;
+        a2.download = fname;
+        a2.style.display = 'none';
+        document.body.appendChild(a2);
+        a2.click();
+        setTimeout(function () { try { document.body.removeChild(a2); } catch (e) {} }, 1500);
+      };
+      reader.readAsDataURL(blob);
+      return true;
+    } catch (err) {
+      console.error('downloadBlob', err);
+      try { showToast('فشل التحميل على هذا الجهاز', 'error'); } catch (e) {}
+      return false;
+    }
+  }
+
+  /** عرض التقرير داخل التطبيق إن فشل التحميل */
+  function showA4PreviewInApp(innerPagesHtml, title) {
+    var area = document.getElementById('studentA4PrintArea');
+    if (!area) return;
+    area.innerHTML =
+      '<div style="position:sticky;top:0;z-index:2;background:#0f172a;color:#fff;padding:10px 12px;display:flex;gap:8px;align-items:center;justify-content:space-between;">' +
+        '<span style="font-weight:800;font-size:13px;">' + (title || 'تقرير A4') + '</span>' +
+        '<span style="display:flex;gap:6px;">' +
+          '<button type="button" id="a4PreviewPrintBtn" style="background:#10b981;color:#fff;border:0;border-radius:8px;padding:6px 10px;font-weight:700;font-size:12px;">طباعة</button>' +
+          '<button type="button" id="a4PreviewCloseBtn" style="background:#ef4444;color:#fff;border:0;border-radius:8px;padding:6px 10px;font-weight:700;font-size:12px;">إغلاق</button>' +
+        '</span>' +
+      '</div>' + innerPagesHtml;
+    area.setAttribute('aria-hidden', 'false');
+    area.style.cssText = 'display:block;position:fixed;inset:0;z-index:100000;background:#fff;overflow:auto;-webkit-overflow-scrolling:touch;';
+    setTimeout(function () {
+      var closeBtn = document.getElementById('a4PreviewCloseBtn');
+      var printBtn = document.getElementById('a4PreviewPrintBtn');
+      if (closeBtn) closeBtn.onclick = function () {
+        area.style.display = 'none';
+        area.innerHTML = '';
+        area.setAttribute('aria-hidden', 'true');
+      };
+      if (printBtn) printBtn.onclick = function () {
+        try { window.print(); } catch (e) {}
+      };
+    }, 50);
+  }
+
 
   window.adminViewT1ExamDetail = function (id) {
     const st = students.find(s => s.id === id);
