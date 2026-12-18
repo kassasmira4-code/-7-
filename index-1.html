@@ -600,6 +600,7 @@
       <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-blue-600 text-white" data-subj="home" onclick="switchSubject('home')">🏠 الرئيسية</button>
       <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-emerald-100 text-emerald-800 border border-emerald-300" data-subj="t1" onclick="switchSubject('t1')">✅ الثلاثي 1</button>
       <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-violet-100 text-violet-800 border border-violet-300" data-subj="t2" onclick="switchSubject('t2')">🚀 الثلاثي 2</button>
+      <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-rose-100 text-rose-800 border-2 border-rose-400" data-subj="exams" onclick="switchSubject('exams')">📝 الاختبارات</button>
       <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-slate-100 text-slate-700" data-subj="math" onclick="switchSubject('math')">📐 رياضيات</button>
       <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-slate-100 text-slate-700" data-subj="arabic" onclick="switchSubject('arabic')">📖 عربية</button>
       <button type="button" class="subj-btn px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 bg-slate-100 text-slate-700" data-subj="french" onclick="switchSubject('french')">🇫🇷 فرنسية</button>
@@ -637,8 +638,8 @@
         🚀 ابدأ الثلاثي 2
       </button>
     </div>
-    <button type="button" onclick="switchSubject('t1'); setTimeout(()=>document.getElementById('t1ExamSection')?.scrollIntoView({behavior:'smooth'}),100)" class="w-full flex items-center justify-center gap-1.5 p-2.5 rounded-xl bg-rose-600 text-white text-[11px] font-extrabold shadow active:scale-95">
-      📝 اختبار الثلاثي الأول (جميع المواد) + حفظ النتيجة
+    <button type="button" onclick="switchSubject('exams')" class="w-full flex items-center justify-center gap-1.5 p-2.5 rounded-xl bg-rose-600 text-white text-[11px] font-extrabold shadow active:scale-95">
+      📝 صفحة الاختبارات · اختبار الثلاثي 1
     </button>
 
     <!-- الأحدث أولاً — ما المطلوب الآن -->
@@ -936,8 +937,8 @@
       </div>
     </div>
 
-    <button type="button" onclick="document.getElementById('t1ExamSection')?.scrollIntoView({behavior:'smooth',block:'start'})" class="w-full py-3 rounded-2xl bg-gradient-to-l from-rose-600 to-red-700 text-white text-sm font-extrabold shadow-lg active:scale-[0.98]">
-      📝 اختبار الثلاثي الأول · جميع المواد
+    <button type="button" onclick="switchSubject('exams')" class="w-full py-3 rounded-2xl bg-gradient-to-l from-rose-600 to-red-700 text-white text-sm font-extrabold shadow-lg active:scale-[0.98]">
+      📝 اذهب إلى صفحة الاختبارات
     </button>
     <button type="button" onclick="switchSubject('t2')" class="w-full py-3 rounded-2xl bg-gradient-to-l from-violet-600 to-purple-700 text-white text-sm font-extrabold shadow-lg active:scale-[0.98]">
       🚀 الانتقال إلى الثلاثي الثاني
@@ -947,7 +948,29 @@
   <!-- ——— صفحة الثلاثي الثاني (قيد الإضافة) ——— -->
   
   <!-- ——— اختبار شامل للثلاثي الأول ——— -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-rose-400 flex flex-col space-y-3" id="t1ExamSection" data-subject="t1">
+  <!-- صفحة الاختبارات الخاصة -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-rose-400 flex flex-col space-y-3" id="examsHubSection" data-subject="exams">
+    <div class="rounded-2xl bg-gradient-to-l from-rose-600 to-orange-600 p-4 text-white shadow-md space-y-1">
+      <p class="text-[15px] font-black">📝 صفحة الاختبارات</p>
+      <p class="text-[11px] text-rose-100">فضاء خاص بالفروض · النتيجة تبقى مسجّلة في ملفك · يمكنك تصدير بياناتك</p>
+    </div>
+
+    <div id="examsSavedResultCard" class="hidden rounded-2xl border-2 border-emerald-300 bg-emerald-50 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-emerald-900">📋 نتيجتك المحفوظة (تبقى مسجّلة)</p>
+      <p class="text-[12px] font-bold text-slate-800" id="examsSavedResultText">—</p>
+      <div class="grid grid-cols-2 gap-2">
+        <button type="button" onclick="exportMyExamJSON()" class="py-2 rounded-xl bg-indigo-600 text-white text-[11px] font-bold shadow">تصدير JSON ⬇</button>
+        <button type="button" onclick="exportMyExamA4()" class="py-2 rounded-xl bg-teal-600 text-white text-[11px] font-bold shadow">تصدير A4 📄</button>
+      </div>
+    </div>
+
+    <button type="button" onclick="document.getElementById('t1ExamSection')?.scrollIntoView({behavior:'smooth',block:'start'})" class="w-full text-right p-3 rounded-xl bg-rose-50 border border-rose-200 active:scale-[0.99]">
+      <p class="text-xs font-extrabold text-rose-900">اختبار الثلاثي الأول · جميع المواد</p>
+      <p class="text-[10px] text-slate-600 mt-0.5">20 سؤالاً · إصلاح تلقائي · علامة من 20 · تُحفظ في ملفك</p>
+    </button>
+  </section>
+
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-rose-400 flex flex-col space-y-3" id="t1ExamSection" data-subject="exams">
     <div class="flex items-center gap-2">
       <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-rose-500 to-red-700 text-white flex items-center justify-center shadow">
         <span class="material-symbols-outlined text-[26px]">quiz</span>
@@ -978,6 +1001,10 @@
     </div>
     <p class="text-[10px] text-slate-500 text-center" id="t1ExamLockNote">🔒 لا يوجد تصفير للتلميذ هنا · المدير يصفّر من لوحة النتائج فقط · التحقق = حفظ + نسخة احتياطية</p>
     <div id="t1ExamResult" class="hidden p-3 rounded-xl text-[12px] font-bold border text-center space-y-1"></div>
+    <div class="grid grid-cols-2 gap-2" id="t1ExamExportBar">
+      <button type="button" onclick="exportMyExamJSON()" class="py-2.5 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-800 text-[11px] font-bold">تصدير نتيجتي JSON ⬇</button>
+      <button type="button" onclick="exportMyExamA4()" class="py-2.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-800 text-[11px] font-bold">تصدير نتيجتي A4 📄</button>
+    </div>
   </section>
 
 <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-violet-400 flex flex-col space-y-3" id="trimester2Section" data-subject="t2">
@@ -6761,12 +6788,24 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
 
   function getCurrentAdmin() {
     if (!currentSession || currentSession.type !== 'admin') return null;
-    return admins.find(function (a) { return a.id === currentSession.adminId; }) || null;
+    if (!admins || !admins.length) {
+      try { loadAdmins(); } catch (e) {}
+    }
+    var found = admins.find(function (a) { return a.id === currentSession.adminId; });
+    if (found) return found;
+    // توافق: جلسة قديمة بدون adminId
+    if (currentSession.adminId == null && admins.length) {
+      currentSession.adminId = admins[0].id;
+      return admins[0];
+    }
+    return admins[0] || null;
   }
 
   function getCurrentAdminId() {
+    if (!currentSession || currentSession.type !== 'admin') return null;
+    if (currentSession.adminId != null) return currentSession.adminId;
     var a = getCurrentAdmin();
-    return a ? a.id : (currentSession && currentSession.adminId ? currentSession.adminId : null);
+    return a ? a.id : 1;
   }
 
   /** تلاميذ المدير الحالي فقط */
@@ -7196,15 +7235,17 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     const tabSt = document.getElementById('tabStudentLogin');
     const tabAd = document.getElementById('tabAdminLogin');
     if (tab === 'student') {
-      stForm.classList.remove('hidden');
-      adForm.classList.add('hidden');
-      tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-blue-700 shadow';
-      tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      if (stForm) stForm.classList.remove('hidden');
+      if (adForm) adForm.classList.add('hidden');
+      if (tabSt) tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-blue-700 shadow';
+      if (tabAd) tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      try { populateLoginSelect(); } catch (e) {}
     } else {
-      stForm.classList.add('hidden');
-      adForm.classList.remove('hidden');
-      tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-amber-700 shadow';
-      tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      if (stForm) stForm.classList.add('hidden');
+      if (adForm) adForm.classList.remove('hidden');
+      if (tabAd) tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-amber-700 shadow';
+      if (tabSt) tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      try { loadAdmins(); populateAdminLoginSelect(); } catch (e) {}
     }
   };
 
@@ -7330,17 +7371,65 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     showToast('مرحباً ' + st.name + ' 🎒');
   };
 
-  window.doAdminLogin = function () {
-    var sel = document.getElementById('loginAdminSelect');
-    var pass = document.getElementById('loginAdminPassword').value.trim();
-    var adminId = sel ? parseInt(sel.value, 10) : 1;
-    var adm = admins.find(function (a) { return a.id === adminId; });
-    if (!adm) { showToast('اختر مديراً', 'error'); return; }
-    if (pass !== adm.password) { showToast('كلمة سر المدير غير صحيحة', 'error'); return; }
-    currentSession = { type: 'admin', adminId: adm.id };
-    localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession));
-    enterAdminApp();
-    showToast('مرحباً ' + adm.name + ' 👑');
+    window.doAdminLogin = function () {
+    try {
+      try { loadAdmins(); } catch (e) {}
+      try { populateAdminLoginSelect(); } catch (e) {}
+      // إعادة قراءة التلاميذ من التخزين لمزامنة نتائج الاختبار
+      try {
+        var raw = localStorage.getItem(KEY_STUDENTS);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) students = parsed;
+        }
+      } catch (e) {}
+
+      var sel = document.getElementById('loginAdminSelect');
+      var passEl = document.getElementById('loginAdminPassword');
+      var pass = passEl ? String(passEl.value || '').trim() : '';
+      if (!pass) { showToast('أدخل كلمة سر المدير', 'error'); return; }
+
+      var adm = null;
+      var adminId = sel && sel.value ? parseInt(sel.value, 10) : NaN;
+      if (!isNaN(adminId)) {
+        adm = admins.find(function (a) { return a.id === adminId; });
+      }
+      // إن القائمة فارغة أو الاختيار غير صالح: مطابقة كلمة السر مع أي مدير
+      if (!adm) {
+        adm = admins.find(function (a) { return a.password === pass; }) || null;
+      }
+      if (!adm && pass === ADMIN_PASSWORD) {
+        adm = admins.find(function (a) { return a.isDefault || a.id === 1; }) || admins[0];
+      }
+      if (!adm) {
+        // أنشئ المدير الافتراضي إن ضاع
+        try { loadAdmins(); } catch (e) {}
+        adm = admins[0];
+      }
+      if (!adm) { showToast('لا يوجد حساب مدير', 'error'); return; }
+      if (pass !== adm.password && pass !== ADMIN_PASSWORD) {
+        showToast('كلمة سر المدير غير صحيحة', 'error');
+        return;
+      }
+      // إذا استخدم كلمة السر الافتراضية مع المدير الافتراضي
+      if (pass === ADMIN_PASSWORD && adm.password !== pass) {
+        var def = admins.find(function (a) { return a.isDefault || a.id === 1; });
+        if (def) adm = def;
+      }
+
+      currentSession = { type: 'admin', adminId: adm.id };
+      try { localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession)); } catch (e) {}
+      enterAdminApp();
+      showToast('مرحباً ' + (adm.name || 'المدير') + ' 👑');
+    } catch (err) {
+      console.error(err);
+      showToast('خطأ في دخول المدير — أعد المحاولة', 'error');
+      try {
+        document.getElementById('loginScreen').classList.add('hidden');
+        document.getElementById('adminApp').classList.remove('hidden');
+        document.getElementById('appHeader').classList.remove('hidden');
+      } catch (e2) {}
+    }
   };
 
   window.doLogout = function () {
@@ -7372,21 +7461,51 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     setTimeout(tryImportLessonFromHash, 400);
   }
 
-  function enterAdminApp() {
-    document.getElementById('loginScreen').classList.add('hidden');
-    document.getElementById('studentApp').classList.add('hidden');
-    document.getElementById('bottomNav').classList.add('hidden');
-    document.getElementById('adminApp').classList.remove('hidden');
-    document.getElementById('appHeader').classList.remove('hidden');
-    document.getElementById('headerRoleText').innerText = 'مدير 👑';
-    document.getElementById('headerRoleBadge').className = 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 flex items-center gap-1 active:scale-95 transition-all';
-    refreshAdminUI();
+    function enterAdminApp() {
+    try {
+      try { loadAdmins(); } catch (e) {}
+      // مزامنة بيانات التلاميذ قبل العرض
+      try {
+        var raw = localStorage.getItem(KEY_STUDENTS);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) students = parsed;
+        }
+      } catch (e) {}
+      if (currentSession && currentSession.type === 'admin' && currentSession.adminId == null) {
+        currentSession.adminId = 1;
+      }
+      var login = document.getElementById('loginScreen');
+      var stApp = document.getElementById('studentApp');
+      var adApp = document.getElementById('adminApp');
+      var header = document.getElementById('appHeader');
+      var nav = document.getElementById('bottomNav');
+      if (login) login.classList.add('hidden');
+      if (stApp) stApp.classList.add('hidden');
+      if (nav) nav.classList.add('hidden');
+      if (adApp) adApp.classList.remove('hidden');
+      if (header) header.classList.remove('hidden');
+      var adm = null;
+      try { adm = getCurrentAdmin(); } catch (e) {}
+      var roleText = document.getElementById('headerRoleText');
+      var roleBadge = document.getElementById('headerRoleBadge');
+      if (roleText) roleText.innerText = adm ? ('مدير: ' + adm.name) : 'مدير 👑';
+      if (roleBadge) roleBadge.className = 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 flex items-center gap-1 active:scale-95 transition-all';
+      try { refreshManagersUI(); } catch (e) {}
+      try { refreshAdminUI(); } catch (e) {
+        console.error('refreshAdminUI', e);
+      }
+    } catch (err) {
+      console.error('enterAdminApp', err);
+      try { document.getElementById('adminApp').classList.remove('hidden'); } catch (e) {}
+    }
   }
 
-    const SUBJECT_TITLES = {
+  const SUBJECT_TITLES = {
     home: 'الرئيسية · الأدوات والمسح',
     t1: '✅ الثلاثي الأول · كل الدروس مكتملة',
     t2: '🚀 الثلاثي الثاني · دروس جديدة',
+    exams: '📝 صفحة الاختبارات · فرض الثلاثي',
     math: '📐 الرياضيات · فرض ديسمبر · قوى · هندسة',
     arabic: '📖 العربية · مبني للمجهول · جملة فعلية',
     french: '🇫🇷 الفرنسية · Dialogue · Négation · Types',
@@ -7717,10 +7836,17 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
         if (st.t1ExamHistory.length > 10) st.t1ExamHistory = st.t1ExamHistory.slice(0, 10);
         try { saveCurrentStudentData(); } catch (e1) { console.warn(e1); }
         try {
+          // مزامنة فورية إلى التخزين حتى يراها المدير
+          var idx = students.findIndex(function (x) { return x.id === st.id; });
+          if (idx >= 0) students[idx] = st;
+          localStorage.setItem(KEY_STUDENTS, JSON.stringify(students));
+        } catch (eSync) { console.warn(eSync); }
+        try {
           if (typeof pushBackup === 'function') pushBackup(makeBackupSnapshot('بعد اختبار ت1 — ' + st.name));
         } catch (e2) { console.warn(e2); }
         try { updateT1ExamStudentBanner(); } catch (e3) {}
         try { lockT1ExamForStudent(); } catch (e4) {}
+        try { refreshExamsSavedCard(); } catch (e) {}
         showToast('تم الحفظ: ' + st.name + ' · ' + mark20 + '/20');
       } else {
         showToast('تم التصحيح — سجّل الدخول كتلميد لحفظ العلامة');
@@ -7807,9 +7933,63 @@ window.openLesson = function (subj, sectionId) {
     }, 80);
   };
 
+
+  function refreshExamsSavedCard() {
+    try {
+      var card = document.getElementById('examsSavedResultCard');
+      var txt = document.getElementById('examsSavedResultText');
+      if (!card || !txt) return;
+      var st = (typeof getCurrentStudent === 'function') ? getCurrentStudent() : null;
+      if (st && st.t1Exam && st.t1Exam.outOf20 != null) {
+        card.classList.remove('hidden');
+        var best = st.t1Exam.bestOutOf20 != null ? st.t1Exam.bestOutOf20 : st.t1Exam.outOf20;
+        txt.innerHTML = '<b>' + st.name + '</b> · العلامة: <b class="text-rose-700">' + st.t1Exam.outOf20 + '/20</b>' +
+          ' · أفضل: <b>' + best + '/20</b><br><span class="text-[10px] font-normal text-slate-600">' +
+          (st.t1Exam.mention || '') + ' · ' + (st.t1Exam.date || '') + '</span>';
+      } else {
+        card.classList.add('hidden');
+      }
+    } catch (e) {}
+  }
+
+  window.exportMyExamJSON = function () {
+    try {
+      var st = getCurrentStudent();
+      if (!st) { showToast('سجّل الدخول كتلميد أولاً', 'error'); return; }
+      if (!st.t1Exam) { showToast('لا توجد نتيجة محفوظة بعد', 'error'); return; }
+      var payload = {
+        type: 'najah7_student_exam',
+        exportedAt: new Date().toISOString(),
+        student: { id: st.id, name: st.name, grade: st.grade, school: st.school, adminId: st.adminId },
+        t1Exam: st.t1Exam,
+        t1ExamHistory: st.t1ExamHistory || []
+      };
+      downloadBlob('najah7_exam_' + (st.id || 'me') + '.json', JSON.stringify(payload, null, 2), 'application/json');
+      showToast('تم تصدير نتيجتك JSON');
+    } catch (e) {
+      console.error(e);
+      showToast('تعذّر التصدير', 'error');
+    }
+  };
+
+  window.exportMyExamA4 = function () {
+    try {
+      var st = getCurrentStudent();
+      if (!st) { showToast('سجّل الدخول كتلميد أولاً', 'error'); return; }
+      if (!st.t1Exam) { showToast('لا توجد نتيجة محفوظة بعد', 'error'); return; }
+      if (typeof downloadStudentA4 === 'function') downloadStudentA4(st.id);
+      else if (typeof exportStudentA4 === 'function') exportStudentA4(st.id);
+      else showToast('الطباعة غير متاحة', 'error');
+    } catch (e) {
+      console.error(e);
+      showToast('تعذّر تصدير A4', 'error');
+    }
+  };
+
   window.switchSubject = function (subj) {
     // إعادة ترتيب الدروس الجديدة في الأعلى عند كل تبديل
     try { prioritizeNewLessons(); } catch (e) {}
+    if (subj === 'exams') { try { refreshExamsSavedCard(); renderT1Exam(); } catch (e) {} }
     document.querySelectorAll('#studentApp .subject-page').forEach(el => {
       const s = el.getAttribute('data-subject') || 'home';
       el.classList.toggle('hidden', s !== subj);
@@ -7907,6 +8087,7 @@ window.openLesson = function (subj, sectionId) {
     renderDailyRoutineEx();
     renderPresentSimpleEx();
     try { renderT1Exam(); } catch(e) {}
+    try { refreshExamsSavedCard(); } catch(e) {}
     try { applyT1ExamResetButtonState(); } catch(e) {}
     renderFrenchEx();
     renderPasseComposeEx();
@@ -14097,11 +14278,10 @@ ${link}
       list.innerHTML = `
         <div class="p-6 text-center bg-slate-50 rounded-2xl border border-dashed border-slate-200">
           <span class="material-symbols-outlined text-[28px] text-slate-400 mb-1">group_off</span>
-          <p class="text-xs font-bold text-slate-600">لا يوجد تلاميذ مسجلون</p>
-          <p class="text-[11px] text-slate-400 mt-0.5">اضغط "+ تلميذ" لإضافة أول تلميذ</p>
+          <p class="text-xs font-bold text-slate-600">لا تلاميذ في حسابك بعد</p>
+          <p class="text-[11px] text-slate-400 mt-0.5">أضف تلميذاً أو اطلب التسجيل باختيار اسمك كمدير</p>
         </div>`;
-      return;
-    }
+    } else {
     scoped.forEach(s => {
       const row = document.createElement('div');
       row.className = 'flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-200 transition-all';
@@ -14137,6 +14317,7 @@ ${link}
         </div>`;
       list.appendChild(row);
     });
+    } // end else scoped.length
 
     // جدول نتائج اختبار الثلاثي 1
     try {
