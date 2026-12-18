@@ -456,6 +456,10 @@
           <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">كلمة السر</label>
           <input id="loginStudentPassword" type="password" placeholder="أدخل كلمة السر" class="w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold outline-none focus:border-blue-500"/>
         </div>
+        <div class="rounded-xl border border-sky-100 bg-sky-50/50 p-2 space-y-1">
+          <label class="text-[10px] font-bold text-sky-900 block">☁️ رابط المزامنة (من المدير · مرة واحدة)</label>
+          <input id="studentCloudUrl" type="url" placeholder="https://….firebaseio.com" class="w-full px-2 py-1.5 rounded-lg bg-white border border-sky-200 text-[10px] font-bold dir-ltr text-left outline-none"/>
+        </div>
         <button type="button" onclick="doStudentLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-md active:scale-95 transition-all flex items-center justify-center gap-2">
           <span class="material-symbols-outlined text-[20px]">login</span>
           دخول إلى فضاء التلميذ
@@ -5307,6 +5311,44 @@
     </div>
   </section>
 
+  
+  <!-- مزامنة سحابية بين الأجهزة -->
+  <section class="w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-sky-400 flex flex-col space-y-3">
+    <div class="flex items-center gap-2">
+      <div class="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[20px]">cloud_sync</span>
+      </div>
+      <div class="flex-1">
+        <h3 class="text-sm font-bold text-slate-800">☁️ مزامنة على عنوان الموقع (بين الأجهزة)</h3>
+        <p class="text-[10px] text-slate-500">GitHub Pages لا يحفظ البيانات وحده · نربط قاعدة Firebase المجانية</p>
+      </div>
+    </div>
+    <div class="rounded-xl bg-sky-50 border border-sky-100 p-2.5 text-[10px] text-sky-950 leading-relaxed space-y-1">
+      <p class="font-bold">مرة واحدة عند المدير:</p>
+      <p>1) أنشئ مشروعاً مجانياً على Firebase → Realtime Database</p>
+      <p>2) قواعد مؤقتة للتجربة: <code class="bg-white px-1 rounded">".read": true, ".write": true</code></p>
+      <p>3) انسخ رابط القاعدة (ينتهي بـ <b>firebaseio.com</b>) والصقه أدناه</p>
+      <p>4) اضغط حفظ ثم «رفع للسحابة» · على هاتف التلميذ الصق نفس الرابط مرة واحدة</p>
+    </div>
+    <div>
+      <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">رابط Firebase Realtime Database</label>
+      <input id="cloudDbUrl" type="url" placeholder="https://xxxxx-default-rtdb.firebaseio.com" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-sky-200 text-[11px] font-bold outline-none focus:border-sky-500 dir-ltr text-left"/>
+    </div>
+    <div>
+      <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">مسار البيانات (اختياري)</label>
+      <input id="cloudDbPath" type="text" value="najah7_ghazala" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-sky-200 text-[11px] font-bold outline-none dir-ltr text-left"/>
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <button type="button" onclick="saveCloudConfig()" class="py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow">حفظ الإعداد</button>
+      <button type="button" onclick="testCloudConnection()" class="py-2.5 rounded-xl bg-white border border-sky-300 text-sky-800 text-xs font-bold">اختبار الاتصال</button>
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <button type="button" onclick="cloudPush()" class="py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow">⬆ رفع للسحابة</button>
+      <button type="button" onclick="cloudPull()" class="py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow">⬇ جلب من السحابة</button>
+    </div>
+    <p class="text-[10px] text-center text-slate-500" id="cloudSyncStatus">المزامنة غير مفعّلة</p>
+  </section>
+
   <!-- نسخ احتياطي تلقائي -->
   <section class="w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-teal-300 flex flex-col space-y-3">
     <div class="flex items-center gap-2">
@@ -5800,6 +5842,7 @@
   const KEY_STUDENTS = 'najah7_ghazala_students_v2';
   const KEY_SESSION = 'najah7_ghazala_session_v2';
   const KEY_ADMINS = 'najah7_ghazala_admins_v1';
+  const KEY_CLOUD = 'najah7_ghazala_cloud_v1';
   const ADMIN_PASSWORD = 'admin2026'; // توافق قديم
   const DEFAULT_PASSWORD = '1234';
   const SCHOOL_NAME = 'إعدادية الغزالة';
@@ -6788,12 +6831,24 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
 
   function getCurrentAdmin() {
     if (!currentSession || currentSession.type !== 'admin') return null;
-    return admins.find(function (a) { return a.id === currentSession.adminId; }) || null;
+    if (!admins || !admins.length) {
+      try { loadAdmins(); } catch (e) {}
+    }
+    var found = admins.find(function (a) { return a.id === currentSession.adminId; });
+    if (found) return found;
+    // توافق: جلسة قديمة بدون adminId
+    if (currentSession.adminId == null && admins.length) {
+      currentSession.adminId = admins[0].id;
+      return admins[0];
+    }
+    return admins[0] || null;
   }
 
   function getCurrentAdminId() {
+    if (!currentSession || currentSession.type !== 'admin') return null;
+    if (currentSession.adminId != null) return currentSession.adminId;
     var a = getCurrentAdmin();
-    return a ? a.id : (currentSession && currentSession.adminId ? currentSession.adminId : null);
+    return a ? a.id : 1;
   }
 
   /** تلاميذ المدير الحالي فقط */
@@ -7223,15 +7278,17 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     const tabSt = document.getElementById('tabStudentLogin');
     const tabAd = document.getElementById('tabAdminLogin');
     if (tab === 'student') {
-      stForm.classList.remove('hidden');
-      adForm.classList.add('hidden');
-      tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-blue-700 shadow';
-      tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      if (stForm) stForm.classList.remove('hidden');
+      if (adForm) adForm.classList.add('hidden');
+      if (tabSt) tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-blue-700 shadow';
+      if (tabAd) tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      try { populateLoginSelect(); } catch (e) {}
     } else {
-      stForm.classList.add('hidden');
-      adForm.classList.remove('hidden');
-      tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-amber-700 shadow';
-      tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      if (stForm) stForm.classList.add('hidden');
+      if (adForm) adForm.classList.remove('hidden');
+      if (tabAd) tabAd.className = 'flex-1 py-2 rounded-lg text-xs font-bold bg-white text-amber-700 shadow';
+      if (tabSt) tabSt.className = 'flex-1 py-2 rounded-lg text-xs font-bold text-slate-600';
+      try { loadAdmins(); populateAdminLoginSelect(); } catch (e) {}
     }
   };
 
@@ -7338,6 +7395,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
       currentSession = { type: 'student', studentId: newStudent.id };
       try { localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession)); } catch (e3) {}
       enterStudentApp();
+      try { cloudPushQuiet(); } catch (e) {}
       showToast('مرحباً ' + name + ' — تم إنشاء ملفك ✓');
     } catch (err) {
       console.error(err);
@@ -7345,11 +7403,24 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     }
   };
 
-  window.doStudentLogin = function () {
+  window.doStudentLogin = async function () {
+    try {
+      var cloudInp = document.getElementById('studentCloudUrl');
+      if (cloudInp && cloudInp.value && cloudInp.value.indexOf('firebaseio.com') >= 0) {
+        var url = normalizeFirebaseUrl(cloudInp.value);
+        var cfg = getCloudConfig() || { path: 'najah7_ghazala' };
+        cfg.databaseURL = url;
+        if (!cfg.path) cfg.path = 'najah7_ghazala';
+        localStorage.setItem(KEY_CLOUD, JSON.stringify(cfg));
+        try { await cloudPull(true); } catch (e) {}
+      } else if (getCloudConfig()) {
+        try { await cloudPull(true); } catch (e) {}
+      }
+    } catch (e) {}
     const id = parseInt(document.getElementById('loginStudentSelect').value, 10);
     const pass = document.getElementById('loginStudentPassword').value.trim();
     const st = students.find(s => s.id === id);
-    if (!st) { showToast('التلميذ غير موجود', 'error'); return; }
+    if (!st) { showToast('التلميذ غير موجود — اضغط جلب من السحابة عند المدير أو سجّل جديداً', 'error'); return; }
     if (pass !== st.password) { showToast('كلمة السر غير صحيحة', 'error'); return; }
     currentSession = { type: 'student', studentId: st.id };
     localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession));
@@ -7357,17 +7428,239 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     showToast('مرحباً ' + st.name + ' 🎒');
   };
 
-  window.doAdminLogin = function () {
-    var sel = document.getElementById('loginAdminSelect');
-    var pass = document.getElementById('loginAdminPassword').value.trim();
-    var adminId = sel ? parseInt(sel.value, 10) : 1;
-    var adm = admins.find(function (a) { return a.id === adminId; });
-    if (!adm) { showToast('اختر مديراً', 'error'); return; }
-    if (pass !== adm.password) { showToast('كلمة سر المدير غير صحيحة', 'error'); return; }
-    currentSession = { type: 'admin', adminId: adm.id };
-    localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession));
-    enterAdminApp();
-    showToast('مرحباً ' + adm.name + ' 👑');
+  
+  function getCloudConfig() {
+    try {
+      var raw = localStorage.getItem(KEY_CLOUD);
+      if (!raw) return null;
+      var c = JSON.parse(raw);
+      if (!c || !c.databaseURL) return null;
+      return c;
+    } catch (e) { return null; }
+  }
+
+  function normalizeFirebaseUrl(url) {
+    var u = String(url || '').trim().replace(/\/$/, '');
+    if (!u) return '';
+    if (u.indexOf('http') !== 0) u = 'https://' + u;
+    return u.replace(/\/$/, '');
+  }
+
+  function cloudEndpoint(cfg) {
+    var base = normalizeFirebaseUrl(cfg.databaseURL);
+    var path = String(cfg.path || 'najah7_ghazala').replace(/^\/+|\/+$/g, '');
+    return base + '/' + path + '.json';
+  }
+
+  function updateCloudStatus(msg) {
+    var el = document.getElementById('cloudSyncStatus');
+    if (el) el.innerText = msg;
+  }
+
+  function loadCloudConfigIntoForm() {
+    var c = getCloudConfig();
+    var urlEl = document.getElementById('cloudDbUrl');
+    var pathEl = document.getElementById('cloudDbPath');
+    var stUrl = document.getElementById('studentCloudUrl');
+    if (c) {
+      if (urlEl) urlEl.value = c.databaseURL || '';
+      if (pathEl) pathEl.value = c.path || 'najah7_ghazala';
+      if (stUrl && !stUrl.value) stUrl.value = c.databaseURL || '';
+      updateCloudStatus('✅ المزامنة مفعّلة · ' + (c.databaseURL || ''));
+    } else {
+      updateCloudStatus('المزامنة غير مفعّلة — الصق رابط Firebase');
+    }
+  }
+
+  window.saveCloudConfig = function () {
+    var urlEl = document.getElementById('cloudDbUrl');
+    var pathEl = document.getElementById('cloudDbPath');
+    var url = normalizeFirebaseUrl(urlEl && urlEl.value);
+    var path = (pathEl && pathEl.value ? pathEl.value : 'najah7_ghazala').trim() || 'najah7_ghazala';
+    if (!url || url.indexOf('firebaseio.com') < 0) {
+      showToast('الصق رابط Firebase الصحيح (…firebaseio.com)', 'error');
+      return;
+    }
+    var cfg = { databaseURL: url, path: path, savedAt: new Date().toISOString() };
+    localStorage.setItem(KEY_CLOUD, JSON.stringify(cfg));
+    var stUrl = document.getElementById('studentCloudUrl');
+    if (stUrl) stUrl.value = url;
+    updateCloudStatus('✅ تم حفظ إعداد المزامنة');
+    showToast('تم حفظ رابط المزامنة');
+  };
+
+  window.testCloudConnection = async function () {
+    var cfg = getCloudConfig();
+    if (!cfg) {
+      // try form
+      window.saveCloudConfig();
+      cfg = getCloudConfig();
+    }
+    if (!cfg) { showToast('احفظ الرابط أولاً', 'error'); return; }
+    updateCloudStatus('جاري الاختبار…');
+    try {
+      var res = await fetch(cloudEndpoint(cfg), { method: 'GET' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      updateCloudStatus('✅ الاتصال ناجح · جاهز للرفع/الجلب');
+      showToast('الاتصال بالسحابة ناجح ✓');
+    } catch (e) {
+      console.error(e);
+      updateCloudStatus('❌ فشل الاتصال — تحقق من الرابط وقواعد Firebase');
+      showToast('فشل الاتصال بالسحابة', 'error');
+    }
+  };
+
+  window.cloudPush = async function () {
+    var cfg = getCloudConfig();
+    if (!cfg) { showToast('احفظ رابط Firebase أولاً', 'error'); return; }
+    updateCloudStatus('جاري الرفع…');
+    try {
+      try { loadAdmins(); } catch (e) {}
+      var payload = {
+        updatedAt: new Date().toISOString(),
+        school: SCHOOL_NAME,
+        students: students,
+        admins: admins.map(function (a) {
+          return { id: a.id, name: a.name, password: a.password, school: a.school, isDefault: !!a.isDefault };
+        })
+      };
+      var res = await fetch(cloudEndpoint(cfg), {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      updateCloudStatus('✅ تم الرفع · ' + new Date().toLocaleString('ar-TN') + ' · ' + students.length + ' تلميذ');
+      showToast('تم رفع البيانات للسحابة ✓');
+    } catch (e) {
+      console.error(e);
+      updateCloudStatus('❌ فشل الرفع');
+      showToast('فشل الرفع — راجع قواعد Firebase', 'error');
+    }
+  };
+
+  window.cloudPull = async function (silent) {
+    var cfg = getCloudConfig();
+    if (!cfg) {
+      if (!silent) showToast('احفظ رابط Firebase أولاً', 'error');
+      return false;
+    }
+    if (!silent) updateCloudStatus('جاري الجلب…');
+    try {
+      var res = await fetch(cloudEndpoint(cfg) + '?nocache=' + Date.now(), { method: 'GET' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      var data = await res.json();
+      if (!data) {
+        if (!silent) showToast('السحابة فارغة — ارفع البيانات أولاً', 'error');
+        return false;
+      }
+      if (Array.isArray(data.students)) {
+        students = data.students;
+        localStorage.setItem(KEY_STUDENTS, JSON.stringify(students));
+      }
+      if (Array.isArray(data.admins) && data.admins.length) {
+        admins = data.admins;
+        try { localStorage.setItem(KEY_ADMINS, JSON.stringify(admins)); } catch (e) {}
+      }
+      try { populateLoginSelect(); } catch (e) {}
+      try { populateAdminLoginSelect(); } catch (e) {}
+      try { populateRegAdminSelect(); } catch (e) {}
+      try { refreshAdminUI(); } catch (e) {}
+      if (!silent) {
+        updateCloudStatus('✅ تم الجلب · ' + (data.updatedAt || '') + ' · ' + students.length + ' تلميذ');
+        showToast('تم جلب البيانات من السحابة ✓');
+      }
+      return true;
+    } catch (e) {
+      console.error(e);
+      if (!silent) {
+        updateCloudStatus('❌ فشل الجلب');
+        showToast('فشل الجلب من السحابة', 'error');
+      }
+      return false;
+    }
+  };
+
+  async function cloudPushQuiet() {
+    try {
+      var cfg = getCloudConfig();
+      if (!cfg) return;
+      var payload = {
+        updatedAt: new Date().toISOString(),
+        school: SCHOOL_NAME,
+        students: students,
+        admins: (admins || []).map(function (a) {
+          return { id: a.id, name: a.name, password: a.password, school: a.school, isDefault: !!a.isDefault };
+        })
+      };
+      await fetch(cloudEndpoint(cfg), {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+    } catch (e) { console.warn('cloudPushQuiet', e); }
+  }
+
+
+    window.doAdminLogin = function () {
+    try {
+      try { loadAdmins(); } catch (e) {}
+      try { populateAdminLoginSelect(); } catch (e) {}
+      // إعادة قراءة التلاميذ من التخزين لمزامنة نتائج الاختبار
+      try {
+        var raw = localStorage.getItem(KEY_STUDENTS);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) students = parsed;
+        }
+      } catch (e) {}
+
+      var sel = document.getElementById('loginAdminSelect');
+      var passEl = document.getElementById('loginAdminPassword');
+      var pass = passEl ? String(passEl.value || '').trim() : '';
+      if (!pass) { showToast('أدخل كلمة سر المدير', 'error'); return; }
+
+      var adm = null;
+      var adminId = sel && sel.value ? parseInt(sel.value, 10) : NaN;
+      if (!isNaN(adminId)) {
+        adm = admins.find(function (a) { return a.id === adminId; });
+      }
+      // إن القائمة فارغة أو الاختيار غير صالح: مطابقة كلمة السر مع أي مدير
+      if (!adm) {
+        adm = admins.find(function (a) { return a.password === pass; }) || null;
+      }
+      if (!adm && pass === ADMIN_PASSWORD) {
+        adm = admins.find(function (a) { return a.isDefault || a.id === 1; }) || admins[0];
+      }
+      if (!adm) {
+        // أنشئ المدير الافتراضي إن ضاع
+        try { loadAdmins(); } catch (e) {}
+        adm = admins[0];
+      }
+      if (!adm) { showToast('لا يوجد حساب مدير', 'error'); return; }
+      if (pass !== adm.password && pass !== ADMIN_PASSWORD) {
+        showToast('كلمة سر المدير غير صحيحة', 'error');
+        return;
+      }
+      // إذا استخدم كلمة السر الافتراضية مع المدير الافتراضي
+      if (pass === ADMIN_PASSWORD && adm.password !== pass) {
+        var def = admins.find(function (a) { return a.isDefault || a.id === 1; });
+        if (def) adm = def;
+      }
+
+      currentSession = { type: 'admin', adminId: adm.id };
+      try { localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession)); } catch (e) {}
+      enterAdminApp();
+      showToast('مرحباً ' + (adm.name || 'المدير') + ' 👑');
+    } catch (err) {
+      console.error(err);
+      showToast('خطأ في دخول المدير — أعد المحاولة', 'error');
+      try {
+        document.getElementById('loginScreen').classList.add('hidden');
+        document.getElementById('adminApp').classList.remove('hidden');
+        document.getElementById('appHeader').classList.remove('hidden');
+      } catch (e2) {}
+    }
   };
 
   window.doLogout = function () {
@@ -7399,18 +7692,54 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     setTimeout(tryImportLessonFromHash, 400);
   }
 
-  function enterAdminApp() {
-    document.getElementById('loginScreen').classList.add('hidden');
-    document.getElementById('studentApp').classList.add('hidden');
-    document.getElementById('bottomNav').classList.add('hidden');
-    document.getElementById('adminApp').classList.remove('hidden');
-    document.getElementById('appHeader').classList.remove('hidden');
-    document.getElementById('headerRoleText').innerText = 'مدير 👑';
-    document.getElementById('headerRoleBadge').className = 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 flex items-center gap-1 active:scale-95 transition-all';
-    refreshAdminUI();
+    function enterAdminApp() {
+    try {
+      try { loadAdmins(); } catch (e) {}
+      // مزامنة بيانات التلاميذ قبل العرض
+      try {
+        var raw = localStorage.getItem(KEY_STUDENTS);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) students = parsed;
+        }
+      } catch (e) {}
+      if (currentSession && currentSession.type === 'admin' && currentSession.adminId == null) {
+        currentSession.adminId = 1;
+      }
+      var login = document.getElementById('loginScreen');
+      var stApp = document.getElementById('studentApp');
+      var adApp = document.getElementById('adminApp');
+      var header = document.getElementById('appHeader');
+      var nav = document.getElementById('bottomNav');
+      if (login) login.classList.add('hidden');
+      if (stApp) stApp.classList.add('hidden');
+      if (nav) nav.classList.add('hidden');
+      if (adApp) adApp.classList.remove('hidden');
+      if (header) header.classList.remove('hidden');
+      var adm = null;
+      try { adm = getCurrentAdmin(); } catch (e) {}
+      var roleText = document.getElementById('headerRoleText');
+      var roleBadge = document.getElementById('headerRoleBadge');
+      if (roleText) roleText.innerText = adm ? ('مدير: ' + adm.name) : 'مدير 👑';
+      if (roleBadge) roleBadge.className = 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 flex items-center gap-1 active:scale-95 transition-all';
+      try { loadCloudConfigIntoForm(); } catch (e) {}
+      try { refreshManagersUI(); } catch (e) {}
+      try { refreshAdminUI(); } catch (e) {
+        console.error('refreshAdminUI', e);
+      }
+      // جلب صامت من السحابة إن وُجد إعداد
+      try {
+        if (getCloudConfig()) {
+          cloudPull(true).then(function () { try { refreshAdminUI(); } catch (e) {} });
+        }
+      } catch (e) {}
+    } catch (err) {
+      console.error('enterAdminApp', err);
+      try { document.getElementById('adminApp').classList.remove('hidden'); } catch (e) {}
+    }
   }
 
-    const SUBJECT_TITLES = {
+  const SUBJECT_TITLES = {
     home: 'الرئيسية · الأدوات والمسح',
     t1: '✅ الثلاثي الأول · كل الدروس مكتملة',
     t2: '🚀 الثلاثي الثاني · دروس جديدة',
@@ -7744,6 +8073,12 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
         st.t1ExamHistory.unshift({ score: ok, total: total, outOf20: mark20, date: dateStr, mention: mention });
         if (st.t1ExamHistory.length > 10) st.t1ExamHistory = st.t1ExamHistory.slice(0, 10);
         try { saveCurrentStudentData(); } catch (e1) { console.warn(e1); }
+        try {
+          // مزامنة فورية إلى التخزين حتى يراها المدير
+          var idx = students.findIndex(function (x) { return x.id === st.id; });
+          if (idx >= 0) students[idx] = st;
+          localStorage.setItem(KEY_STUDENTS, JSON.stringify(students));
+        } catch (eSync) { console.warn(eSync); }
         try {
           if (typeof pushBackup === 'function') pushBackup(makeBackupSnapshot('بعد اختبار ت1 — ' + st.name));
         } catch (e2) { console.warn(e2); }
@@ -14181,11 +14516,10 @@ ${link}
       list.innerHTML = `
         <div class="p-6 text-center bg-slate-50 rounded-2xl border border-dashed border-slate-200">
           <span class="material-symbols-outlined text-[28px] text-slate-400 mb-1">group_off</span>
-          <p class="text-xs font-bold text-slate-600">لا يوجد تلاميذ مسجلون</p>
-          <p class="text-[11px] text-slate-400 mt-0.5">اضغط "+ تلميذ" لإضافة أول تلميذ</p>
+          <p class="text-xs font-bold text-slate-600">لا تلاميذ في حسابك بعد</p>
+          <p class="text-[11px] text-slate-400 mt-0.5">أضف تلميذاً أو اطلب التسجيل باختيار اسمك كمدير</p>
         </div>`;
-      return;
-    }
+    } else {
     scoped.forEach(s => {
       const row = document.createElement('div');
       row.className = 'flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200 hover:border-blue-200 transition-all';
@@ -14221,6 +14555,7 @@ ${link}
         </div>`;
       list.appendChild(row);
     });
+    } // end else scoped.length
 
     // جدول نتائج اختبار الثلاثي 1
     try {
