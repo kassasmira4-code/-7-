@@ -458,7 +458,7 @@
         </div>
         <div class="rounded-xl border border-sky-100 bg-sky-50/50 p-2 space-y-1">
           <label class="text-[10px] font-bold text-sky-900 block">☁️ رابط المزامنة (من المدير · مرة واحدة)</label>
-          <input id="studentCloudUrl" type="url" placeholder="https://najahi-7-default-rtdb.firebaseio.com" class="w-full px-2 py-1.5 rounded-lg bg-white border border-sky-200 text-[10px] font-bold dir-ltr text-left outline-none"/>
+          <input id="studentCloudUrl" type="url" placeholder="https://najahi-7-284e8-default-rtdb.europe-west1.firebasedatabase.app" class="w-full px-2 py-1.5 rounded-lg bg-white border border-sky-200 text-[10px] font-bold dir-ltr text-left outline-none"/>
         </div>
         <button type="button" onclick="doStudentLogin()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-md active:scale-95 transition-all flex items-center justify-center gap-2">
           <span class="material-symbols-outlined text-[20px]">login</span>
@@ -668,6 +668,10 @@
           <p class="text-[9px] text-stone-600">س.ح.أ</p>
         </div>
       </button>
+      <button type="button" onclick="openLesson('math','powersSection')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border-2 border-amber-300 shadow-sm active:scale-95 transition-all text-right">
+        <span class="text-lg">⚡</span>
+        <span class="text-[10px] font-extrabold text-amber-900 leading-tight">قوى الأعداد<br/>الطبيعية</span>
+      </button>
       <button type="button" onclick="switchSubject('math')" class="flex items-center gap-1.5 p-2 rounded-xl bg-white border border-indigo-200 shadow-sm active:scale-95 transition-all text-right">
         <span class="text-lg">📐</span>
         <div class="min-w-0">
@@ -837,6 +841,7 @@
     <div class="rounded-2xl border border-indigo-200 bg-indigo-50/40 p-3 space-y-2">
       <p class="text-xs font-extrabold text-indigo-900">📐 الرياضيات</p>
       <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('math','powersSection')" class="text-right p-2 rounded-xl bg-white border-2 border-amber-300 text-[11px] font-bold text-amber-900 active:scale-[0.99]">⚡ قوى الأعداد الطبيعية · جديد</button>
         <button type="button" onclick="openLesson('math','mathSerieDecSection')" class="text-right p-2 rounded-xl bg-white border border-indigo-100 text-[11px] font-bold text-slate-800 active:scale-[0.99]">سلسلة تمارين ديسمبر · قوى · قواسم · هندسة</button>
         <button type="button" onclick="openLesson('math','mathExamDecSection')" class="text-right p-2 rounded-xl bg-white border border-indigo-100 text-[11px] font-bold text-slate-800 active:scale-[0.99]">فرض ديسمبر · قوى وهندسة</button>
         <button type="button" onclick="openLesson('math','mathSynthSection')" class="text-right p-2 rounded-xl bg-white border border-indigo-100 text-[11px] font-bold text-slate-800 active:scale-[0.99]">فرض تأليفي · أولية وقوى</button>
@@ -864,6 +869,7 @@
     <div class="rounded-2xl border border-orange-200 bg-orange-50/40 p-3 space-y-2">
       <p class="text-xs font-extrabold text-orange-900">🇫🇷 الفرنسية</p>
       <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('french','jeanValiseSection')" class="text-right p-2 rounded-xl bg-white border-2 border-teal-300 text-[11px] font-bold text-teal-900 active:scale-[0.99]">🧳 Jean perd sa valise · جديد</button>
         <button type="button" onclick="openLesson('french','dialogueVerbesSection')" class="text-right p-2 rounded-xl bg-white border border-orange-100 text-[11px] font-bold text-slate-800 active:scale-[0.99]">Dialogue · Verbes</button>
         <button type="button" onclick="openLesson('french','negationFrSection')" class="text-right p-2 rounded-xl bg-white border border-orange-100 text-[11px] font-bold text-slate-800 active:scale-[0.99]">La négation</button>
         <button type="button" onclick="openLesson('french','phraseTypesSection')" class="text-right p-2 rounded-xl bg-white border border-orange-100 text-[11px] font-bold text-slate-800 active:scale-[0.99]">Types de phrases</button>
@@ -1115,6 +1121,65 @@
   </section>
 
   <!-- Math Lessons Texts (Official 7ème) -->
+  
+  <!-- قوى الأعداد الصحيحة الطبيعية — من الكتاب ص 65 -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-amber-400 flex flex-col space-y-3" id="powersSection" data-subject="math">
+    <div class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">exposure</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">قوى الأعداد الصحيحة الطبيعية</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-amber-600 text-white">جديد</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-emerald-100 text-emerald-800">ثلاثي 1</span>
+        </div>
+        <p class="text-[11px] text-slate-500">مربع · مكعب · قواعد القوى · تمارين تفاعلية</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-l from-amber-500 to-orange-600 p-3.5 text-white shadow space-y-1">
+      <p class="text-xs font-black">⚡ aⁿ = a × a × … × a  (n مرة)</p>
+      <p class="text-[11px] text-amber-50 leading-relaxed">n يُسمّى <b>الأس</b> و a <b>الأساس</b>. المربع: a² · المكعب: a³</p>
+    </div>
+
+    <div class="grid grid-cols-2 gap-2 text-[11px]">
+      <div class="rounded-xl bg-amber-50 border border-amber-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-amber-900">قواعد مهمة</p>
+        <p dir="ltr" class="text-left font-bold text-slate-800">aᵐ × aⁿ = aᵐ⁺ⁿ</p>
+        <p dir="ltr" class="text-left font-bold text-slate-800">(aᵐ)ⁿ = aᵐⁿ</p>
+        <p dir="ltr" class="text-left font-bold text-slate-800">(a×b)ⁿ = aⁿ × bⁿ</p>
+        <p dir="ltr" class="text-left font-bold text-slate-800">a¹ = a · a⁰ = 1 (a≠0)</p>
+      </div>
+      <div class="rounded-xl bg-orange-50 border border-orange-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-orange-900">أمثلة</p>
+        <p dir="ltr" class="text-left">2³ = 8 · 5² = 25</p>
+        <p dir="ltr" class="text-left">10³ = 1000</p>
+        <p dir="ltr" class="text-left">3² × 3⁴ = 3⁶</p>
+        <p dir="ltr" class="text-left">(2×5)² = 2²×5² = 100</p>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-slate-50 p-2.5 text-[11px] space-y-1">
+      <p class="font-extrabold text-slate-800">📋 من تمارين الكتاب</p>
+      <p>• نقل جدول: العدد · مربعه · مكعبه</p>
+      <p>• حسابات ذهنية: 1ⁿ ، 0ⁿ ، جداءات قوى</p>
+      <p>• تعويض النقاط · الكتابة بصيغة قوة واحدة</p>
+      <p>• وضعية البراميسيوم (انقسام كل 12 ساعة)</p>
+    </div>
+
+    <div class="flex items-center justify-between gap-2">
+      <p class="text-xs font-extrabold text-slate-800">✏️ تمارين تفاعلية</p>
+      <div class="flex gap-1.5">
+        <button type="button" onclick="shufflePowersEx()" class="px-2.5 py-1 rounded-lg bg-white border border-amber-200 text-amber-800 text-[10px] font-bold">خلط 🔀</button>
+        <button type="button" onclick="resetPowersEx()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">تصفير</button>
+      </div>
+    </div>
+    <div id="powersExList" class="flex flex-col space-y-2"></div>
+    <button type="button" onclick="checkPowersEx()" class="w-full py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-extrabold shadow">تحقق من الإجابات ✓</button>
+    <div id="powersExResult" class="hidden p-2.5 rounded-xl text-[12px] font-bold border text-center"></div>
+  </section>
+
   <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-blue-200 flex flex-col space-y-3" id="mathTextsSection" data-subject="math">
     <div class="flex items-center justify-between gap-2">
       <div class="flex items-center gap-2">
@@ -3256,7 +3321,90 @@
   </section>
 
   <!-- Française · L'hiver à la campagne -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-sky-400 flex flex-col space-y-3" id="hiverCampagneSection" dir="ltr" data-subject="french">
+  
+  <!-- Française · Vivre en ville / Jean perd sa valise -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-teal-400 flex flex-col space-y-3" id="jeanValiseSection" dir="ltr" data-subject="french">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[24px]">luggage</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">Jean perd sa valise</h3>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-teal-600 text-white">Nouveau</span>
+          <span class="px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-emerald-100 text-emerald-800">ثلاثي 1</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Vivre en ville · Dialogue · Compréhension · 7e</span>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-teal-600 via-emerald-600 to-green-800 p-4 text-white shadow-lg">
+      <p class="text-[10px] font-bold text-teal-100 mb-1">Sujet · Rédaction</p>
+      <p class="text-[12px] leading-relaxed">En voulant visiter son oncle, <b>Jean perd sa valise</b> dans la gare de la ville. Raconte cette mésaventure en insérant le dialogue avec le policier.</p>
+    </div>
+
+    <div class="rounded-2xl border border-teal-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-teal-800">① Situation</p>
+      <ul class="text-[11px] text-slate-700 space-y-1">
+        <li>• <b>Qui ?</b> Jean, un enfant, voyage seul</li>
+        <li>• <b>Où ?</b> La gare de la ville (archi bondée)</li>
+        <li>• <b>Quand ?</b> Vacances printanières — chez son oncle à la campagne</li>
+        <li>• <b>Quoi ?</b> Il perd sa valise dans la foule</li>
+      </ul>
+    </div>
+
+    <div class="rounded-2xl border border-emerald-200 bg-white p-3 space-y-2">
+      <p class="text-xs font-extrabold text-emerald-800">② Déroulement</p>
+      <ol class="text-[11px] text-slate-700 space-y-1 list-decimal list-inside">
+        <li>Jean arrive à la gare bondée, ticket en main.</li>
+        <li>Il s’engouffre dans la cohue, badaud devant les vitrines.</li>
+        <li>Il décide d’acheter un livre → <b>perd sa valise</b>.</li>
+        <li>Il cherche, demande de l’aide — en vain.</li>
+        <li>Un agent de sécurité / policier l’aide, note les infos…</li>
+        <li>Personne n’a vu la valise. Jean continue le voyage déçu.</li>
+        <li>Chez l’oncle : il raconte. L’oncle le félicite d’être courageux.</li>
+      </ol>
+    </div>
+
+    <div class="rounded-2xl border border-cyan-200 bg-cyan-50/50 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-cyan-900">③ Dialogue (extrait)</p>
+      <div class="bg-white rounded-xl p-2.5 border border-cyan-100 text-[11px] space-y-1.5 leading-relaxed">
+        <p><b>Policier :</b> « Qu’avez-vous, jeune homme ? Que puis-je faire pour vous ? »</p>
+        <p><b>Jean :</b> « Monsieur, j’… j’ai… perdu ma va…valise. Pouvez-vous m’aider à la retrouver ? »</p>
+        <p><b>Policier :</b> « Ne vous inquiétez pas, nous ferons notre mieux pour vous la rendre. »</p>
+        <p class="text-slate-500 italic">Il note la couleur et le contenu, puis revient les mains vides…</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-amber-200 bg-amber-50/40 p-3 space-y-1 text-[11px]">
+      <p class="font-extrabold text-amber-900">④ Vocabulaire utile</p>
+      <p><b>gare</b> · <b>valise</b> · <b>cohue / foule</b> · <b>mésaventure</b></p>
+      <p><b>décontenancé</b> (troublé) · <b>affolé</b> · <b>abattu</b> · <b>navré</b></p>
+      <p><b>oncle</b> · <b>campagne</b> · <b>prudent</b> · <b>courageux</b></p>
+    </div>
+
+    <div class="rounded-2xl border border-stone-200 bg-stone-50 p-3 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• Ville ≠ Campagne · Gare bondée = خطر الضياع</p>
+      <p>• Dialogue = guillemets « » · Jean = courageux mais doit être prudent</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-teal-200 bg-teal-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-teal-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercices — Jean perd sa valise
+      </p>
+      <div class="flex flex-col space-y-2" id="jeanValiseExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleJeanValiseEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-teal-800 text-xs font-bold border border-teal-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetJeanValiseEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkJeanValiseEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="jeanValiseResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-sky-400 flex flex-col space-y-3" id="hiverCampagneSection" dir="ltr" data-subject="french">
     <div class="flex items-center gap-2" dir="rtl">
       <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-700 text-white flex items-center justify-center shadow">
         <span class="material-symbols-outlined text-[24px]">ac_unit</span>
@@ -5366,15 +5514,17 @@
       </div>
     </div>
     <div class="rounded-xl bg-sky-50 border border-sky-100 p-2.5 text-[10px] text-sky-950 leading-relaxed space-y-1">
-      <p class="font-bold">مرة واحدة عند المدير:</p>
-      <p>1) أنشئ مشروعاً مجانياً على Firebase → Realtime Database</p>
-      <p>2) قواعد مؤقتة للتجربة: <code class="bg-white px-1 rounded">".read": true, ".write": true</code></p>
-      <p>3) انسخ رابط القاعدة من مشروع <b>Najahi-7</b> والصقه أدناه (firebaseio.com أو firebasedatabase.app)</p>
-      <p>4) اضغط حفظ ثم «رفع للسحابة» · على هاتف التلميذ الصق نفس الرابط مرة واحدة</p>
+      <p class="font-bold">⚠️ خطأ 404 = لم تُنشأ قاعدة Realtime Database بعد</p>
+      <p>1) Firebase → مشروع <b>Najahi-7</b></p>
+      <p>2) القائمة: <b>Build</b> → <b>Realtime Database</b> (ليس Firestore)</p>
+      <p>3) <b>Create Database</b> → ابدأ بـ Test mode</p>
+      <p>4) تبويب Rules → انشر: <code class="bg-white px-1 rounded">".read": true, ".write": true</code></p>
+      <p>5) انسخ الرابط من <b>أعلى</b> صفحة القاعدة (يظهر تحت عنوان Data) والصقه هنا</p>
+      <p>6) حفظ → اختبار الاتصال → رفع للسحابة</p>
     </div>
     <div>
       <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">رابط Firebase Realtime Database</label>
-      <input id="cloudDbUrl" type="url" placeholder="https://najahi-7-default-rtdb.firebaseio.com" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-sky-200 text-[11px] font-bold outline-none focus:border-sky-500 dir-ltr text-left"/>
+      <input id="cloudDbUrl" type="url" placeholder="https://najahi-7-284e8-default-rtdb.europe-west1.firebasedatabase.app" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-sky-200 text-[11px] font-bold outline-none focus:border-sky-500 dir-ltr text-left"/>
     </div>
     <div>
       <label class="text-[11px] font-bold text-slate-600 mb-0.5 block">مسار البيانات (اختياري)</label>
@@ -5888,6 +6038,20 @@
   const KEY_SESSION = 'najah7_ghazala_session_v2';
   const KEY_ADMINS = 'najah7_ghazala_admins_v1';
   const KEY_CLOUD = 'najah7_ghazala_cloud_v1';
+
+  // رابط المزامنة الافتراضي لمشروع Najahi-7
+  (function seedCloudUrl() {
+    try {
+      if (!localStorage.getItem(KEY_CLOUD)) {
+        localStorage.setItem(KEY_CLOUD, JSON.stringify({
+          databaseURL: 'https://najahi-7-284e8-default-rtdb.europe-west1.firebasedatabase.app',
+          path: 'najah7_ghazala',
+          savedAt: new Date().toISOString()
+        }));
+      }
+    } catch (e) {}
+  })();
+
   const ADMIN_PASSWORD = 'admin2026'; // توافق قديم
   const DEFAULT_PASSWORD = '1234';
   const SCHOOL_NAME = 'إعدادية الغزالة';
@@ -7533,26 +7697,61 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     return base + '/' + path + '.json';
   }
 
+  function extractProjectId(url) {
+    var u = normalizeFirebaseUrl(url).replace(/^https?:\/\//, '');
+    // najahi-7-default-rtdb.europe-west1.firebasedatabase.app
+    // najahi-7-default-rtdb.firebaseio.com
+    // najahi-7.firebaseio.com
+    if (u.indexOf('-default-rtdb') >= 0) {
+      return u.split('-default-rtdb')[0];
+    }
+    return u.split('.')[0];
+  }
+
   function candidateEndpoints(cfg) {
     var path = String(cfg.path || 'najah7_ghazala').replace(/^\/+|\/+$/g, '');
     var base = normalizeFirebaseUrl(cfg.databaseURL);
-    var list = [base + '/' + path + '.json'];
-    // بدائل شائعة إن فشل الرابط الأول
-    var alts = [];
-    if (base.indexOf('firebaseio.com') >= 0) {
-      var id = base.replace(/^https?:\/\//, '').split('.')[0];
-      alts.push('https://' + id + '.europe-west1.firebasedatabase.app/' + path + '.json');
-      alts.push('https://' + id + '.firebaseio.com/' + path + '.json');
-    }
-    if (base.indexOf('firebasedatabase.app') >= 0) {
-      var id2 = base.replace(/^https?:\/\//, '').split('-default-rtdb')[0];
-      if (id2) alts.push('https://' + id2 + '-default-rtdb.firebaseio.com/' + path + '.json');
-    }
-    alts.forEach(function (u) {
-      if (list.indexOf(u) < 0) list.push(u);
+    var pid = extractProjectId(base) || 'najahi-7';
+    var paths = [path, 'najah7_ghazala', 'najah7', 'data'];
+    var bases = [base];
+    // كل صيغ Firebase الشائعة للمشروع
+    var extraBases = [
+      'https://' + pid + '-default-rtdb.firebaseio.com',
+      'https://' + pid + '-default-rtdb.europe-west1.firebasedatabase.app',
+      'https://' + pid + '-default-rtdb.firebaseio.com',
+      'https://' + pid + '.firebaseio.com',
+      'https://' + pid + '-default-rtdb.asia-southeast1.firebasedatabase.app',
+      'https://' + pid + '-default-rtdb.us-central1.firebasedatabase.app'
+    ];
+    extraBases.forEach(function (b) {
+      if (bases.indexOf(b) < 0) bases.push(b);
+    });
+    var list = [];
+    bases.forEach(function (b) {
+      paths.forEach(function (pa) {
+        var u = b + '/' + pa + '.json';
+        if (list.indexOf(u) < 0) list.push(u);
+      });
+      // جذر القاعدة أيضاً
+      var root = b + '/.json';
+      if (list.indexOf(root) < 0) list.push(root);
     });
     return list;
   }
+
+  function explainCloudError(status, text) {
+    if (status === 404) {
+      return '404: لم تُنشأ Realtime Database بعد أو الرابط خاطئ. من Firebase: Build → Realtime Database → Create Database ثم انسخ الرابط من أعلى الصفحة.';
+    }
+    if (status === 401 || status === 403) {
+      return status + ': القواعد تمنع الوصول. ضع Rules: ".read": true, ".write": true ثم Publish.';
+    }
+    if (status === 400) {
+      return '400: طلب غير صالح · ' + String(text || '').slice(0, 80);
+    }
+    return 'HTTP ' + status + ' ' + String(text || '').slice(0, 80);
+  }
+
 
   function updateCloudStatus(msg) {
     var el = document.getElementById('cloudSyncStatus');
@@ -7577,7 +7776,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
   window.useDefaultNajahiCloud = function () {
     var urlEl = document.getElementById('cloudDbUrl');
     var pathEl = document.getElementById('cloudDbPath');
-    if (urlEl) urlEl.value = 'https://najahi-7-default-rtdb.europe-west1.firebasedatabase.app';
+    if (urlEl) urlEl.value = 'https://najahi-7-284e8-default-rtdb.europe-west1.firebasedatabase.app';
     if (pathEl) pathEl.value = 'najah7_ghazala';
     showToast('رابط Najahi-7 (أوروبا) — احفظ ثم اختبر');
   };
@@ -7637,7 +7836,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
             var okBase = endpoints[i].replace(/\/[^/]+\.json.*$/, '');
             // extract base before path
             var path = String(cfg.path || 'najah7_ghazala');
-            var base = endpoints[i].replace('/' + path + '.json', '').split('?')[0];
+            var base = endpoints[i].split('?')[0].replace(/\/\.json$/, '').replace(new RegExp('/' + path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\.json$'), '');
+            if (base.indexOf('http') !== 0) base = normalizeFirebaseUrl(cfg.databaseURL);
             cfg.databaseURL = base;
             localStorage.setItem(KEY_CLOUD, JSON.stringify(cfg));
             var urlEl = document.getElementById('cloudDbUrl');
@@ -7646,7 +7846,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
             showToast('الاتصال بالسحابة ناجح ✓');
             return;
           }
-          lastErr = 'HTTP ' + res.status + ' ' + text.slice(0, 80);
+          lastErr = explainCloudError(res.status, text);
         } catch (e) {
           lastErr = (e && e.name === 'AbortError') ? 'انتهت المهلة' : String(e.message || e);
         }
@@ -7688,14 +7888,15 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
           var text = await res.text();
           if (res.ok) {
             var path = String(cfg.path || 'najah7_ghazala');
-            var base = endpoints[i].replace('/' + path + '.json', '').split('?')[0];
+            var base = endpoints[i].split('?')[0].replace(/\/\.json$/, '').replace(new RegExp('/' + path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\.json$'), '');
+            if (base.indexOf('http') !== 0) base = normalizeFirebaseUrl(cfg.databaseURL);
             cfg.databaseURL = base;
             localStorage.setItem(KEY_CLOUD, JSON.stringify(cfg));
             updateCloudStatus('✅ تم الرفع · ' + new Date().toLocaleTimeString('ar-TN') + ' · ' + payload.students.length + ' تلميذ');
             showToast('تم رفع البيانات للسحابة ✓');
             return;
           }
-          lastErr = 'HTTP ' + res.status + (text ? (': ' + text.slice(0, 60)) : '');
+          lastErr = explainCloudError(res.status, text);
         } catch (e) {
           lastErr = (e && e.name === 'AbortError') ? 'انتهت المهلة' : String(e.message || e);
         }
@@ -7726,7 +7927,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
         try {
           var res = await fetchWithTimeout(endpoints[i] + (endpoints[i].indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now(), { method: 'GET' }, 15000);
           if (!res.ok) {
-            lastErr = 'HTTP ' + res.status;
+            lastErr = explainCloudError(res.status, '');
             continue;
           }
           var data = await res.json();
@@ -7757,7 +7958,8 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
             try { localStorage.setItem(KEY_ADMINS, JSON.stringify(admins)); } catch (e) {}
           }
           var path = String(cfg.path || 'najah7_ghazala');
-          var base = endpoints[i].replace('/' + path + '.json', '').split('?')[0];
+          var base = endpoints[i].split('?')[0].replace(/\/\.json$/, '').replace(new RegExp('/' + path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\.json$'), '');
+            if (base.indexOf('http') !== 0) base = normalizeFirebaseUrl(cfg.databaseURL);
           cfg.databaseURL = base;
           localStorage.setItem(KEY_CLOUD, JSON.stringify(cfg));
           try { populateLoginSelect(); } catch (e) {}
@@ -7813,6 +8015,101 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
 
 
 
+
+  window.doAdminLogin = function () {
+    try {
+      try { loadAdmins(); } catch (e) {}
+      try { populateAdminLoginSelect(); } catch (e) {}
+      // مزامنة محلية
+      try {
+        var raw = localStorage.getItem(KEY_STUDENTS);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) students = parsed;
+        }
+      } catch (e) {}
+
+      var sel = document.getElementById('loginAdminSelect');
+      var passEl = document.getElementById('loginAdminPassword');
+      var pass = passEl ? String(passEl.value || '').trim() : '';
+      if (!pass) {
+        showToast('أدخل كلمة سر المدير', 'error');
+        return;
+      }
+
+      if (!admins || !admins.length) {
+        try { loadAdmins(); } catch (e) {}
+      }
+
+      var adm = null;
+      var adminId = sel && sel.value ? parseInt(sel.value, 10) : NaN;
+      if (!isNaN(adminId)) {
+        adm = admins.find(function (a) { return a.id === adminId; });
+      }
+      if (!adm) {
+        adm = admins.find(function (a) { return a.password === pass; }) || null;
+      }
+      if (!adm && pass === ADMIN_PASSWORD) {
+        adm = admins.find(function (a) { return a.isDefault || a.id === 1; }) || (admins[0] || null);
+      }
+      if (!adm) {
+        admins = [{
+          id: 1,
+          name: 'مدير النظام',
+          password: ADMIN_PASSWORD,
+          school: SCHOOL_NAME,
+          isDefault: true
+        }];
+        try { saveAdmins(); } catch (e) {}
+        adm = admins[0];
+      }
+
+      var passOk = (pass === adm.password) || (pass === ADMIN_PASSWORD && (adm.isDefault || adm.id === 1));
+      if (!passOk) {
+        // آخر محاولة: أي مدير بنفس كلمة السر
+        var byPass = admins.find(function (a) { return a.password === pass; });
+        if (byPass) adm = byPass;
+        else {
+          showToast('كلمة سر المدير غير صحيحة', 'error');
+          return;
+        }
+      }
+
+      currentSession = { type: 'admin', adminId: adm.id };
+      try { localStorage.setItem(KEY_SESSION, JSON.stringify(currentSession)); } catch (e) {}
+
+      if (typeof enterAdminApp === 'function') {
+        enterAdminApp();
+      } else {
+        try {
+          document.getElementById('loginScreen').classList.add('hidden');
+          document.getElementById('studentApp').classList.add('hidden');
+          document.getElementById('bottomNav').classList.add('hidden');
+          document.getElementById('adminApp').classList.remove('hidden');
+          document.getElementById('appHeader').classList.remove('hidden');
+        } catch (e) {}
+      }
+      showToast('مرحباً ' + (adm.name || 'المدير') + ' 👑');
+
+      // جلب سحابي بعد الدخول إن وُجد إعداد
+      try {
+        if (typeof getCloudConfig === 'function' && getCloudConfig() && typeof cloudPull === 'function') {
+          cloudPull(true).then(function () {
+            try { refreshAdminUI(); } catch (e) {}
+          });
+        }
+      } catch (e) {}
+    } catch (err) {
+      console.error('doAdminLogin', err);
+      showToast('خطأ في دخول المدير', 'error');
+      try {
+        document.getElementById('loginScreen').classList.add('hidden');
+        document.getElementById('adminApp').classList.remove('hidden');
+        document.getElementById('appHeader').classList.remove('hidden');
+      } catch (e2) {}
+    }
+  };
+
   window.doLogout = function () {
     currentSession = null;
     localStorage.removeItem(KEY_SESSION);
@@ -7842,7 +8139,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     setTimeout(tryImportLessonFromHash, 400);
   }
 
-    function enterAdminApp() {
+    window.enterAdminApp = function enterAdminApp() {
     try {
       try { loadAdmins(); } catch (e) {}
       // مزامنة بيانات التلاميذ قبل العرض
@@ -7914,6 +8211,7 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
+      'jeanValiseSection',
       'presentSimpleSection',  // إنجليزية — present simple (الأحدث)
       'dailyRoutineSection',   // إنجليزية — daily routine
       'carbonateSection',      // س.ح.أ — صخور رسوبية
@@ -8695,10 +8993,137 @@ window.openLesson = function (subj, sectionId) {
     }
   };
 
+
+  const POWERS_EX_BANK = [
+    { id: 'pw1', label: '2³ =', answer: '8', choices: ['6', '8', '9', '4'] },
+    { id: 'pw2', label: '5² =', answer: '25', choices: ['10', '15', '25', '32'] },
+    { id: 'pw3', label: '10³ =', answer: '1000', choices: ['100', '1000', '30', '10000'] },
+    { id: 'pw4', label: '3² × 3⁴ =', answer: '3⁶', choices: ['3⁶', '3⁸', '9⁶', '3²⁴'] },
+    { id: 'pw5', label: '(2 × 5)² =', answer: '100', choices: ['20', '50', '100', '25'] },
+    { id: 'pw6', label: 'a⁰ (a ≠ 0) =', answer: '1', choices: ['0', '1', 'a', '∞'] },
+    { id: 'pw7', label: '(3²)³ =', answer: '3⁶', choices: ['3⁵', '3⁶', '9³', '3⁹'] },
+    { id: 'pw8', label: '2⁴ × 2³ =', answer: '2⁷', choices: ['2¹²', '2⁷', '4⁷', '2¹'] },
+    { id: 'pw9', label: 'مربع 9 =', answer: '81', choices: ['18', '27', '81', '729'] },
+    { id: 'pw10', label: 'مكعب 4 =', answer: '64', choices: ['12', '16', '64', '256'] },
+    { id: 'pw11', label: '1⁵⁰⁰ =', answer: '1', choices: ['0', '1', '500', '1500'] },
+    { id: 'pw12', label: '0⁵ =', answer: '0', choices: ['1', '0', '5', 'غير معرّف'] },
+    { id: 'pw13', label: '2³ × 5³ =', answer: '10³', choices: ['10³', '10⁶', '7³', '2¹⁵'] },
+    { id: 'pw14', label: '100 = 10ⁿ → n =', answer: '2', choices: ['1', '2', '3', '10'] },
+    { id: 'pw15', label: '(7²) × 7³ =', answer: '7⁵', choices: ['7⁶', '7⁵', '49³', '7¹'] },
+    { id: 'pw16', label: 'براميسيوم: كل 12 ساعة ×2. بعد يومين من خليتين →', answer: '32', choices: ['8', '16', '32', '64'] },
+    { id: 'pw17', label: '16 = 2ⁿ → n =', answer: '4', choices: ['2', '3', '4', '8'] },
+    { id: 'pw18', label: '8 × 2³ =', answer: '64', choices: ['16', '24', '64', '11'] },
+    { id: 'pw19', label: '3⁴ =', answer: '81', choices: ['12', '27', '81', '243'] },
+    { id: 'pw20', label: '(2³)² =', answer: '2⁶', choices: ['2⁵', '2⁶', '4³', '2⁹'] }
+  ];
+  let powersActive = [];
+
+  function pickPowersEx() {
+    var shuf = (typeof shuffleArray === 'function') ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    powersActive = shuf(POWERS_EX_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { choices: shuf(item.choices.slice()) });
+    });
+  }
+
+  function renderPowersEx() {
+    var el = document.getElementById('powersExList');
+    if (!el) return;
+    if (!powersActive.length) pickPowersEx();
+    el.innerHTML = '';
+    powersActive.forEach(function (item, i) {
+      var opts = item.choices.map(function (c) {
+        var safe = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + safe + '">' + safe + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-amber-50/50 rounded-lg p-2 border border-amber-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800" dir="ltr" style="text-align:right">' + (i + 1) + ') <span dir="ltr">' + item.label + '</span></p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="pw_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— اختر —</option>' + opts +
+          '</select>' +
+          '<span id="pwf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="pwc_' + item.id + '" class="hidden text-[10px] font-bold"></p></div>';
+    });
+    var res = document.getElementById('powersExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shufflePowersEx = function () {
+    pickPowersEx();
+    renderPowersEx();
+    showToast('تمارين جديدة 🔀');
+  };
+
+  window.resetPowersEx = function () {
+    powersActive.forEach(function (item) {
+      var sel = document.getElementById('pw_' + item.id);
+      var fb = document.getElementById('pwf_' + item.id);
+      var corr = document.getElementById('pwc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('powersExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+
+  window.checkPowersEx = function () {
+    if (!powersActive.length) pickPowersEx();
+    var ok = 0;
+    powersActive.forEach(function (item) {
+      var sel = document.getElementById('pw_' + item.id);
+      var fb = document.getElementById('pwf_' + item.id);
+      var corr = document.getElementById('pwc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.answer;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.answer);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('powersExResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = powersActive.length;
+      res.className = 'p-2.5 rounded-xl text-[12px] font-bold border text-center ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' من ' + powersActive.length);
+  };
+
+  // تهيئة عند فتح الصفحة
+  try {
+    if (document.getElementById('powersExList')) {
+      pickPowersEx();
+      renderPowersEx();
+    }
+  } catch (e) {}
+
   window.switchSubject = function (subj) {
     // إعادة ترتيب الدروس الجديدة في الأعلى عند كل تبديل
     try { prioritizeNewLessons(); } catch (e) {}
     if (subj === 'exams') { try { refreshExamsSavedCard(); renderT1Exam(); } catch (e) {} }
+    if (subj === 'math') { try { if (!powersActive.length) { pickPowersEx(); } renderPowersEx(); } catch (e) {} }
+    if (subj === 'french') { try { if (!jeanValiseActive.length) pickJeanValiseEx(); renderJeanValiseEx(); } catch (e) {} }
     document.querySelectorAll('#studentApp .subject-page').forEach(el => {
       const s = el.getAttribute('data-subject') || 'home';
       el.classList.toggle('hidden', s !== subj);
@@ -11850,6 +12275,121 @@ window.openLesson = function (subj, sectionId) {
   };
 
   // ——— Française · L'hiver à la campagne ———
+
+  const JEAN_VALISE_BANK = [
+    { id: 'jv1', q: 'Où Jean perd-il sa valise ?', a: 'À la gare de la ville', opts: ['À la campagne', 'À la gare de la ville', 'Chez son oncle', 'À l’école'] },
+    { id: 'jv2', q: 'Pourquoi Jean voyage-t-il ?', a: 'Pour rendre visite à son oncle', opts: ['Pour aller à l’école', 'Pour rendre visite à son oncle', 'Pour acheter un livre', 'Pour travailler'] },
+    { id: 'jv3', q: 'Comment est la gare ?', a: 'Archi bondée / pleine de monde', opts: ['Vide et calme', 'Archi bondée / pleine de monde', 'Fermée', 'Petite'] },
+    { id: 'jv4', q: 'Que fait Jean avant de perdre sa valise ?', a: 'Il regarde les vitrines / achète un livre', opts: ['Il dort', 'Il regarde les vitrines / achète un livre', 'Il court', 'Il téléphone'] },
+    { id: 'jv5', q: 'Qui aide Jean ?', a: 'Un agent / un policier', opts: ['Son oncle', 'Un agent / un policier', 'Un chauffeur', 'Sa mère'] },
+    { id: 'jv6', q: 'Que dit le policier pour rassurer Jean ?', a: 'Ne vous inquiétez pas…', opts: ['Allez-vous-en !', 'Ne vous inquiétez pas…', 'C’est de votre faute', 'Impossible'] },
+    { id: 'jv7', q: 'Le policier retrouve-t-il la valise ?', a: 'Non', opts: ['Oui', 'Non', 'On ne sait pas', 'Le lendemain'] },
+    { id: 'jv8', q: 'Que décide Jean ensuite ?', a: 'Continuer son voyage', opts: ['Rentrer chez lui', 'Continuer son voyage', 'Rester à la gare', 'Acheter une autre valise'] },
+    { id: 'jv9', q: 'Que dit l’oncle à Jean ?', a: 'Tu t’es montré courageux et responsable', opts: ['Tu es imprudent seulement', 'Tu t’es montré courageux et responsable', 'Ne reviens plus', 'C’est grave'] },
+    { id: 'jv10', q: 'Conseil de l’oncle pour la prochaine fois ?', a: 'Être prudent', opts: ['Ne plus voyager', 'Être prudent', 'Prendre l’avion', 'Ne rien emporter'] },
+    { id: 'jv11', q: '« mésaventure » signifie plutôt :', a: 'Une aventure malheureuse', opts: ['Une fête', 'Une aventure malheureuse', 'Un voyage réussi', 'Un métier'] },
+    { id: 'jv12', q: 'Jean voyage :', a: 'Seul', opts: ['Avec ses parents', 'Seul', 'Avec des amis', 'Avec l’oncle'] },
+    { id: 'jv13', q: 'Sentiment de Jean quand il perd la valise :', a: 'Affolé / abattu / triste', opts: ['Joyeux', 'Affolé / abattu / triste', 'Indifférent', 'En colère seulement contre l’oncle'] },
+    { id: 'jv14', q: 'Le thème du texte est plutôt :', a: 'Vivre en ville (gare) et aller à la campagne', opts: ['La mer', 'Vivre en ville (gare) et aller à la campagne', 'L’école', 'Le sport'] },
+    { id: 'jv15', q: 'Dans le dialogue, Jean parle d’un ton :', a: 'Plaintif (avec des larmes)', opts: ['Joyeux', 'Plaintif (avec des larmes)', 'Agressif', 'Silencieux'] },
+    { id: 'jv16', q: 'Que note le policier ?', a: 'Couleur et contenu de la valise', opts: ['L’adresse de l’école', 'Couleur et contenu de la valise', 'Le numéro de téléphone seulement', 'Rien'] }
+  ];
+  let jeanValiseActive = [];
+
+  function pickJeanValiseEx() {
+    jeanValiseActive = (typeof shuffleArray === 'function' ? shuffleArray(JEAN_VALISE_BANK) : JEAN_VALISE_BANK.slice().sort(function(){return Math.random()-0.5;}))
+      .slice(0, 10)
+      .map(function (item) {
+        var opts = typeof shuffleArray === 'function' ? shuffleArray(item.opts.slice()) : item.opts.slice();
+        return Object.assign({}, item, { opts: opts });
+      });
+  }
+
+  function renderJeanValiseEx() {
+    var el = document.getElementById('jeanValiseExList');
+    if (!el) return;
+    if (!jeanValiseActive.length) pickJeanValiseEx();
+    el.innerHTML = '';
+    jeanValiseActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-white rounded-lg p-2 border border-teal-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="jv_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— Choisir —</option>' + opts +
+          '</select>' +
+          '<span id="jvf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="jvc_' + item.id + '" class="hidden text-[10px] font-bold" dir="rtl"></p></div>';
+    });
+    var res = document.getElementById('jeanValiseResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+
+  window.shuffleJeanValiseEx = function () {
+    pickJeanValiseEx();
+    renderJeanValiseEx();
+    showToast('تمارين جديدة 🔀');
+  };
+
+  window.resetJeanValiseEx = function () {
+    jeanValiseActive.forEach(function (item) {
+      var sel = document.getElementById('jv_' + item.id);
+      var fb = document.getElementById('jvf_' + item.id);
+      var corr = document.getElementById('jvc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('jeanValiseResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+
+  window.checkJeanValiseEx = function () {
+    if (!jeanValiseActive.length) pickJeanValiseEx();
+    var ok = 0;
+    jeanValiseActive.forEach(function (item) {
+      var sel = document.getElementById('jv_' + item.id);
+      var fb = document.getElementById('jvf_' + item.id);
+      var corr = document.getElementById('jvc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('jeanValiseResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = jeanValiseActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + jeanValiseActive.length);
+  };
+
+  try {
+    if (document.getElementById('jeanValiseExList')) {
+      pickJeanValiseEx();
+      renderJeanValiseEx();
+    }
+  } catch (e) {}
+
   const HIVER_CAMPAGNE_BANK = [
     { id: 'hc1', label: 'L\'hiver est une saison…', answer: 'froide', choices: ['chaude', 'froide', 'humide seulement', 'tropicale'] },
     { id: 'hc2', label: 'Le récit se passe…', answer: 'à la campagne', choices: ['à la ville seulement', 'à la campagne', 'à la mer', 'à l\'école'] },
