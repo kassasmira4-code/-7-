@@ -1069,28 +1069,33 @@
           <h3 class="text-sm font-extrabold text-slate-800">الثلاثي الثاني</h3>
           <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-violet-600 text-white animate-pulse">جديد</span>
         </div>
-        <p class="text-[11px] text-slate-500">أرسل صور الدروس لنبدأ الإضافة هنا</p>
+        <p class="text-[11px] text-slate-500">رياضيات · عربية · دروس قيد الإضافة</p>
       </div>
     </div>
 
-    <div class="rounded-2xl bg-gradient-to-l from-violet-600 to-purple-800 p-4 text-white shadow-lg space-y-2">
-      <p class="text-[12px] font-extrabold">جاهزون للثلاثي 2 🎯</p>
-      <p class="text-[11px] text-violet-100 leading-relaxed">الثلاثي الأول محفوظ كاملاً في صفحة «الثلاثي 1». أرسل صور كرّاس الثلاثي الثاني (رياضيات، عربية، فرنسية…) وسأضيفها مع تمارين مميّزة وزر تصفير.</p>
+    <div class="rounded-2xl bg-gradient-to-l from-violet-600 to-purple-800 p-4 text-white shadow-lg space-y-1">
+      <p class="text-[12px] font-extrabold">الثلاثي الثاني 🎯</p>
+      <p class="text-[11px] text-violet-100">دروس جديدة · أرسل المزيد من الصور للإضافة</p>
     </div>
 
-    <div class="rounded-2xl border border-violet-200 bg-violet-50/50 p-3 space-y-2">
-      <p class="text-xs font-extrabold text-violet-900">📌 ما يمكن إضافته الآن</p>
-      <ul class="text-[11px] text-slate-700 space-y-1">
-        <li>• دروس الرياضيات (كسور · تناظر · مثلثات…)</li>
-        <li>• دروس العربية والفرنسية والإنجليزية</li>
-        <li>• س.ح.أ · فيزياء · تكنيك · مدنية · جغرافيا</li>
-      </ul>
+    <div class="rounded-2xl border border-indigo-200 bg-indigo-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-indigo-900">📐 الرياضيات</p>
+      <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('math','pgcdPpcmSection')" class="text-right p-2 rounded-xl bg-white border-2 border-emerald-300 text-[11px] font-bold text-emerald-900 active:scale-[0.99]">🔢 أ.ق.م و أ.م.م · جديد</button>
+        <button type="button" onclick="openLesson('math','symmetrySection')" class="text-right p-2 rounded-xl bg-white border border-indigo-200 text-[11px] font-bold text-indigo-900 active:scale-[0.99]">🪞 التناظر المحوري</button>
+      </div>
     </div>
 
-    <div class="rounded-2xl border-2 border-dashed border-violet-300 bg-white p-4 text-center space-y-2">
-      <p class="text-2xl">📷</p>
-      <p class="text-xs font-bold text-violet-800">أرسل صورة الدرس التالي</p>
-      <p class="text-[10px] text-slate-500">سيظهر هنا مع تمارين مختلفة وزر التصفير</p>
+    <div class="rounded-2xl border border-rose-200 bg-rose-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-rose-900">📖 العربية</p>
+      <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('arabic','jumlaFi3liaSection')" class="text-right p-2 rounded-xl bg-white border-2 border-rose-300 text-[11px] font-bold text-rose-900 active:scale-[0.99]">📝 الجملة الفعلية وعناصرها</button>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border-2 border-dashed border-violet-300 bg-white p-3 text-center space-y-1">
+      <p class="text-xl">📷</p>
+      <p class="text-[11px] font-bold text-violet-800">أرسل صورة الدرس التالي للثلاثي 2</p>
     </div>
 
     <button type="button" onclick="switchSubject('t1')" class="w-full py-2.5 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-extrabold border border-emerald-300 active:scale-[0.98]">
@@ -1122,8 +1127,132 @@
 
   <!-- Math Lessons Texts (Official 7ème) -->
   
-  <!-- قوى الأعداد الصحيحة الطبيعية — من الكتاب ص 65 -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-amber-400 flex flex-col space-y-3" id="powersSection" data-subject="math">
+
+<!-- قوى الأعداد الصحيحة الطبيعية — من الكتاب ص 65 -->
+  
+  <!-- ثلاثي 2 · التناظر المحوري -->
+  
+  <!-- ثلاثي 2 · أ.ق.م و أ.م.م -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-emerald-500 flex flex-col space-y-3" id="pgcdPpcmSection" data-subject="math">
+    <div class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">functions</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">أ.ق.م و أ.م.م</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-emerald-600 text-white">جديد</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <p class="text-[11px] text-slate-500">القاسم المشترك الأكبر · المضاعف المشترك الأصغر</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-l from-emerald-600 to-teal-800 p-3.5 text-white shadow space-y-1">
+      <p class="text-xs font-black">🔢 PGCD و PPCM</p>
+      <p class="text-[11px] text-emerald-100">أ.ق.م = أكبر قاسم مشترك · أ.م.م = أصغر مضاعف مشترك</p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-2 text-[11px]">
+      <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-emerald-900">① أ.ق.م (PGCD)</p>
+        <p class="text-slate-700">أكبر عدد يقسم العددين معاً بدون باقٍ.</p>
+        <p class="text-slate-600">مثال: قواسم 12: 1,2,3,4,6,12 · قواسم 18: 1,2,3,6,9,18 → <b>أ.ق.م(12,18) = 6</b></p>
+      </div>
+      <div class="rounded-xl bg-teal-50 border border-teal-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-teal-900">② أ.م.م (PPCM)</p>
+        <p class="text-slate-700">أصغر عدد يكون مضاعفاً مشتركاً للعددين.</p>
+        <p class="text-slate-600">مثال: مضاعفات 4: 4,8,12,16… · مضاعفات 6: 6,12,18… → <b>أ.م.م(4,6) = 12</b></p>
+      </div>
+      <div class="rounded-xl bg-cyan-50 border border-cyan-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-cyan-900">③ بالتفريق إلى عوامل أولية</p>
+        <p class="text-slate-700">• <b>أ.ق.م</b> = جداء العوامل المشتركة بأصغر أس</p>
+        <p class="text-slate-700">• <b>أ.م.م</b> = جداء كل العوامل بأكبر أس</p>
+        <p dir="ltr" class="text-left text-slate-600 text-[10px]">90 = 2×3²×5 · 105 = 3×5×7 → PGCD = 3×5 = 15 · PPCM = 2×3²×5×7 = 630</p>
+      </div>
+      <div class="rounded-xl bg-lime-50 border border-lime-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-lime-900">④ علاقة مهمة</p>
+        <p dir="ltr" class="text-left font-bold text-slate-800">أ.ق.م(a,b) × أ.م.م(a,b) = a × b</p>
+        <p class="text-slate-600">إذا كان أ.ق.م = 1 فالعددان أوليان فيما بينهما</p>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-slate-50 p-2.5 text-[11px] space-y-1">
+      <p class="font-extrabold text-slate-800">📌 من الكرّاس</p>
+      <p>• أ.ق.م(15,16) = 1 (أوليان فيما بينهما)</p>
+      <p>• تطبيقات: تقسيم 36 · 300 · 12600 إلى مجموعات متساوية</p>
+    </div>
+
+    <div class="flex items-center justify-between gap-2">
+      <p class="text-xs font-extrabold text-slate-800">✏️ تمارين</p>
+      <div class="flex gap-1.5">
+        <button type="button" onclick="shufflePgcdEx()" class="px-2.5 py-1 rounded-lg bg-white border border-emerald-200 text-emerald-800 text-[10px] font-bold">خلط 🔀</button>
+        <button type="button" onclick="resetPgcdEx()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">تصفير</button>
+      </div>
+    </div>
+    <div id="pgcdExList" class="flex flex-col space-y-2"></div>
+    <button type="button" onclick="checkPgcdEx()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow">تحقق ✓</button>
+    <div id="pgcdExResult" class="hidden p-2.5 rounded-xl text-[12px] font-bold border text-center"></div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-indigo-500 flex flex-col space-y-3" id="symmetrySection" data-subject="math">
+    <div class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">flip</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">التناظر المحوري</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-indigo-600 text-white">جديد</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <p class="text-[11px] text-slate-500">مناظرة نقطة بالنسبة إلى مستقيم · محور التناظر</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-l from-indigo-600 to-blue-800 p-3.5 text-white shadow space-y-1">
+      <p class="text-xs font-black">🪞 التناظر المحوري</p>
+      <p class="text-[11px] text-indigo-100">النقطة <b>A′</b> تُسمّى <b>مناظرة</b> النقطة <b>A</b> بالنسبة إلى المستقيم <b>(Δ)</b></p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-2 text-[11px]">
+      <div class="rounded-xl bg-indigo-50 border border-indigo-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-indigo-900">① التعريف</p>
+        <p class="text-slate-700">نقول إن <b>A</b> و <b>A′</b> متناظرتان بالنسبة إلى <b>(Δ)</b> إذا كان <b>(Δ)</b> هو <b>المستقيم المحوري</b> (محور التناظر) للقطعة <b>[AA′]</b>.</p>
+      </div>
+      <div class="rounded-xl bg-blue-50 border border-blue-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-blue-900">② خاصيتان أساسيتان</p>
+        <p class="text-slate-700">• <b>(Δ)</b> يمرّ من <b>منتصف</b> القطعة [AA′]</p>
+        <p class="text-slate-700">• <b>(Δ)</b> <b>عمودي</b> على [AA′]</p>
+        <p class="text-slate-600 text-[10px]">أي: (Δ) هو المحور العمودي الأوسط لـ [AA′]</p>
+      </div>
+      <div class="rounded-xl bg-sky-50 border border-sky-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-sky-900">③ ملاحظات</p>
+        <p class="text-slate-700">• إذا كانت النقطة على المحور (Δ) فهي مناظرة لنفسها</p>
+        <p class="text-slate-700">• المسافة من A إلى (Δ) = المسافة من A′ إلى (Δ)</p>
+        <p class="text-slate-700">• لبناء المناظرة: نُسقط عموداً من A على (Δ) ونمدّ بنفس الطول</p>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-slate-50 p-2.5 text-[11px] space-y-1">
+      <p class="font-extrabold text-slate-800">📌 من الكرّاس</p>
+      <p>• B مناظرة نقطة بالنسبة إلى (Δ) · D مناظرة C بالنسبة إلى (Δ)</p>
+      <p>• نلاحظ أن مناظرة E بالنسبة إلى (Δ) هي F بنفسها (مثال رسم)</p>
+    </div>
+
+    <div class="flex items-center justify-between gap-2">
+      <p class="text-xs font-extrabold text-slate-800">✏️ تمارين</p>
+      <div class="flex gap-1.5">
+        <button type="button" onclick="shuffleSymmetryEx()" class="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 text-indigo-800 text-[10px] font-bold">خلط 🔀</button>
+        <button type="button" onclick="resetSymmetryEx()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">تصفير</button>
+      </div>
+    </div>
+    <div id="symmetryExList" class="flex flex-col space-y-2"></div>
+    <button type="button" onclick="checkSymmetryEx()" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow">تحقق ✓</button>
+    <div id="symmetryExResult" class="hidden p-2.5 rounded-xl text-[12px] font-bold border text-center"></div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-amber-400 flex flex-col space-y-3" id="powersSection" data-subject="math">
     <div class="flex items-center gap-2">
       <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shadow">
         <span class="material-symbols-outlined text-[26px]">exposure</span>
@@ -4942,7 +5071,73 @@
   </section>
 
   <!-- العربية · نحو وصرف — من ورقة الامتحان + أمثلة -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-amber-200 flex flex-col space-y-3" id="arabicSection" data-subject="arabic">
+  
+  <!-- ثلاثي 2 · الجملة الفعلية وعناصرها -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-rose-400 flex flex-col space-y-3" id="jumlaFi3liaSection" data-subject="arabic">
+    <div class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-rose-500 to-red-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">menu_book</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">الجملة الفعلية وعناصرها</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-rose-600 text-white">جديد</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <p class="text-[11px] text-slate-500">فعل · فاعل · مفعول به · تمارين تفاعلية</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-l from-rose-600 to-red-700 p-3.5 text-white shadow space-y-1">
+      <p class="text-xs font-black">📝 الجملة الفعلية</p>
+      <p class="text-[11px] text-rose-100">تبدأ بفعل · عناصرها الأساسية: <b>الفعل + الفاعل</b> (± المفعول به)</p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-2 text-[11px]">
+      <div class="rounded-xl bg-rose-50 border border-rose-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-rose-900">① الفعل</p>
+        <p class="text-slate-700">يدل على حدث مرتبط بزمن (ماضٍ · مضارع · أمر).</p>
+        <p class="text-slate-600">مثال: <b>كتبَ</b> · <b>يكتبُ</b> · <b>اكتُبْ</b></p>
+      </div>
+      <div class="rounded-xl bg-orange-50 border border-orange-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-orange-900">② الفاعل</p>
+        <p class="text-slate-700">من قام بالفعل · مرفوع.</p>
+        <p class="text-slate-600">مثال: كتبَ <b>التلميذُ</b> · يكتبُ <b>التلاميذُ</b></p>
+      </div>
+      <div class="rounded-xl bg-amber-50 border border-amber-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-amber-900">③ المفعول به</p>
+        <p class="text-slate-700">من وقع عليه الفعل · منصوب (في الجملة المتعدّية).</p>
+        <p class="text-slate-600">مثال: كتبَ التلميذُ <b>الدرسَ</b></p>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-slate-50 p-2.5 text-[11px] space-y-1.5">
+      <p class="font-extrabold text-slate-800">📌 أمثلة للتحليل</p>
+      <p><b>أكلَ الولدُ التفاحةَ</b> → فعل: أكلَ · فاعل: الولدُ · مفعول به: التفاحةَ</p>
+      <p><b>نامَ الطفلُ</b> → فعل: نامَ · فاعل: الطفلُ · (لا مفعول — فعل لازم)</p>
+      <p><b>تقرأُ البنتُ القصةَ</b> → فعل: تقرأُ · فاعل: البنتُ · مفعول به: القصةَ</p>
+    </div>
+
+    <div class="rounded-xl border border-rose-100 bg-rose-50/40 p-2.5 text-[11px] space-y-1">
+      <p class="font-extrabold text-rose-900">تذكير</p>
+      <p>• الجملة الفعلية ≠ الجملة الاسمية (التي تبدأ باسم)</p>
+      <p>• الفاعل مرفوع · المفعول به منصوب</p>
+      <p>• ليس لكل فعل مفعول به (اللازم × المتعدّي)</p>
+    </div>
+
+    <div class="flex items-center justify-between gap-2">
+      <p class="text-xs font-extrabold text-slate-800">✏️ تمارين</p>
+      <div class="flex gap-1.5">
+        <button type="button" onclick="shuffleJumlaFi3liaEx()" class="px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-rose-800 text-[10px] font-bold">خلط 🔀</button>
+        <button type="button" onclick="resetJumlaFi3liaEx()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">تصفير</button>
+      </div>
+    </div>
+    <div id="jumlaFi3liaExList" class="flex flex-col space-y-2"></div>
+    <button type="button" onclick="checkJumlaFi3liaEx()" class="w-full py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold shadow">تحقق ✓</button>
+    <div id="jumlaFi3liaExResult" class="hidden p-2.5 rounded-xl text-[12px] font-bold border text-center"></div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-amber-200 flex flex-col space-y-3" id="arabicSection" data-subject="arabic">
     <div class="flex items-center gap-2">
       <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
         <span class="material-symbols-outlined text-[22px]">menu_book</span>
@@ -8211,6 +8406,9 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
+      'pgcdPpcmSection',
+      'symmetrySection',
+      'jumlaFi3liaSection',
       'jeanValiseSection',
       'presentSimpleSection',  // إنجليزية — present simple (الأحدث)
       'dailyRoutineSection',   // إنجليزية — daily routine
@@ -9118,12 +9316,334 @@ window.openLesson = function (subj, sectionId) {
     }
   } catch (e) {}
 
+
+
+
+  const JUMLA_FI3LIA_BANK = [
+    { id: 'jf1', q: 'الجملة الفعلية تبدأ بـ:', a: 'فعل', opts: ['اسم', 'فعل', 'حرف', 'صفة'] },
+    { id: 'jf2', q: 'من قام بالفعل يُسمّى:', a: 'الفاعل', opts: ['المفعول به', 'الفاعل', 'المبتدأ', 'الخبر'] },
+    { id: 'jf3', q: 'من وقع عليه الفعل يُسمّى:', a: 'المفعول به', opts: ['الفاعل', 'المفعول به', 'النعت', 'الحال'] },
+    { id: 'jf4', q: 'في: «كتبَ التلميذُ» — الفاعل هو:', a: 'التلميذُ', opts: ['كتبَ', 'التلميذُ', 'لا فاعل', 'الجملة'] },
+    { id: 'jf5', q: 'في: «أكلَ الولدُ التفاحةَ» — المفعول به:', a: 'التفاحةَ', opts: ['أكلَ', 'الولدُ', 'التفاحةَ', 'لا مفعول'] },
+    { id: 'jf6', q: 'الفاعل يكون:', a: 'مرفوعاً', opts: ['منصوباً', 'مرفوعاً', 'مجروراً', 'ساكناً'] },
+    { id: 'jf7', q: 'المفعول به يكون:', a: 'منصوباً', opts: ['مرفوعاً', 'منصوباً', 'مجروراً', 'مجزوماً'] },
+    { id: 'jf8', q: '«نامَ الطفلُ» — هل فيها مفعول به؟', a: 'لا', opts: ['نعم', 'لا', 'أحياناً', 'المفعول هو نامَ'] },
+    { id: 'jf9', q: 'الجملة التي تبدأ باسم هي:', a: 'اسمية', opts: ['فعلية', 'اسمية', 'شرطية', 'تعجبية'] },
+    { id: 'jf10', q: 'في: «تقرأُ البنتُ القصةَ» — الفعل:', a: 'تقرأُ', opts: ['البنتُ', 'تقرأُ', 'القصةَ', 'تقرأُ البنتُ'] },
+    { id: 'jf11', q: 'الفعل المتعدّي يحتاج إلى:', a: 'مفعول به', opts: ['فاعل فقط', 'مفعول به', 'مبتدأ', 'خبر'] },
+    { id: 'jf12', q: '«يلعبُ الأطفالُ» — نوع الجملة:', a: 'فعلية', opts: ['اسمية', 'فعلية', 'استفهامية فقط', 'تعجبية'] },
+    { id: 'jf13', q: 'عناصر الجملة الفعلية الأساسية:', a: 'فعل + فاعل', opts: ['مبتدأ + خبر', 'فعل + فاعل', 'نعت + منعوت', 'حرف + اسم'] },
+    { id: 'jf14', q: 'في: «فتحَ الحارسُ البابَ» — الفاعل:', a: 'الحارسُ', opts: ['فتحَ', 'الحارسُ', 'البابَ', 'فتحَ الحارسُ'] },
+    { id: 'jf15', q: 'أي جملة فعلية؟', a: 'سافرَ الرجلُ', opts: ['الرجلُ مسافرٌ', 'سافرَ الرجلُ', 'الكتابُ جديدٌ', 'السماءُ صافيةٌ'] },
+    { id: 'jf16', q: 'أي جملة اسمية؟', a: 'الولدُ نشيطٌ', opts: ['يجري الولدُ', 'الولدُ نشيطٌ', 'كتبَ الولدُ', 'نامَ الولدُ'] }
+  ];
+  let jumlaFi3liaActive = [];
+  function pickJumlaFi3liaEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    jumlaFi3liaActive = shuf(JUMLA_FI3LIA_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderJumlaFi3liaEx() {
+    var el = document.getElementById('jumlaFi3liaExList');
+    if (!el) return;
+    if (!jumlaFi3liaActive.length) pickJumlaFi3liaEx();
+    el.innerHTML = '';
+    jumlaFi3liaActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-rose-50/50 rounded-lg p-2 border border-rose-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="jf_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— اختر —</option>' + opts +
+          '</select>' +
+          '<span id="jff_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="jfc_' + item.id + '" class="hidden text-[10px] font-bold"></p></div>';
+    });
+    var res = document.getElementById('jumlaFi3liaExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shuffleJumlaFi3liaEx = function () {
+    pickJumlaFi3liaEx(); renderJumlaFi3liaEx(); showToast('تمارين جديدة 🔀');
+  };
+  window.resetJumlaFi3liaEx = function () {
+    jumlaFi3liaActive.forEach(function (item) {
+      var sel = document.getElementById('jf_' + item.id);
+      var fb = document.getElementById('jff_' + item.id);
+      var corr = document.getElementById('jfc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('jumlaFi3liaExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkJumlaFi3liaEx = function () {
+    if (!jumlaFi3liaActive.length) pickJumlaFi3liaEx();
+    var ok = 0;
+    jumlaFi3liaActive.forEach(function (item) {
+      var sel = document.getElementById('jf_' + item.id);
+      var fb = document.getElementById('jff_' + item.id);
+      var corr = document.getElementById('jfc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('jumlaFi3liaExResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = jumlaFi3liaActive.length;
+      res.className = 'p-2.5 rounded-xl text-[12px] font-bold border text-center ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + jumlaFi3liaActive.length);
+  };
+  try { if (document.getElementById('jumlaFi3liaExList')) { pickJumlaFi3liaEx(); renderJumlaFi3liaEx(); } } catch (e) {}
+
+
+  const SYMMETRY_BANK = [
+    { id: 'sy1', q: 'التناظر المحوري يكون بالنسبة إلى:', a: 'مستقيم (محور)', opts: ['نقطة', 'مستقيم (محور)', 'دائرة', 'زاوية'] },
+    { id: 'sy2', q: 'A′ مناظرة A بالنسبة إلى (Δ) يعني أن (Δ) هو:', a: 'المحور العمودي الأوسط لـ [AA′]', opts: ['موازٍ لـ [AA′]', 'المحور العمودي الأوسط لـ [AA′]', 'يمرّ من A فقط', 'قطر دائرة'] },
+    { id: 'sy3', q: 'المستقيم (Δ) بالنسبة إلى [AA′]:', a: 'عمودي على [AA′] ويمرّ من منتصفها', opts: ['موازٍ فقط', 'عمودي على [AA′] ويمرّ من منتصفها', 'يمرّ من A و A′', 'لا علاقة له'] },
+    { id: 'sy4', q: 'إذا كانت النقطة على محور التناظر فهي:', a: 'مناظرة لنفسها', opts: ['ليس لها مناظرة', 'مناظرة لنفسها', 'بعيدة عن المحور', 'دائماً خارج الرسم'] },
+    { id: 'sy5', q: 'المسافة من A إلى (Δ) والمسافة من A′ إلى (Δ):', a: 'متساويتان', opts: ['مختلفة', 'متساويتان', 'ضعف', 'صفر دائماً'] },
+    { id: 'sy6', q: 'لبناء مناظرة A بالنسبة إلى (Δ) نبدأ بـ:', a: 'إسقاط عمودي من A على (Δ)', opts: ['رسم دائرة فقط', 'إسقاط عمودي من A على (Δ)', 'مدّ AA′ دون محور', 'قياس زاوية'] },
+    { id: 'sy7', q: 'منتصف [AA′] يقع:', a: 'على المحور (Δ)', opts: ['خارج (Δ)', 'على المحور (Δ)', 'عند A', 'عند A′'] },
+    { id: 'sy8', q: '(Δ) ⊥ [AA′] تعني:', a: 'المحور عمودي على القطعة', opts: ['المحور موازٍ', 'المحور عمودي على القطعة', 'القطعة أطول', 'لا تقاطع'] },
+    { id: 'sy9', q: 'رمز النقطة المناظرة لـ A غالباً:', a: 'A′', opts: ['A₂', 'A′', 'a', 'Ā'] },
+    { id: 'sy10', q: 'إذا كان M منتصف [AA′] و M ∈ (Δ) و (Δ) ⊥ [AA′] فإن:', a: 'A و A′ متناظرتان بالنسبة إلى (Δ)', opts: ['A = A′', 'A و A′ متناظرتان بالنسبة إلى (Δ)', 'لا تناظر', '(Δ) موازٍ'] },
+    { id: 'sy11', q: 'التناظر المحوري يحافظ على:', a: 'المسافات والأطوال', opts: ['اللون فقط', 'المسافات والأطوال', 'الاتجاه دائماً بنفس المعنى', 'الزمن'] },
+    { id: 'sy12', q: 'محور تناظر قطعة [AB] هو:', a: 'المستقيم العمودي على [AB] في منتصفها', opts: ['المستقيم المار من A و B', 'المستقيم العمودي على [AB] في منتصفها', 'دائرة مركزها A', 'شعاع من A'] },
+    { id: 'sy13', q: 'نقطة على (Δ) مسافتها إلى (Δ) =', a: '0', opts: ['1', '0', '∞', 'نصف AA′'] },
+    { id: 'sy14', q: 'في الرسم: إذا كانت B مناظرة نقطة بالنسبة إلى (Δ) فإن منتصف القطعة يقع على:', a: '(Δ)', opts: ['B فقط', '(Δ)', 'خارج الشكل', 'A'] },
+    { id: 'sy15', q: 'هل يمكن أن تكون A′ = A؟', a: 'نعم إذا كانت A على (Δ)', opts: ['لا أبداً', 'نعم إذا كانت A على (Δ)', 'فقط في المثلث', 'فقط إذا A′ بعيدة'] },
+    { id: 'sy16', q: 'اسم آخر لـ (Δ) في هذا الدرس:', a: 'محور التناظر', opts: ['وتر', 'محور التناظر', 'قطر', 'ارتفاع المثلث فقط'] }
+  ];
+  let symmetryActive = [];
+  function pickSymmetryEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    symmetryActive = shuf(SYMMETRY_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderSymmetryEx() {
+    var el = document.getElementById('symmetryExList');
+    if (!el) return;
+    if (!symmetryActive.length) pickSymmetryEx();
+    el.innerHTML = '';
+    symmetryActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-indigo-50/50 rounded-lg p-2 border border-indigo-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="sy_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— اختر —</option>' + opts +
+          '</select>' +
+          '<span id="syf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="syc_' + item.id + '" class="hidden text-[10px] font-bold"></p></div>';
+    });
+    var res = document.getElementById('symmetryExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shuffleSymmetryEx = function () {
+    pickSymmetryEx(); renderSymmetryEx(); showToast('تمارين جديدة 🔀');
+  };
+  window.resetSymmetryEx = function () {
+    symmetryActive.forEach(function (item) {
+      var sel = document.getElementById('sy_' + item.id);
+      var fb = document.getElementById('syf_' + item.id);
+      var corr = document.getElementById('syc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('symmetryExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkSymmetryEx = function () {
+    if (!symmetryActive.length) pickSymmetryEx();
+    var ok = 0;
+    symmetryActive.forEach(function (item) {
+      var sel = document.getElementById('sy_' + item.id);
+      var fb = document.getElementById('syf_' + item.id);
+      var corr = document.getElementById('syc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('symmetryExResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = symmetryActive.length;
+      res.className = 'p-2.5 rounded-xl text-[12px] font-bold border text-center ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + symmetryActive.length);
+  };
+  try { if (document.getElementById('symmetryExList')) { pickSymmetryEx(); renderSymmetryEx(); } } catch (e) {}
+
+
+  const PGCD_BANK = [
+    { id: 'pg1', q: 'أ.ق.م يعني:', a: 'أكبر قاسم مشترك', opts: ['أصغر قاسم مشترك', 'أكبر قاسم مشترك', 'أصغر مضاعف', 'أكبر مضاعف'] },
+    { id: 'pg2', q: 'أ.م.م يعني:', a: 'أصغر مضاعف مشترك', opts: ['أكبر قاسم', 'أصغر مضاعف مشترك', 'مجموع العددين', 'حاصل الضرب'] },
+    { id: 'pg3', q: 'أ.ق.م(12, 18) =', a: '6', opts: ['2', '3', '6', '12'] },
+    { id: 'pg4', q: 'أ.م.م(4, 6) =', a: '12', opts: ['2', '12', '24', '10'] },
+    { id: 'pg5', q: 'أ.ق.م(15, 16) =', a: '1', opts: ['1', '2', '15', '16'] },
+    { id: 'pg6', q: 'إذا كان أ.ق.م(a,b) = 1 فالعددان:', a: 'أوليان فيما بينهما', opts: ['زوجيان', 'أوليان فيما بينهما', 'متساويان', 'مضاعفات'] },
+    { id: 'pg7', q: 'أ.ق.م(8, 12) =', a: '4', opts: ['2', '4', '8', '24'] },
+    { id: 'pg8', q: 'أ.م.م(3, 5) =', a: '15', opts: ['1', '8', '15', '30'] },
+    { id: 'pg9', q: 'أ.ق.م × أ.م.م للعددين a و b يساوي:', a: 'a × b', opts: ['a + b', 'a × b', 'a − b', '1'] },
+    { id: 'pg10', q: '90 = 2×3²×5 و 105 = 3×5×7 → أ.ق.م =', a: '15', opts: ['3', '5', '15', '30'] },
+    { id: 'pg11', q: 'بالعوامل الأولية، أ.ق.م يأخذ:', a: 'العوامل المشتركة بأصغر أس', opts: ['كل العوامل بأكبر أس', 'العوامل المشتركة بأصغر أس', 'مجموع الأسس', 'فقط العدد 1'] },
+    { id: 'pg12', q: 'بالعوامل الأولية، أ.م.م يأخذ:', a: 'كل العوامل بأكبر أس', opts: ['المشتركة فقط', 'كل العوامل بأكبر أس', 'أصغر أس', 'العدد الأكبر فقط'] },
+    { id: 'pg13', q: 'أ.م.م(2, 8) =', a: '8', opts: ['2', '4', '8', '16'] },
+    { id: 'pg14', q: 'أ.ق.م(7, 21) =', a: '7', opts: ['1', '3', '7', '21'] },
+    { id: 'pg15', q: 'أ.م.م(10, 15) =', a: '30', opts: ['5', '25', '30', '150'] },
+    { id: 'pg16', q: 'أ.ق.م(9, 12) =', a: '3', opts: ['1', '3', '6', '36'] }
+  ];
+  let pgcdActive = [];
+  function pickPgcdEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    pgcdActive = shuf(PGCD_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderPgcdEx() {
+    var el = document.getElementById('pgcdExList');
+    if (!el) return;
+    if (!pgcdActive.length) pickPgcdEx();
+    el.innerHTML = '';
+    pgcdActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-emerald-50/50 rounded-lg p-2 border border-emerald-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="pg_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— اختر —</option>' + opts +
+          '</select>' +
+          '<span id="pgf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="pgc_' + item.id + '" class="hidden text-[10px] font-bold"></p></div>';
+    });
+    var res = document.getElementById('pgcdExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shufflePgcdEx = function () { pickPgcdEx(); renderPgcdEx(); showToast('تمارين جديدة 🔀'); };
+  window.resetPgcdEx = function () {
+    pgcdActive.forEach(function (item) {
+      var sel = document.getElementById('pg_' + item.id);
+      var fb = document.getElementById('pgf_' + item.id);
+      var corr = document.getElementById('pgc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('pgcdExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkPgcdEx = function () {
+    if (!pgcdActive.length) pickPgcdEx();
+    var ok = 0;
+    pgcdActive.forEach(function (item) {
+      var sel = document.getElementById('pg_' + item.id);
+      var fb = document.getElementById('pgf_' + item.id);
+      var corr = document.getElementById('pgc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('pgcdExResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = pgcdActive.length;
+      res.className = 'p-2.5 rounded-xl text-[12px] font-bold border text-center ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + pgcdActive.length);
+  };
+  try { if (document.getElementById('pgcdExList')) { pickPgcdEx(); renderPgcdEx(); } } catch (e) {}
+
   window.switchSubject = function (subj) {
     // إعادة ترتيب الدروس الجديدة في الأعلى عند كل تبديل
     try { prioritizeNewLessons(); } catch (e) {}
     if (subj === 'exams') { try { refreshExamsSavedCard(); renderT1Exam(); } catch (e) {} }
-    if (subj === 'math') { try { if (!powersActive.length) { pickPowersEx(); } renderPowersEx(); } catch (e) {} }
+    if (subj === 'math') { try { if (!powersActive.length) { pickPowersEx(); } renderPowersEx(); } catch (e) {} try { if (typeof pickSymmetryEx === 'function') { if (!symmetryActive.length) pickSymmetryEx(); renderSymmetryEx(); } } catch (e3) {} try { if (typeof pickPgcdEx === 'function') { if (!pgcdActive.length) pickPgcdEx(); renderPgcdEx(); } } catch (e4) {} }
     if (subj === 'french') { try { if (!jeanValiseActive.length) pickJeanValiseEx(); renderJeanValiseEx(); } catch (e) {} }
+    if (subj === 'arabic') { try { if (typeof pickJumlaFi3liaEx === 'function') { if (!jumlaFi3liaActive.length) pickJumlaFi3liaEx(); renderJumlaFi3liaEx(); } } catch (e) {} }
     document.querySelectorAll('#studentApp .subject-page').forEach(el => {
       const s = el.getAttribute('data-subject') || 'home';
       el.classList.toggle('hidden', s !== subj);
