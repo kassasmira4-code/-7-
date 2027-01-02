@@ -854,6 +854,34 @@
     </div>
 
     <!-- عربية -->
+    <div class="rounded-2xl border border-orange-300 bg-orange-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-orange-900">⚙️ التقنية</p>
+      <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('tech','techCircuitSection')" class="text-right p-2 rounded-xl bg-white border-2 border-orange-400 text-[11px] font-bold text-orange-900 active:scale-[0.99]">⚡ الدارة الكهربائية · جديد</button>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-green-200 bg-green-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-green-900">🌿 س.ح.أ</p>
+      <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('science','svtAdaptRocksSection')" class="text-right p-2 rounded-xl bg-white border-2 border-green-300 text-[11px] font-bold text-green-900 active:scale-[0.99]">🌵 التكيّف والصخور · جديد</button>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-blue-200 bg-blue-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-blue-900">🇬🇧 الإنجليزية</p>
+      <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('english','describePeopleSection')" class="text-right p-2 rounded-xl bg-white border-2 border-blue-300 text-[11px] font-bold text-blue-900 active:scale-[0.99]">👤 Describing people · جديد</button>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-orange-200 bg-orange-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-orange-900">🇫🇷 الفرنسية</p>
+      <div class="grid grid-cols-1 gap-1.5">
+        <button type="button" onclick="openLesson('french','campagneVocabSection')" class="text-right p-2 rounded-xl bg-white border-2 border-orange-300 text-[11px] font-bold text-orange-900 active:scale-[0.99]">🌾 Vivre à la campagne · جديد</button>
+      </div>
+    </div>
+
     <div class="rounded-2xl border border-rose-200 bg-rose-50/40 p-3 space-y-2">
       <p class="text-xs font-extrabold text-rose-900">📖 العربية</p>
       <div class="grid grid-cols-1 gap-1.5">
@@ -3106,7 +3134,64 @@
   </section>
 
   <!-- English · Aly's penfriend -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-blue-200 flex flex-col space-y-3" id="englishSection" dir="ltr" data-subject="english">
+  
+  <!-- ثلاثي 2 · Describing people -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-blue-400 flex flex-col space-y-3" id="describePeopleSection" dir="ltr" data-subject="english">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">person</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">Describing people</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-blue-600 text-white">New</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Physical · Moral description · 7e</span>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-800 p-3.5 text-white shadow">
+      <p class="text-[10px] font-bold text-blue-100">Tuesday, December 1st, 2026</p>
+      <p class="text-[12px] font-extrabold">👤 Describing people</p>
+    </div>
+
+    <div class="rounded-2xl border border-blue-200 bg-blue-50/40 p-3 space-y-2 text-[11px]">
+      <p class="font-extrabold text-blue-900">① Physical description</p>
+      <p><b>Height:</b> tall ≠ short · medium height</p>
+      <p><b>Build:</b> fat / overweight · strong ≠ weak</p>
+      <p><b>Eyes:</b> dark / green / brown</p>
+      <p><b>Hair:</b> long / short · straight · black / brown…</p>
+    </div>
+
+    <div class="rounded-2xl border border-indigo-200 bg-indigo-50/40 p-3 space-y-1 text-[11px]">
+      <p class="font-extrabold text-indigo-900">② Moral description (personality)</p>
+      <p>friendly · helpful · generous · caring · loving</p>
+      <p>kind · honest · respectful</p>
+    </div>
+
+    <div class="rounded-xl border border-slate-200 bg-slate-50 p-2.5 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-slate-800">📌 تذكير</p>
+      <p>• Physical = المظهر · Moral = الشخصية والأخلاق</p>
+      <p>• tall ≠ short · strong ≠ weak</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-blue-200 bg-blue-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-blue-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercises — Describing people
+      </p>
+      <div class="flex flex-col space-y-2" id="describePeopleExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleDescribePeopleEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-blue-800 text-xs font-bold border border-blue-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetDescribePeopleEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkDescribePeopleEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="describePeopleResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-blue-200 flex flex-col space-y-3" id="englishSection" dir="ltr" data-subject="english">
     <div class="flex items-center gap-2" dir="rtl">
       <div class="w-9 h-9 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center">
         <span class="material-symbols-outlined text-[22px]">translate</span>
@@ -3452,7 +3537,78 @@
   <!-- Française · L'hiver à la campagne -->
   
   <!-- Française · Vivre en ville / Jean perd sa valise -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-teal-400 flex flex-col space-y-3" id="jeanValiseSection" dir="ltr" data-subject="french">
+  
+  <!-- ثلاثي 2 · Vocabulaire vivre à la campagne -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-orange-400 flex flex-col space-y-3" id="campagneVocabSection" dir="ltr" data-subject="french">
+    <div class="flex items-center gap-2" dir="rtl">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">agriculture</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">Vivre à la campagne</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-orange-600 text-white">Nouveau</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <span class="text-[11px] text-slate-500">Vocabulaire · La ferme · Animaux · 7e</span>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-br from-orange-500 to-amber-700 p-3.5 text-white shadow space-y-1">
+      <p class="text-[10px] font-bold text-orange-100">Vocabulaire</p>
+      <p class="text-[12px] font-extrabold">🌾 Vivre à la campagne — la ferme</p>
+    </div>
+
+    <div class="rounded-2xl border border-orange-200 bg-white p-3 space-y-2 text-[11px]">
+      <p class="font-extrabold text-orange-900">① Lieux de la ferme</p>
+      <div class="grid grid-cols-2 gap-1.5">
+        <p><b>l’étable</b> — vaches</p>
+        <p><b>l’écurie</b> — chevaux</p>
+        <p><b>la bergerie</b> — moutons</p>
+        <p><b>la basse-cour</b> — poules…</p>
+        <p><b>le pâturage</b> — herbe</p>
+        <p><b>le silo</b> — grains</p>
+        <p><b>la ferme</b> — exploitation</p>
+        <p><b>la prairie</b> — herbe</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-amber-200 bg-amber-50/40 p-3 space-y-1 text-[11px]">
+      <p class="font-extrabold text-amber-900">② Actions & personnes</p>
+      <p><b>traire</b> — tirer le lait · <b>labourer</b> — travailler la terre</p>
+      <p><b>semer</b> · <b>récolter</b> · <b>le berger</b> — surveille les moutons</p>
+      <p><b>la fermière</b> · <b>animaux domestiques</b></p>
+    </div>
+
+    <div class="rounded-2xl border border-yellow-200 bg-yellow-50/40 p-3 text-[11px] space-y-1">
+      <p class="font-extrabold text-yellow-900">③ Grille (champ lexical)</p>
+      <p dir="ltr" class="text-left">étable · traire · bétail · berger</p>
+      <p class="text-slate-600">1) lieu des vaches → <b>étable</b> · 2) tirer le lait → <b>traire</b></p>
+      <p class="text-slate-600">3) animaux (sauf basse-cour) → <b>bétail</b></p>
+    </div>
+
+    <div class="rounded-xl border border-stone-200 bg-stone-50 p-2.5 text-[11px] space-y-1" dir="rtl">
+      <p class="font-extrabold text-stone-800">📌 تذكير</p>
+      <p>• Ferme ≠ ville · Pâturage = مرعى · Traire = حلب</p>
+      <p>• Berger = راعي الغنم · Étable = حظيرة البقر</p>
+    </div>
+
+    <div class="rounded-2xl border-2 border-orange-200 bg-orange-50/40 p-3 space-y-2">
+      <p class="text-xs font-extrabold text-orange-900 flex items-center gap-1" dir="rtl">
+        <span class="material-symbols-outlined text-[18px]">quiz</span>
+        Exercices — La campagne
+      </p>
+      <div class="flex flex-col space-y-2" id="campagneVocabExList"></div>
+      <div class="flex gap-2 flex-wrap" dir="rtl">
+        <button type="button" onclick="shuffleCampagneVocabEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-white text-orange-800 text-xs font-bold border border-orange-200 shadow-sm">تمارين مختلفة 🔀</button>
+        <button type="button" onclick="resetCampagneVocabEx()" class="flex-1 min-w-[5rem] py-2 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold border border-slate-200">تصفير ↺</button>
+        <button type="button" onclick="checkCampagneVocabEx()" class="flex-[2] min-w-[5rem] py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold shadow">تحقق ✓</button>
+      </div>
+      <div id="campagneVocabResult" class="hidden p-2 rounded-xl text-[11px] font-bold border" dir="rtl"></div>
+    </div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-teal-400 flex flex-col space-y-3" id="jeanValiseSection" dir="ltr" data-subject="french">
     <div class="flex items-center gap-2" dir="rtl">
       <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-700 text-white flex items-center justify-center shadow">
         <span class="material-symbols-outlined text-[24px]">luggage</span>
@@ -3826,7 +3982,67 @@
   </section>
 
   <!-- علوم · الدارة الكهربائية -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-yellow-200 flex flex-col space-y-3" id="electricSection" data-subject="tech">
+  
+  <!-- ثلاثي 2 · تقنية الدارة الكهربائية -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-orange-500 flex flex-col space-y-3" id="techCircuitSection" data-subject="tech">
+    <div class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-orange-500 to-red-600 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">electrical_services</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">الدارة الكهربائية</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-orange-600 text-white">جديد</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <p class="text-[11px] text-slate-500">تغذية · حماية · تحكّم · متقبّل · مقاومات</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-l from-orange-600 to-red-700 p-3.5 text-white shadow space-y-1">
+      <p class="text-xs font-black">⚡ عناصر الدارة في جهاز تقني</p>
+      <p class="text-[11px] text-orange-100">من فرض التقنية — تغذية · صهيرة · قاطع · مصباح</p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-2 text-[11px]">
+      <div class="rounded-xl bg-orange-50 border border-orange-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-orange-900">① عنصر التغذية</p>
+        <p>• بطارية · خلايا شمسية · مولّد — توفّر الجهد والتيار</p>
+        <p>• تيار مستمر (DC) أو متردّد (AC)</p>
+      </div>
+      <div class="rounded-xl bg-amber-50 border border-amber-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-amber-900">② عنصر الحماية</p>
+        <p>• <b>الصهيرة (Fuse)</b>: تنقطع عند ارتفاع شدة التيار لحماية الدارة</p>
+        <p>• أسباب الانقطاع: قصر · زيادة حمل · تماس رطب…</p>
+      </div>
+      <div class="rounded-xl bg-yellow-50 border border-yellow-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-yellow-900">③ عنصر التحكّم</p>
+        <p>• <b>القاطع / المفتاح</b>: يفتح أو يغلق الدارة</p>
+      </div>
+      <div class="rounded-xl bg-red-50 border border-red-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-red-900">④ عنصر المتقبّل</p>
+        <p>• مصباح → طاقة ضوئية · محرّك → ميكانيكية · صمام مشع → إشارة ضوئية</p>
+      </div>
+      <div class="rounded-xl bg-stone-50 border border-stone-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-stone-900">⑤ القياس والمقاومة</p>
+        <p>• الأمبيرمتر على التوالي · الفولطمتر على التوازي</p>
+        <p>• المقاومة الكربونة: ألوان الحلقات → قيمة المقاومة</p>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between gap-2">
+      <p class="text-xs font-extrabold text-slate-800">✏️ تمارين</p>
+      <div class="flex gap-1.5">
+        <button type="button" onclick="shuffleTechCircuitEx()" class="px-2.5 py-1 rounded-lg bg-white border border-orange-200 text-orange-800 text-[10px] font-bold">خلط 🔀</button>
+        <button type="button" onclick="resetTechCircuitEx()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">تصفير</button>
+      </div>
+    </div>
+    <div id="techCircuitExList" class="flex flex-col space-y-2"></div>
+    <button type="button" onclick="checkTechCircuitEx()" class="w-full py-2.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-extrabold shadow">تحقق ✓</button>
+    <div id="techCircuitExResult" class="hidden p-2.5 rounded-xl text-[12px] font-bold border text-center"></div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border border-yellow-200 flex flex-col space-y-3" id="electricSection" data-subject="tech">
     <div class="flex items-center gap-2">
       <div class="w-9 h-9 rounded-xl bg-yellow-100 text-yellow-700 flex items-center justify-center">
         <span class="material-symbols-outlined text-[22px]">bolt</span>
@@ -4165,7 +4381,68 @@
   </section>
 
   <!-- علوم الحياة والأرض · تشكّل الصخور الرسوبية وخصائصها -->
-  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-amber-300 flex flex-col space-y-3" id="sedimentSection" data-subject="science">
+  
+  <!-- ثلاثي 2 · س.ح.أ تكيّف وصخور -->
+  <section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-green-500 flex flex-col space-y-3" id="svtAdaptRocksSection" data-subject="science">
+    <div class="flex items-center gap-2">
+      <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-green-500 to-emerald-700 text-white flex items-center justify-center shadow">
+        <span class="material-symbols-outlined text-[26px]">eco</span>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <h3 class="text-sm font-extrabold text-slate-800">التكيّف والصخور</h3>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-green-600 text-white">جديد</span>
+          <span class="px-2 py-0.5 rounded-full text-[9px] font-bold bg-purple-100 text-purple-800">ثلاثي 2</span>
+        </div>
+        <p class="text-[11px] text-slate-500">تكيّف الكائنات · خصائص الصخور · أوساط بيئية</p>
+      </div>
+    </div>
+
+    <div class="rounded-2xl bg-gradient-to-l from-green-600 to-emerald-800 p-3.5 text-white shadow space-y-1">
+      <p class="text-xs font-black">🌿 علوم الحياة والأرض</p>
+      <p class="text-[11px] text-green-100">من فرض تأليفي — تكيّف · صخور · رسوبيات</p>
+    </div>
+
+    <div class="grid grid-cols-1 gap-2 text-[11px]">
+      <div class="rounded-xl bg-green-50 border border-green-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-green-900">① تكيّف الكائنات الحية</p>
+        <p>• <b>الصبار:</b> أوراق شوكية · قدرة على تخزين الماء</p>
+        <p>• <b>الجمل:</b> سنام · يقاوم العطش والحر</p>
+        <p>• <b>سمكة:</b> زعانف · خياشيم · شكل انسيابي</p>
+        <p>• <b>سرطان البحر:</b> درع · يعيش في الشقوق</p>
+        <p>• <b>الخنزير الوحشي / شجرة الفلين:</b> تكيّفات حسب الوسط</p>
+      </div>
+      <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-emerald-900">② خصائص الصخور</p>
+        <p>• <b>الصلابة:</b> مدى مقاومة الصخرة للخدش</p>
+        <p>• <b>النافذية:</b> مدى سماح الصخرة بمرور الماء</p>
+        <p>• <b>البنية:</b> مدى تماسك مكوّنات الصخرة</p>
+      </div>
+      <div class="rounded-xl bg-teal-50 border border-teal-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-teal-900">③ أنواع الصخور (أمثلة)</p>
+        <p>• رسوبية · نارية (بركانية) · متحوّلة</p>
+        <p>• صخور القشرة الأرضية تتكوّن بالترسيب / تبريد / تحوّل</p>
+        <p>• استعمالات: جص · جير · فخار · زخرفة…</p>
+      </div>
+      <div class="rounded-xl bg-lime-50 border border-lime-200 p-2.5 space-y-1">
+        <p class="font-extrabold text-lime-900">④ أوساط وتنوّع</p>
+        <p>الصحراء · الغابة · الشاطئ · البركة — عوامل مناخية وتربة تؤثّر في الكائنات</p>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between gap-2">
+      <p class="text-xs font-extrabold text-slate-800">✏️ تمارين</p>
+      <div class="flex gap-1.5">
+        <button type="button" onclick="shuffleSvtAdaptEx()" class="px-2.5 py-1 rounded-lg bg-white border border-green-200 text-green-800 text-[10px] font-bold">خلط 🔀</button>
+        <button type="button" onclick="resetSvtAdaptEx()" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-bold">تصفير</button>
+      </div>
+    </div>
+    <div id="svtAdaptExList" class="flex flex-col space-y-2"></div>
+    <button type="button" onclick="checkSvtAdaptEx()" class="w-full py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white text-xs font-extrabold shadow">تحقق ✓</button>
+    <div id="svtAdaptExResult" class="hidden p-2.5 rounded-xl text-[12px] font-bold border text-center"></div>
+  </section>
+
+<section class="subject-page w-full bg-white rounded-2xl p-4 shadow-sm border-2 border-amber-300 flex flex-col space-y-3" id="sedimentSection" data-subject="science">
     <div class="flex items-center gap-2">
       <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-700 text-white flex items-center justify-center shadow">
         <span class="material-symbols-outlined text-[24px]">landscape</span>
@@ -8406,6 +8683,10 @@ N = {0, 1, 2, 3, ... , 100, ... , 315, ...}
     if (!app || !nav) return;
     // الأحدث أولاً — يظهر في أعلى كل مادة
     const priorityIds = [
+      'techCircuitSection',
+      'svtAdaptRocksSection',
+      'describePeopleSection',
+      'campagneVocabSection',
       'pgcdPpcmSection',
       'symmetrySection',
       'jumlaFi3liaSection',
@@ -9637,12 +9918,435 @@ window.openLesson = function (subj, sectionId) {
   };
   try { if (document.getElementById('pgcdExList')) { pickPgcdEx(); renderPgcdEx(); } } catch (e) {}
 
+
+  const CAMPAGNE_VOCAB_BANK = [
+    { id: 'cv1', q: 'Lieu où logent les vaches :', a: 'l’étable', opts: ['l’écurie', 'l’étable', 'la bergerie', 'le silo'] },
+    { id: 'cv2', q: 'Action de tirer le lait :', a: 'traire', opts: ['labourer', 'traire', 'semer', 'récolter'] },
+    { id: 'cv3', q: 'Animaux de la ferme (sauf basse-cour) :', a: 'le bétail', opts: ['les grains', 'le bétail', 'le fourrage', 'le silo'] },
+    { id: 'cv4', q: 'Qui surveille les moutons ?', a: 'le berger', opts: ['le fermier', 'le berger', 'la fermière', 'le laboureur'] },
+    { id: 'cv5', q: 'Lieu des chevaux :', a: 'l’écurie', opts: ['l’étable', 'l’écurie', 'la bergerie', 'la prairie'] },
+    { id: 'cv6', q: 'Lieu des moutons :', a: 'la bergerie', opts: ['l’étable', 'la bergerie', 'la basse-cour', 'le pâturage'] },
+    { id: 'cv7', q: 'Poules, canards… vivent dans :', a: 'la basse-cour', opts: ['l’écurie', 'la basse-cour', 'le silo', 'la bergerie'] },
+    { id: 'cv8', q: 'Travailler la terre :', a: 'labourer', opts: ['traire', 'labourer', 'garder', 'nager'] },
+    { id: 'cv9', q: 'Mettre les graines en terre :', a: 'semer', opts: ['récolter', 'semer', 'traire', 'garder'] },
+    { id: 'cv10', q: 'Ramasser le blé :', a: 'récolter', opts: ['semer', 'récolter', 'labourer', 'traire'] },
+    { id: 'cv11', q: 'Endroit où les animaux broutent :', a: 'le pâturage', opts: ['le silo', 'le pâturage', 'l’étable', 'la ville'] },
+    { id: 'cv12', q: 'On conserve les grains dans :', a: 'le silo', opts: ['l’écurie', 'le silo', 'la bergerie', 'la rivière'] },
+    { id: 'cv13', q: 'Jean élève des animaux… :', a: 'domestiques', opts: ['sauvages', 'domestiques', 'marins', 'volants'] },
+    { id: 'cv14', q: 'Le contraire de la ville ici :', a: 'la campagne / la ferme', opts: ['la mer', 'la campagne / la ferme', 'l’école', 'le cinéma'] },
+    { id: 'cv15', q: 'La fermière peut… la chèvre :', a: 'traire', opts: ['labourer', 'traire', 'construire', 'écrire'] },
+    { id: 'cv16', q: 'Mot de la grille (3) : animaux sauf basse-cour →', a: 'bétail', opts: ['berger', 'bétail', 'étable', 'herbe'] }
+  ];
+  let campagneVocabActive = [];
+  function pickCampagneVocabEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    campagneVocabActive = shuf(CAMPAGNE_VOCAB_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderCampagneVocabEx() {
+    var el = document.getElementById('campagneVocabExList');
+    if (!el) return;
+    if (!campagneVocabActive.length) pickCampagneVocabEx();
+    el.innerHTML = '';
+    campagneVocabActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-white rounded-lg p-2 border border-orange-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="cv_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— Choisir —</option>' + opts +
+          '</select>' +
+          '<span id="cvf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="cvc_' + item.id + '" class="hidden text-[10px] font-bold" dir="rtl"></p></div>';
+    });
+    var res = document.getElementById('campagneVocabResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shuffleCampagneVocabEx = function () { pickCampagneVocabEx(); renderCampagneVocabEx(); showToast('تمارين جديدة 🔀'); };
+  window.resetCampagneVocabEx = function () {
+    campagneVocabActive.forEach(function (item) {
+      var sel = document.getElementById('cv_' + item.id);
+      var fb = document.getElementById('cvf_' + item.id);
+      var corr = document.getElementById('cvc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('campagneVocabResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkCampagneVocabEx = function () {
+    if (!campagneVocabActive.length) pickCampagneVocabEx();
+    var ok = 0;
+    campagneVocabActive.forEach(function (item) {
+      var sel = document.getElementById('cv_' + item.id);
+      var fb = document.getElementById('cvf_' + item.id);
+      var corr = document.getElementById('cvc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('campagneVocabResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = campagneVocabActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + campagneVocabActive.length);
+  };
+  try { if (document.getElementById('campagneVocabExList')) { pickCampagneVocabEx(); renderCampagneVocabEx(); } } catch (e) {}
+
+
+  const DESCRIBE_PEOPLE_BANK = [
+    { id: 'dp1', q: 'Opposite of tall:', a: 'short', opts: ['fat', 'short', 'strong', 'kind'] },
+    { id: 'dp2', q: 'Opposite of strong:', a: 'weak', opts: ['tall', 'weak', 'friendly', 'long'] },
+    { id: 'dp3', q: 'Physical description is about:', a: 'appearance (body, hair, eyes…)', opts: ['personality only', 'appearance (body, hair, eyes…)', 'school subjects', 'food'] },
+    { id: 'dp4', q: 'Moral description is about:', a: 'personality / character', opts: ['height only', 'personality / character', 'hair colour only', 'age only'] },
+    { id: 'dp5', q: 'Which word is physical?', a: 'tall', opts: ['kind', 'tall', 'honest', 'friendly'] },
+    { id: 'dp6', q: 'Which word is moral?', a: 'generous', opts: ['short', 'fat', 'generous', 'brown eyes'] },
+    { id: 'dp7', q: '“Medium height” means:', a: 'not tall and not short', opts: ['very tall', 'not tall and not short', 'overweight', 'weak'] },
+    { id: 'dp8', q: 'Fat can also mean:', a: 'overweight', opts: ['tall', 'overweight', 'kind', 'dark'] },
+    { id: 'dp9', q: 'Eyes can be:', a: 'dark / green / brown', opts: ['tall / short', 'dark / green / brown', 'strong / weak', 'honest / kind'] },
+    { id: 'dp10', q: 'Hair can be:', a: 'long / short / straight', opts: ['friendly / kind', 'long / short / straight', 'strong / weak', 'honest only'] },
+    { id: 'dp11', q: 'A helpful person is:', a: 'ready to help others', opts: ['always angry', 'ready to help others', 'always short', 'never kind'] },
+    { id: 'dp12', q: 'A generous person:', a: 'likes to give / share', opts: ['never shares', 'likes to give / share', 'is always tall', 'has black hair only'] },
+    { id: 'dp13', q: '“Kind” is a … description:', a: 'moral', opts: ['physical', 'moral', 'colour', 'number'] },
+    { id: 'dp14', q: '“Straight hair” is:', a: 'physical', opts: ['moral', 'physical', 'a verb', 'a place'] },
+    { id: 'dp15', q: 'Honest means:', a: 'tells the truth', opts: ['tells the truth', 'is very tall', 'has long hair', 'is weak'] },
+    { id: 'dp16', q: 'Caring means:', a: 'shows care for others', opts: ['never helps', 'shows care for others', 'is overweight', 'is short'] }
+  ];
+  let describePeopleActive = [];
+  function pickDescribePeopleEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    describePeopleActive = shuf(DESCRIBE_PEOPLE_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderDescribePeopleEx() {
+    var el = document.getElementById('describePeopleExList');
+    if (!el) return;
+    if (!describePeopleActive.length) pickDescribePeopleEx();
+    el.innerHTML = '';
+    describePeopleActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-white rounded-lg p-2 border border-blue-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="dp_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— Choose —</option>' + opts +
+          '</select>' +
+          '<span id="dpf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="dpc_' + item.id + '" class="hidden text-[10px] font-bold" dir="rtl"></p></div>';
+    });
+    var res = document.getElementById('describePeopleResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shuffleDescribePeopleEx = function () { pickDescribePeopleEx(); renderDescribePeopleEx(); showToast('تمارين جديدة 🔀'); };
+  window.resetDescribePeopleEx = function () {
+    describePeopleActive.forEach(function (item) {
+      var sel = document.getElementById('dp_' + item.id);
+      var fb = document.getElementById('dpf_' + item.id);
+      var corr = document.getElementById('dpc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('describePeopleResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkDescribePeopleEx = function () {
+    if (!describePeopleActive.length) pickDescribePeopleEx();
+    var ok = 0;
+    describePeopleActive.forEach(function (item) {
+      var sel = document.getElementById('dp_' + item.id);
+      var fb = document.getElementById('dpf_' + item.id);
+      var corr = document.getElementById('dpc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('describePeopleResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = describePeopleActive.length;
+      res.className = 'p-2 rounded-xl text-[11px] font-bold border ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + describePeopleActive.length);
+  };
+  try { if (document.getElementById('describePeopleExList')) { pickDescribePeopleEx(); renderDescribePeopleEx(); } } catch (e) {}
+
+
+  const SVT_ADAPT_BANK = [
+    { id: 'sa1', q: 'تكيّف الصبار مع الجفاف يشمل:', a: 'أوراق شوكية وتخزين الماء', opts: ['زعانف', 'أوراق شوكية وتخزين الماء', 'ريش كثيف', 'خياشيم'] },
+    { id: 'sa2', q: 'الصلابة هي:', a: 'مدى مقاومة الصخرة للخدش', opts: ['مرور الماء', 'مدى مقاومة الصخرة للخدش', 'لون الصخرة', 'وزنها فقط'] },
+    { id: 'sa3', q: 'النافذية هي:', a: 'مدى سماح الصخرة بمرور الماء', opts: ['الخدش', 'مدى سماح الصخرة بمرور الماء', 'اللمعان', 'الحرارة'] },
+    { id: 'sa4', q: 'البنية تشير إلى:', a: 'تماسك مكوّنات الصخرة', opts: ['اللون', 'تماسك مكوّنات الصخرة', 'العمر فقط', 'الرائحة'] },
+    { id: 'sa5', q: 'الجمل يتكيّف مع الصحراء بـ:', a: 'سنام ومقاومة العطش', opts: ['زعانف', 'سنام ومقاومة العطش', 'أجنحة', 'خياشيم'] },
+    { id: 'sa6', q: 'السمكة تتنفّس في الماء بـ:', a: 'الخياشيم', opts: ['الرئتين فقط', 'الخياشيم', 'الجلد فقط', 'المنقار'] },
+    { id: 'sa7', q: 'صخرة رسوبية تتكوّن غالباً بـ:', a: 'الترسيب', opts: ['الانفجار فقط', 'الترسيب', 'الذوبان في الهواء', 'الكهرباء'] },
+    { id: 'sa8', q: 'من أوساط العيش:', a: 'الصحراء والغابة والشاطئ', opts: ['القمر فقط', 'الصحراء والغابة والشاطئ', 'الفضاء', 'النار'] },
+    { id: 'sa9', q: 'التكيّف يعني:', a: 'صفات تساعد الكائن على العيش في وسطه', opts: ['الموت السريع', 'صفات تساعد الكائن على العيش في وسطه', 'تغيير الاسم', 'اللون الأحمر فقط'] },
+    { id: 'sa10', q: 'سرطان البحر يتميّز بـ:', a: 'درع صلب', opts: ['أجنحة', 'درع صلب', 'سنام', 'ريش'] },
+    { id: 'sa11', q: 'الجص يُستخرج من صخور مثل:', a: 'الجبس', opts: ['الذهب فقط', 'الجبس', 'الماء', 'الهواء'] },
+    { id: 'sa12', q: 'الكائنات في البركة متكيّفة مع:', a: 'وسط مائي', opts: ['الجفاف التام', 'وسط مائي', 'الفضاء', 'النار'] },
+    { id: 'sa13', q: 'اختلاف الأوساط يفسّر:', a: 'تنوّع الكائنات وتكيّفاتها', opts: ['تشابهها التام', 'تنوّع الكائنات وتكيّفاتها', 'عدم وجود حياة', 'لون السماء فقط'] },
+    { id: 'sa14', q: 'صخور القشرة قد تكون:', a: 'رسوبية أو نارية أو متحوّلة', opts: ['غازية فقط', 'رسوبية أو نارية أو متحوّلة', 'نباتية', 'حيوانية'] },
+    { id: 'sa15', q: 'تخزين الماء مظهر تكيّف عند:', a: 'الصبار', opts: ['السمكة', 'الصبار', 'الطائر فقط', 'الحجر'] },
+    { id: 'sa16', q: 'العوامل المناخية تؤثّر في:', a: 'الكائنات والأوساط', opts: ['لا شيء', 'الكائنات والأوساط', 'الأرقام فقط', 'الكتب'] }
+  ];
+  let svtAdaptActive = [];
+  function pickSvtAdaptEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    svtAdaptActive = shuf(SVT_ADAPT_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderSvtAdaptEx() {
+    var el = document.getElementById('svtAdaptExList');
+    if (!el) return;
+    if (!svtAdaptActive.length) pickSvtAdaptEx();
+    el.innerHTML = '';
+    svtAdaptActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-green-50/50 rounded-lg p-2 border border-green-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="sa_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— اختر —</option>' + opts +
+          '</select>' +
+          '<span id="saf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="sac_' + item.id + '" class="hidden text-[10px] font-bold"></p></div>';
+    });
+    var res = document.getElementById('svtAdaptExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shuffleSvtAdaptEx = function () { pickSvtAdaptEx(); renderSvtAdaptEx(); showToast('تمارين جديدة 🔀'); };
+  window.resetSvtAdaptEx = function () {
+    svtAdaptActive.forEach(function (item) {
+      var sel = document.getElementById('sa_' + item.id);
+      var fb = document.getElementById('saf_' + item.id);
+      var corr = document.getElementById('sac_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('svtAdaptExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkSvtAdaptEx = function () {
+    if (!svtAdaptActive.length) pickSvtAdaptEx();
+    var ok = 0;
+    svtAdaptActive.forEach(function (item) {
+      var sel = document.getElementById('sa_' + item.id);
+      var fb = document.getElementById('saf_' + item.id);
+      var corr = document.getElementById('sac_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('svtAdaptExResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = svtAdaptActive.length;
+      res.className = 'p-2.5 rounded-xl text-[12px] font-bold border text-center ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + svtAdaptActive.length);
+  };
+  try { if (document.getElementById('svtAdaptExList')) { pickSvtAdaptEx(); renderSvtAdaptEx(); } } catch (e) {}
+
+
+  const TECH_CIRCUIT_BANK = [
+    { id: 'tc1', q: 'عنصر التغذية في الدارة هو مثل:', a: 'البطارية / الخلايا الشمسية', opts: ['المصباح فقط', 'البطارية / الخلايا الشمسية', 'القاطع فقط', 'الأسلاك فقط'] },
+    { id: 'tc2', q: 'الصهيرة هي عنصر:', a: 'حماية', opts: ['تغذية', 'حماية', 'متقبّل', 'قياس فقط'] },
+    { id: 'tc3', q: 'القاطع (المفتاح) هو عنصر:', a: 'تحكّم', opts: ['تغذية', 'حماية', 'تحكّم', 'متقبّل'] },
+    { id: 'tc4', q: 'المصباح عنصر:', a: 'متقبّل', opts: ['تغذية', 'حماية', 'متقبّل', 'صهيرة'] },
+    { id: 'tc5', q: 'لماذا تحترق الصهيرة؟', a: 'ارتفاع شدة التيار / قصر', opts: ['انخفاض الجهد فقط', 'ارتفاع شدة التيار / قصر', 'لمعان المصباح', 'لون الأسلاك'] },
+    { id: 'tc6', q: 'الأمبيرمتر يُركَّب:', a: 'على التوالي مع عناصر الدارة', opts: ['على التوازي فقط', 'على التوالي مع عناصر الدارة', 'بدون أسلاك', 'بدل البطارية'] },
+    { id: 'tc7', q: 'الفولطمتر يُركَّب:', a: 'على التوازي', opts: ['على التوالي فقط', 'على التوازي', 'بدل الصهيرة', 'خارج الدارة دائماً'] },
+    { id: 'tc8', q: 'الخلايا الشمسية تنتج غالباً تياراً:', a: 'مستمراً (DC)', opts: ['متردّداً فقط', 'مستمراً (DC)', 'بدون جهد', 'صوتياً'] },
+    { id: 'tc9', q: 'المحرك يحوّل الطاقة الكهربائية إلى:', a: 'طاقة ميكانيكية', opts: ['ضوئية فقط', 'طاقة ميكانيكية', 'حرارية فقط', 'صوت فقط'] },
+    { id: 'tc10', q: 'المصباح يحوّل الطاقة الكهربائية إلى:', a: 'طاقة ضوئية', opts: ['ميكانيكية', 'طاقة ضوئية', 'مغناطيسية فقط', 'لا يحوّل'] },
+    { id: 'tc11', q: 'رمز المصباح في المخطط غالباً:', a: 'دائرة مع ×', opts: ['مستطيل فقط', 'دائرة مع ×', 'مثلث', 'خط متقطع'] },
+    { id: 'tc12', q: 'إذا كان المصباح 24V / 0.7A فالصهيرة المناسبة تقريباً:', a: 'قريبة من 0.7A أو أعلى قليلاً بحذر', opts: ['0.1A فقط', 'قريبة من 0.7A أو أعلى قليلاً بحذر', '100A', 'بدون صهيرة'] },
+    { id: 'tc13', q: 'المقاومة الكربونة تُقرأ من:', a: 'ألوان الحلقات', opts: ['الوزن', 'ألوان الحلقات', 'الصوت', 'الرائحة'] },
+    { id: 'tc14', q: 'البطارية في التصنيف:', a: 'عنصر تغذية', opts: ['عنصر حماية', 'عنصر تغذية', 'متقبّل', 'صهيرة'] },
+    { id: 'tc15', q: 'عند لمس سلكين في المطر قد يحدث:', a: 'قصر / انقطاع التيار / خطر', opts: ['لا شيء', 'قصر / انقطاع التيار / خطر', 'تحسّن الإضاءة فقط', 'شحن البطارية'] },
+    { id: 'tc16', q: 'الصمام المشع (LED) يحوّل الطاقة إلى:', a: 'إشارة / طاقة ضوئية', opts: ['حركة فقط', 'إشارة / طاقة ضوئية', 'ماء', 'هواء'] }
+  ];
+  let techCircuitActive = [];
+  function pickTechCircuitEx() {
+    var shuf = typeof shuffleArray === 'function' ? shuffleArray : function (a) {
+      var x = a.slice();
+      for (var i = x.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = x[i]; x[i] = x[j]; x[j] = t;
+      }
+      return x;
+    };
+    techCircuitActive = shuf(TECH_CIRCUIT_BANK.slice()).slice(0, 10).map(function (item) {
+      return Object.assign({}, item, { opts: shuf(item.opts.slice()) });
+    });
+  }
+  function renderTechCircuitEx() {
+    var el = document.getElementById('techCircuitExList');
+    if (!el) return;
+    if (!techCircuitActive.length) pickTechCircuitEx();
+    el.innerHTML = '';
+    techCircuitActive.forEach(function (item, i) {
+      var opts = item.opts.map(function (c) {
+        var s = String(c).replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+        return '<option value="' + s + '">' + s + '</option>';
+      }).join('');
+      el.innerHTML += '<div class="bg-orange-50/50 rounded-lg p-2 border border-orange-100 space-y-1">' +
+        '<p class="text-[11px] font-bold text-slate-800">' + (i + 1) + ') ' + item.q + '</p>' +
+        '<div class="flex items-center gap-2">' +
+          '<select id="tc_' + item.id + '" class="flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white">' +
+            '<option value="">— اختر —</option>' + opts +
+          '</select>' +
+          '<span id="tcf_' + item.id + '" class="text-[11px] font-bold hidden w-4"></span>' +
+        '</div>' +
+        '<p id="tcc_' + item.id + '" class="hidden text-[10px] font-bold"></p></div>';
+    });
+    var res = document.getElementById('techCircuitExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+  }
+  window.shuffleTechCircuitEx = function () { pickTechCircuitEx(); renderTechCircuitEx(); showToast('تمارين جديدة 🔀'); };
+  window.resetTechCircuitEx = function () {
+    techCircuitActive.forEach(function (item) {
+      var sel = document.getElementById('tc_' + item.id);
+      var fb = document.getElementById('tcf_' + item.id);
+      var corr = document.getElementById('tcc_' + item.id);
+      if (sel) { sel.value = ''; sel.disabled = false; sel.className = 'flex-1 px-2 py-1.5 rounded-lg border border-slate-200 text-[11px] font-bold bg-white'; }
+      if (fb) { fb.classList.add('hidden'); fb.innerText = ''; }
+      if (corr) { corr.classList.add('hidden'); corr.innerText = ''; }
+    });
+    var res = document.getElementById('techCircuitExResult');
+    if (res) { res.classList.add('hidden'); res.innerHTML = ''; }
+    showToast('تم التصفير');
+  };
+  window.checkTechCircuitEx = function () {
+    if (!techCircuitActive.length) pickTechCircuitEx();
+    var ok = 0;
+    techCircuitActive.forEach(function (item) {
+      var sel = document.getElementById('tc_' + item.id);
+      var fb = document.getElementById('tcf_' + item.id);
+      var corr = document.getElementById('tcc_' + item.id);
+      if (!sel) return;
+      var given = sel.value;
+      var correct = given === item.a;
+      if (correct) ok++;
+      if (fb) {
+        fb.classList.remove('hidden');
+        fb.innerText = correct ? '✔' : (!given ? '؟' : '✘');
+        fb.className = 'text-[11px] font-bold w-4 ' + (correct ? 'text-green-600' : 'text-red-600');
+      }
+      sel.disabled = true;
+      if (corr) {
+        corr.classList.remove('hidden');
+        corr.innerText = correct ? 'صحيح' : ('الإصلاح: ' + item.a);
+        corr.className = 'text-[10px] font-bold ' + (correct ? 'text-emerald-700' : 'text-rose-700');
+      }
+    });
+    var res = document.getElementById('techCircuitExResult');
+    if (res) {
+      res.classList.remove('hidden');
+      var total = techCircuitActive.length;
+      res.className = 'p-2.5 rounded-xl text-[12px] font-bold border text-center ' +
+        (ok >= total * 0.7 ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900');
+      res.innerText = 'النتيجة: ' + ok + ' / ' + total;
+    }
+    showToast(ok + ' / ' + techCircuitActive.length);
+  };
+  try { if (document.getElementById('techCircuitExList')) { pickTechCircuitEx(); renderTechCircuitEx(); } } catch (e) {}
+
   window.switchSubject = function (subj) {
     // إعادة ترتيب الدروس الجديدة في الأعلى عند كل تبديل
     try { prioritizeNewLessons(); } catch (e) {}
     if (subj === 'exams') { try { refreshExamsSavedCard(); renderT1Exam(); } catch (e) {} }
     if (subj === 'math') { try { if (!powersActive.length) { pickPowersEx(); } renderPowersEx(); } catch (e) {} try { if (typeof pickSymmetryEx === 'function') { if (!symmetryActive.length) pickSymmetryEx(); renderSymmetryEx(); } } catch (e3) {} try { if (typeof pickPgcdEx === 'function') { if (!pgcdActive.length) pickPgcdEx(); renderPgcdEx(); } } catch (e4) {} }
-    if (subj === 'french') { try { if (!jeanValiseActive.length) pickJeanValiseEx(); renderJeanValiseEx(); } catch (e) {} }
+    if (subj === 'french') { try { if (!jeanValiseActive.length) pickJeanValiseEx(); renderJeanValiseEx(); } catch (e) {} try { if (typeof pickCampagneVocabEx === 'function') { if (!campagneVocabActive.length) pickCampagneVocabEx(); renderCampagneVocabEx(); } } catch (e5) {} }
+    if (subj === 'english') { try { if (typeof pickDescribePeopleEx === 'function') { if (!describePeopleActive.length) pickDescribePeopleEx(); renderDescribePeopleEx(); } } catch (e6) {} }
+    if (subj === 'science') { try { if (typeof pickSvtAdaptEx === 'function') { if (!svtAdaptActive.length) pickSvtAdaptEx(); renderSvtAdaptEx(); } } catch (e7) {} }
+    if (subj === 'tech') { try { if (typeof pickTechCircuitEx === 'function') { if (!techCircuitActive.length) pickTechCircuitEx(); renderTechCircuitEx(); } } catch (e8) {} }
     if (subj === 'arabic') { try { if (typeof pickJumlaFi3liaEx === 'function') { if (!jumlaFi3liaActive.length) pickJumlaFi3liaEx(); renderJumlaFi3liaEx(); } } catch (e) {} }
     document.querySelectorAll('#studentApp .subject-page').forEach(el => {
       const s = el.getAttribute('data-subject') || 'home';
